@@ -1,0 +1,2 @@
+﻿total_top20_count,BUY_CANDIDATE_RESEARCH_count,WAIT_PULLBACK_count,WAIT_BREAKOUT_count,WAIT_CONFIRMATION_count,SKIP_DATA_RISK_count,SKIP_SOURCE_RISK_count,SKIP_PRICE_CACHE_STALE_count,NO_ACTION_count,INSUFFICIENT_EVIDENCE_count,LOW_confidence_count,UNVALIDATED_confidence_count,MEDIUM_confidence_count,HIGH_confidence_count,official_trade_permission_true_count,trading_allowed_true_count
+20,11,0,0,9,0,0,0,0,0,0,20,0,0,0,0

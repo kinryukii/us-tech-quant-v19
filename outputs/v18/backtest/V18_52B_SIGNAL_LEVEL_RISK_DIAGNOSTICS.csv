@@ -1,0 +1,11 @@
+﻿risk_name,risk_level,evidence,mitigation_required_before_portfolio_backtest,mitigation_required_before_official_promotion
+survivorship_bias_risk,HIGH,Current snapshot inputs may miss delisted constituents.,TRUE,TRUE
+current_constituent_bias_risk,HIGH,Signals sourced from current Top20/ranked snapshots and current D-matrix.,TRUE,TRUE
+timestamp_alignment_risk,MEDIUM,Signal timestamp vs executable next-session price convention not fully modeled.,TRUE,TRUE
+same_day_close_entry_proxy_risk,MEDIUM,Entry convention uses SAME_DAY_CLOSE_PROXY where next-open is unavailable.,TRUE,TRUE
+delisted_missing_data_risk,HIGH,Local cache coverage may not include all delisted histories needed for robust historical replay.,TRUE,TRUE
+sample_size_risk,MEDIUM,Single signal-date cohort; limited sample for strategy-level inference.,TRUE,TRUE
+overlapping_signal_risk,LOW,Same ticker appears in multiple strategy cohorts on same date.,TRUE,FALSE
+no_portfolio_position_sizing_risk,HIGH,Harness does not model capital allocation/position sizing.,TRUE,TRUE
+no_exit_rule_risk,HIGH,No explicit exit matrix/holding policy implementation in this layer.,TRUE,TRUE
+research_only_boundary,LOW,All D0/D1/D2 rows remain research_only TRUE and trading_allowed FALSE.,FALSE,FALSE

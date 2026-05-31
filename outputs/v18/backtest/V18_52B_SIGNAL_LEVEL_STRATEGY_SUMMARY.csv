@@ -1,0 +1,8 @@
+﻿strategy_name,signal_group,signal_count,complete_5d_count,complete_10d_count,complete_20d_count,avg_5d_return_pct,median_5d_return_pct,hit_rate_5d,avg_10d_return_pct,median_10d_return_pct,hit_rate_10d,avg_20d_return_pct,median_20d_return_pct,hit_rate_20d,avg_max_gain_20d_pct,avg_max_drawdown_20d_pct,notes,interpretation
+BASELINE_TOP20,ALL,20,0,0,0,,,,,,,,,,,,Signal-level forward returns only; no portfolio sizing/exit engine.,PENDING_FORWARD_DATA
+PULLBACK_10D_20D,ALL,20,0,0,0,,,,,,,,,,,,Signal-level forward returns only; no portfolio sizing/exit engine.,PENDING_FORWARD_DATA
+PULLBACK_10D_20D,CANDIDATE,11,0,0,0,,,,,,,,,,,,Signal-level forward returns only; no portfolio sizing/exit engine.,PENDING_FORWARD_DATA
+PULLBACK_10D_20D,BLOCKED,9,0,0,0,,,,,,,,,,,,Signal-level forward returns only; no portfolio sizing/exit engine.,PENDING_FORWARD_DATA
+MOMENTUM_BREAKOUT,ALL,20,0,0,0,,,,,,,,,,,,Signal-level forward returns only; no portfolio sizing/exit engine.,PENDING_FORWARD_DATA
+MOMENTUM_BREAKOUT,CANDIDATE,1,0,0,0,,,,,,,,,,,,Signal-level forward returns only; no portfolio sizing/exit engine.,PENDING_FORWARD_DATA
+MOMENTUM_BREAKOUT,BLOCKED,19,0,0,0,,,,,,,,,,,,Signal-level forward returns only; no portfolio sizing/exit engine.,PENDING_FORWARD_DATA

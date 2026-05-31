@@ -1,0 +1,11 @@
+﻿risk_name,risk_level,evidence,mitigation_required_before_backtest,suggested_mitigation
+look_ahead_bias_risk,MEDIUM,Signal matrices use current snapshots; future windows not executed in audit.,TRUE,Freeze signal date and enforce post-signal price slicing.
+survivorship_bias_risk,HIGH,Current ranked/top20 snapshots may omit delisted historical constituents.,TRUE,Use historical signal freeze ledger / point-in-time universe snapshots.
+current_constituent_bias_risk,HIGH,Audit input is current constituent set (Top20/current ranked).,TRUE,"Backtest on dated signal ledger, not current-only constituents."
+stale_price_risk,LOW,"Top20 price cache readiness READY=20, PARTIAL=0, NOT_READY=0.",FALSE,Fill missing/stale local cache before backtest harness.
+delisted_missing_data_risk,HIGH,No explicit delisted replay in current-only audit layer.,TRUE,Integrate delisted symbol coverage in historical dataset.
+timestamp_alignment_risk,MEDIUM,Signal date vs executable entry timestamp not yet standardized.,TRUE,Define signal-after-close and next-bar entry convention.
+signal_after_close_vs_entry_price_risk,MEDIUM,Entry execution price convention not fixed in this audit.,TRUE,Lock entry price rule (next-open/next-close).
+formula_reconstruction_risk,MEDIUM,V18.51A/51B report insufficient exact formula evidence.,FALSE,Signal-level backtest can proceed without formula reconstruction.
+action_packet_metadata_noise_risk,LOW,Known run_date metadata regeneration noise only.,FALSE,Use semantic field comparison where action packet involved.
+strategy_research_only_boundary_risk,LOW,D1/D2 remain research_only TRUE and trading_allowed FALSE.,FALSE,Keep read-only boundary in all backtest harness stages.

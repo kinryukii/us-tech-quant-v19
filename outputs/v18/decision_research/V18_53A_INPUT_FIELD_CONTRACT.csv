@@ -1,0 +1,20 @@
+﻿input_name,source_file,source_column,required_or_optional,current_availability,intended_future_use,caveat
+rank,outputs/v18/candidates/V18_CURRENT_TOP_RANKED_CANDIDATES.csv,rank,REQUIRED,AVAILABLE,ENTRY_DECISION,Current snapshot only.
+ticker,outputs/v18/candidates/V18_CURRENT_TOP_RANKED_CANDIDATES.csv,ticker,REQUIRED,AVAILABLE,ENTRY_DECISION,Current snapshot only.
+composite_candidate_score,outputs/v18/candidates/V18_CURRENT_TOP_RANKED_CANDIDATES.csv,composite_candidate_score,REQUIRED,AVAILABLE,ENTRY_DECISION,Ranking mechanic; not standalone alpha.
+factor_score,outputs/v18/candidates/V18_CURRENT_TOP_RANKED_CANDIDATES.csv,factor_score,OPTIONAL,PARTIAL,ENTRY_DECISION,Column may vary by source.
+technical_score,outputs/v18/candidates/V18_CURRENT_TOP_RANKED_CANDIDATES.csv,technical_score,OPTIONAL,PARTIAL,ENTRY_DECISION,Column may vary by source.
+d1_pullback_candidate_blocked,outputs/v18/strategy_research/V18_50D2_SIMULATION_ENTRY_STRATEGY_MATRIX.csv,"entry_candidate_flag,entry_block_reason(strategy=PULLBACK_10D_20D)",REQUIRED,AVAILABLE,ENTRY_DECISION,Research-only entry layer.
+d2_momentum_candidate_blocked,outputs/v18/strategy_research/V18_50D2_SIMULATION_ENTRY_STRATEGY_MATRIX.csv,"entry_candidate_flag,entry_block_reason(strategy=MOMENTUM_BREAKOUT)",REQUIRED,AVAILABLE,ENTRY_DECISION,Research-only entry layer.
+v18_52b_forward_status,outputs/v18/backtest/V18_52B_SIGNAL_LEVEL_STRATEGY_SUMMARY.csv,"complete_*_count,interpretation",REQUIRED,AVAILABLE,REPORTING_ONLY,Current forward returns pending.
+latest_price_date,outputs/v18/candidates/V18_CURRENT_TOP_RANKED_CANDIDATES.csv,latest_price_date,REQUIRED,AVAILABLE,ENTRY_DECISION,Date-cache lag risk.
+price_cache_freshness,outputs/v18/backtest/V18_52A_PRICE_HISTORY_COVERAGE_AUDIT.csv,latest_price_date/readiness_status,REQUIRED,AVAILABLE,RISK_OVERRIDE,Readiness != exact entry-date match.
+source_gate_flags,outputs/v18/ops/V18_50B_R2_READ_FIRST.txt,STATUS/SOLE_WRITER_AUDIT_OK/CURRENT_TOP20_WRITE_ALLOWED,REQUIRED,AVAILABLE,RISK_OVERRIDE,Must pass before any decision state.
+event_risk,outputs/v18/strategy_research/V18_50D2_SIMULATION_ENTRY_STRATEGY_MATRIX.csv,event_risk_level_if_available,OPTIONAL,PARTIAL,RISK_OVERRIDE,May be blank/unknown.
+options_risk,outputs/v18/strategy_research/V18_50D2_SIMULATION_ENTRY_STRATEGY_MATRIX.csv,options_risk_level_if_available,OPTIONAL,PARTIAL,RISK_OVERRIDE,May be blank/unknown.
+signal_level_risk_diagnostics,outputs/v18/backtest/V18_52B_SIGNAL_LEVEL_RISK_DIAGNOSTICS.csv,"risk_name,risk_level",REQUIRED,AVAILABLE,RISK_OVERRIDE,"Caveats are global, not ticker-specific."
+real_position_availability,outputs/v18/action_plan/V18_50A_DAILY_OPERATOR_ACTION_PACKET.csv,real_position_action/real_position_data_missing,REQUIRED,PARTIAL,EXIT_DECISION,Often REAL_POSITION_DATA_MISSING.
+cost_basis,NOT_BUILT_YET,N/A,REQUIRED,NOT_BUILT_YET,POSITION_SIZING,Position module prerequisite.
+current_holding_quantity,NOT_BUILT_YET,N/A,REQUIRED,NOT_BUILT_YET,POSITION_SIZING,Position module prerequisite.
+current_weight,NOT_BUILT_YET,N/A,REQUIRED,NOT_BUILT_YET,POSITION_SIZING,Position module prerequisite.
+unrealized_return,NOT_BUILT_YET,N/A,REQUIRED,NOT_BUILT_YET,EXIT_DECISION,Exit matrix prerequisite.

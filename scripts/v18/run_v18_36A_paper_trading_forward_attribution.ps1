@@ -16,6 +16,8 @@ $ReadFirst = Join-Path $Root "outputs\v18\ops\V18_36A_READ_FIRST.txt"
 
 Write-Host "=== START V18.36A PAPER TRADING FORWARD ATTRIBUTION ==="
 Write-Host "ROOT: $Root"
+Write-Host "PATCH_VERSION: V18.36A-R1"
+Write-Host "PATCH_NAME: SIGNAL_TRACKING_REFRESH_INTEGRATION"
 Write-Host "UPDATE_PAPER_TRADING_LEDGER: $UpdatePaperTradingLedger"
 Write-Host "USE_YFINANCE_FOR_PAPER_TRADING_PRICES: $UseYFinanceForPaperTradingPrices"
 Write-Host "PAPER_TRADING_ONLY: TRUE"

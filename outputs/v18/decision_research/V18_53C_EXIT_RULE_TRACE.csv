@@ -1,0 +1,101 @@
+﻿ticker,rule_name,rule_applied,input_evidence,output_effect,precedence_rank,notes
+VIAV,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True",pass,1,Source gate precedence.
+VIAV,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+VIAV,NO_POSITION_CONTEXT_GUARD,TRUE,"real=false,simulated=false",NO_POSITION_CONTEXT,2,Applied.
+VIAV,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+VIAV,PRICE_CACHE_STALE_WATCH_RULE,FALSE,STALE_OR_PENDING_FOR_SIGNAL_DATE,none,5,Not applied.
+BW,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True",pass,1,Source gate precedence.
+BW,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+BW,NO_POSITION_CONTEXT_GUARD,TRUE,"real=false,simulated=false",NO_POSITION_CONTEXT,2,Applied.
+BW,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+BW,PRICE_CACHE_STALE_WATCH_RULE,FALSE,STALE_OR_PENDING_FOR_SIGNAL_DATE,none,5,Not applied.
+AEHR,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True",pass,1,Source gate precedence.
+AEHR,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+AEHR,NO_POSITION_CONTEXT_GUARD,TRUE,"real=false,simulated=false",NO_POSITION_CONTEXT,2,Applied.
+AEHR,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+AEHR,PRICE_CACHE_STALE_WATCH_RULE,FALSE,STALE_OR_PENDING_FOR_SIGNAL_DATE,none,5,Not applied.
+INTC,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True",pass,1,Source gate precedence.
+INTC,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+INTC,NO_POSITION_CONTEXT_GUARD,TRUE,"real=false,simulated=false",NO_POSITION_CONTEXT,2,Applied.
+INTC,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+INTC,PRICE_CACHE_STALE_WATCH_RULE,FALSE,STALE_OR_PENDING_FOR_SIGNAL_DATE,none,5,Not applied.
+SITM,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True",pass,1,Source gate precedence.
+SITM,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+SITM,NO_POSITION_CONTEXT_GUARD,TRUE,"real=false,simulated=false",NO_POSITION_CONTEXT,2,Applied.
+SITM,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+SITM,PRICE_CACHE_STALE_WATCH_RULE,FALSE,STALE_OR_PENDING_FOR_SIGNAL_DATE,none,5,Not applied.
+FORM,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True",pass,1,Source gate precedence.
+FORM,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+FORM,NO_POSITION_CONTEXT_GUARD,TRUE,"real=false,simulated=false",NO_POSITION_CONTEXT,2,Applied.
+FORM,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+FORM,PRICE_CACHE_STALE_WATCH_RULE,FALSE,STALE_OR_PENDING_FOR_SIGNAL_DATE,none,5,Not applied.
+TSEM,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True",pass,1,Source gate precedence.
+TSEM,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+TSEM,NO_POSITION_CONTEXT_GUARD,TRUE,"real=false,simulated=false",NO_POSITION_CONTEXT,2,Applied.
+TSEM,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+TSEM,PRICE_CACHE_STALE_WATCH_RULE,FALSE,STALE_OR_PENDING_FOR_SIGNAL_DATE,none,5,Not applied.
+LITE,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True",pass,1,Source gate precedence.
+LITE,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+LITE,NO_POSITION_CONTEXT_GUARD,TRUE,"real=false,simulated=false",NO_POSITION_CONTEXT,2,Applied.
+LITE,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+LITE,PRICE_CACHE_STALE_WATCH_RULE,FALSE,STALE_OR_PENDING_FOR_SIGNAL_DATE,none,5,Not applied.
+WOLF,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True",pass,1,Source gate precedence.
+WOLF,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+WOLF,NO_POSITION_CONTEXT_GUARD,TRUE,"real=false,simulated=false",NO_POSITION_CONTEXT,2,Applied.
+WOLF,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+WOLF,PRICE_CACHE_STALE_WATCH_RULE,FALSE,STALE_OR_PENDING_FOR_SIGNAL_DATE,none,5,Not applied.
+BE,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True",pass,1,Source gate precedence.
+BE,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+BE,NO_POSITION_CONTEXT_GUARD,TRUE,"real=false,simulated=false",NO_POSITION_CONTEXT,2,Applied.
+BE,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+BE,PRICE_CACHE_STALE_WATCH_RULE,FALSE,STALE_OR_PENDING_FOR_SIGNAL_DATE,none,5,Not applied.
+POWL,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True",pass,1,Source gate precedence.
+POWL,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+POWL,NO_POSITION_CONTEXT_GUARD,TRUE,"real=false,simulated=false",NO_POSITION_CONTEXT,2,Applied.
+POWL,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+POWL,PRICE_CACHE_STALE_WATCH_RULE,FALSE,STALE_OR_PENDING_FOR_SIGNAL_DATE,none,5,Not applied.
+ACLS,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True",pass,1,Source gate precedence.
+ACLS,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+ACLS,NO_POSITION_CONTEXT_GUARD,TRUE,"real=false,simulated=false",NO_POSITION_CONTEXT,2,Applied.
+ACLS,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+ACLS,PRICE_CACHE_STALE_WATCH_RULE,FALSE,STALE_OR_PENDING_FOR_SIGNAL_DATE,none,5,Not applied.
+AMKR,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True",pass,1,Source gate precedence.
+AMKR,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+AMKR,NO_POSITION_CONTEXT_GUARD,TRUE,"real=false,simulated=false",NO_POSITION_CONTEXT,2,Applied.
+AMKR,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+AMKR,PRICE_CACHE_STALE_WATCH_RULE,FALSE,STALE_OR_PENDING_FOR_SIGNAL_DATE,none,5,Not applied.
+MTZ,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True",pass,1,Source gate precedence.
+MTZ,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+MTZ,NO_POSITION_CONTEXT_GUARD,TRUE,"real=false,simulated=false",NO_POSITION_CONTEXT,2,Applied.
+MTZ,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+MTZ,PRICE_CACHE_STALE_WATCH_RULE,FALSE,STALE_OR_PENDING_FOR_SIGNAL_DATE,none,5,Not applied.
+VECO,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True",pass,1,Source gate precedence.
+VECO,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+VECO,NO_POSITION_CONTEXT_GUARD,TRUE,"real=false,simulated=false",NO_POSITION_CONTEXT,2,Applied.
+VECO,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+VECO,PRICE_CACHE_STALE_WATCH_RULE,FALSE,STALE_OR_PENDING_FOR_SIGNAL_DATE,none,5,Not applied.
+PUMP,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True",pass,1,Source gate precedence.
+PUMP,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+PUMP,NO_POSITION_CONTEXT_GUARD,TRUE,"real=false,simulated=false",NO_POSITION_CONTEXT,2,Applied.
+PUMP,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+PUMP,PRICE_CACHE_STALE_WATCH_RULE,FALSE,STALE_OR_PENDING_FOR_SIGNAL_DATE,none,5,Not applied.
+ICHR,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True",pass,1,Source gate precedence.
+ICHR,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+ICHR,NO_POSITION_CONTEXT_GUARD,TRUE,"real=false,simulated=false",NO_POSITION_CONTEXT,2,Applied.
+ICHR,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+ICHR,PRICE_CACHE_STALE_WATCH_RULE,FALSE,STALE_OR_PENDING_FOR_SIGNAL_DATE,none,5,Not applied.
+VRT,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True",pass,1,Source gate precedence.
+VRT,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+VRT,NO_POSITION_CONTEXT_GUARD,TRUE,"real=false,simulated=false",NO_POSITION_CONTEXT,2,Applied.
+VRT,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+VRT,PRICE_CACHE_STALE_WATCH_RULE,FALSE,STALE_OR_PENDING_FOR_SIGNAL_DATE,none,5,Not applied.
+COHR,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True",pass,1,Source gate precedence.
+COHR,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+COHR,NO_POSITION_CONTEXT_GUARD,TRUE,"real=false,simulated=false",NO_POSITION_CONTEXT,2,Applied.
+COHR,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+COHR,PRICE_CACHE_STALE_WATCH_RULE,FALSE,STALE_OR_PENDING_FOR_SIGNAL_DATE,none,5,Not applied.
+TTMI,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True",pass,1,Source gate precedence.
+TTMI,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+TTMI,NO_POSITION_CONTEXT_GUARD,TRUE,"real=false,simulated=false",NO_POSITION_CONTEXT,2,Applied.
+TTMI,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+TTMI,PRICE_CACHE_STALE_WATCH_RULE,FALSE,STALE_OR_PENDING_FOR_SIGNAL_DATE,none,5,Not applied.

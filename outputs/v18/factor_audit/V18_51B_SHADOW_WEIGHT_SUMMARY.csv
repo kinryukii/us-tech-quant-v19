@@ -1,0 +1,2 @@
+﻿total_scenarios,baseline_scenarios,proxy_scenarios,skipped_scenarios,scenarios_with_top20_change,max_top20_changed_count,most_stable_scenario,most_disruptive_scenario,formula_evidence_warning,final_recommendation
+7,2,2,3,0,0,CURRENT_BASELINE,ENTRY_SIGNAL_AWARE_PROXY,INSUFFICIENT_FORMULA_EVIDENCE_FROM_V18_51A,V18.52A Backtest Readiness Audit

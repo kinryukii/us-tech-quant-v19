@@ -1,0 +1,101 @@
+﻿ticker,rule_name,rule_applied,input_evidence,output_effect,precedence_rank,notes
+VIAV,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True,v53c_ok=True",pass,1,Source gate precedence.
+VIAV,SOURCE_INVALIDITY_OVERRIDE,FALSE,gate pass,none,1,Not applied.
+VIAV,EXIT_NO_POSITION_GUARD,TRUE,v18_53c_exit_state_research=NO_POSITION_CONTEXT,POSITION_CONTEXT_NOT_BUILT,2,Applied.
+VIAV,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+VIAV,BUY_CANDIDATE_CONTEXT,FALSE,WAIT_CONFIRMATION,none,6,Not applied.
+BW,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True,v53c_ok=True",pass,1,Source gate precedence.
+BW,SOURCE_INVALIDITY_OVERRIDE,FALSE,gate pass,none,1,Not applied.
+BW,EXIT_NO_POSITION_GUARD,TRUE,v18_53c_exit_state_research=NO_POSITION_CONTEXT,POSITION_CONTEXT_NOT_BUILT,2,Applied.
+BW,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+BW,BUY_CANDIDATE_CONTEXT,FALSE,WAIT_CONFIRMATION,none,6,Not applied.
+AEHR,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True,v53c_ok=True",pass,1,Source gate precedence.
+AEHR,SOURCE_INVALIDITY_OVERRIDE,FALSE,gate pass,none,1,Not applied.
+AEHR,EXIT_NO_POSITION_GUARD,TRUE,v18_53c_exit_state_research=NO_POSITION_CONTEXT,POSITION_CONTEXT_NOT_BUILT,2,Applied.
+AEHR,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+AEHR,BUY_CANDIDATE_CONTEXT,TRUE,v18_53b=BUY_CANDIDATE_RESEARCH,requires portfolio context before sizing,6,Applied.
+INTC,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True,v53c_ok=True",pass,1,Source gate precedence.
+INTC,SOURCE_INVALIDITY_OVERRIDE,FALSE,gate pass,none,1,Not applied.
+INTC,EXIT_NO_POSITION_GUARD,TRUE,v18_53c_exit_state_research=NO_POSITION_CONTEXT,POSITION_CONTEXT_NOT_BUILT,2,Applied.
+INTC,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+INTC,BUY_CANDIDATE_CONTEXT,TRUE,v18_53b=BUY_CANDIDATE_RESEARCH,requires portfolio context before sizing,6,Applied.
+SITM,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True,v53c_ok=True",pass,1,Source gate precedence.
+SITM,SOURCE_INVALIDITY_OVERRIDE,FALSE,gate pass,none,1,Not applied.
+SITM,EXIT_NO_POSITION_GUARD,TRUE,v18_53c_exit_state_research=NO_POSITION_CONTEXT,POSITION_CONTEXT_NOT_BUILT,2,Applied.
+SITM,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+SITM,BUY_CANDIDATE_CONTEXT,TRUE,v18_53b=BUY_CANDIDATE_RESEARCH,requires portfolio context before sizing,6,Applied.
+FORM,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True,v53c_ok=True",pass,1,Source gate precedence.
+FORM,SOURCE_INVALIDITY_OVERRIDE,FALSE,gate pass,none,1,Not applied.
+FORM,EXIT_NO_POSITION_GUARD,TRUE,v18_53c_exit_state_research=NO_POSITION_CONTEXT,POSITION_CONTEXT_NOT_BUILT,2,Applied.
+FORM,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+FORM,BUY_CANDIDATE_CONTEXT,FALSE,WAIT_CONFIRMATION,none,6,Not applied.
+TSEM,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True,v53c_ok=True",pass,1,Source gate precedence.
+TSEM,SOURCE_INVALIDITY_OVERRIDE,FALSE,gate pass,none,1,Not applied.
+TSEM,EXIT_NO_POSITION_GUARD,TRUE,v18_53c_exit_state_research=NO_POSITION_CONTEXT,POSITION_CONTEXT_NOT_BUILT,2,Applied.
+TSEM,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+TSEM,BUY_CANDIDATE_CONTEXT,TRUE,v18_53b=BUY_CANDIDATE_RESEARCH,requires portfolio context before sizing,6,Applied.
+LITE,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True,v53c_ok=True",pass,1,Source gate precedence.
+LITE,SOURCE_INVALIDITY_OVERRIDE,FALSE,gate pass,none,1,Not applied.
+LITE,EXIT_NO_POSITION_GUARD,TRUE,v18_53c_exit_state_research=NO_POSITION_CONTEXT,POSITION_CONTEXT_NOT_BUILT,2,Applied.
+LITE,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+LITE,BUY_CANDIDATE_CONTEXT,FALSE,WAIT_CONFIRMATION,none,6,Not applied.
+WOLF,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True,v53c_ok=True",pass,1,Source gate precedence.
+WOLF,SOURCE_INVALIDITY_OVERRIDE,FALSE,gate pass,none,1,Not applied.
+WOLF,EXIT_NO_POSITION_GUARD,TRUE,v18_53c_exit_state_research=NO_POSITION_CONTEXT,POSITION_CONTEXT_NOT_BUILT,2,Applied.
+WOLF,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+WOLF,BUY_CANDIDATE_CONTEXT,FALSE,WAIT_CONFIRMATION,none,6,Not applied.
+BE,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True,v53c_ok=True",pass,1,Source gate precedence.
+BE,SOURCE_INVALIDITY_OVERRIDE,FALSE,gate pass,none,1,Not applied.
+BE,EXIT_NO_POSITION_GUARD,TRUE,v18_53c_exit_state_research=NO_POSITION_CONTEXT,POSITION_CONTEXT_NOT_BUILT,2,Applied.
+BE,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+BE,BUY_CANDIDATE_CONTEXT,TRUE,v18_53b=BUY_CANDIDATE_RESEARCH,requires portfolio context before sizing,6,Applied.
+POWL,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True,v53c_ok=True",pass,1,Source gate precedence.
+POWL,SOURCE_INVALIDITY_OVERRIDE,FALSE,gate pass,none,1,Not applied.
+POWL,EXIT_NO_POSITION_GUARD,TRUE,v18_53c_exit_state_research=NO_POSITION_CONTEXT,POSITION_CONTEXT_NOT_BUILT,2,Applied.
+POWL,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+POWL,BUY_CANDIDATE_CONTEXT,TRUE,v18_53b=BUY_CANDIDATE_RESEARCH,requires portfolio context before sizing,6,Applied.
+ACLS,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True,v53c_ok=True",pass,1,Source gate precedence.
+ACLS,SOURCE_INVALIDITY_OVERRIDE,FALSE,gate pass,none,1,Not applied.
+ACLS,EXIT_NO_POSITION_GUARD,TRUE,v18_53c_exit_state_research=NO_POSITION_CONTEXT,POSITION_CONTEXT_NOT_BUILT,2,Applied.
+ACLS,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+ACLS,BUY_CANDIDATE_CONTEXT,TRUE,v18_53b=BUY_CANDIDATE_RESEARCH,requires portfolio context before sizing,6,Applied.
+AMKR,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True,v53c_ok=True",pass,1,Source gate precedence.
+AMKR,SOURCE_INVALIDITY_OVERRIDE,FALSE,gate pass,none,1,Not applied.
+AMKR,EXIT_NO_POSITION_GUARD,TRUE,v18_53c_exit_state_research=NO_POSITION_CONTEXT,POSITION_CONTEXT_NOT_BUILT,2,Applied.
+AMKR,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+AMKR,BUY_CANDIDATE_CONTEXT,FALSE,WAIT_CONFIRMATION,none,6,Not applied.
+MTZ,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True,v53c_ok=True",pass,1,Source gate precedence.
+MTZ,SOURCE_INVALIDITY_OVERRIDE,FALSE,gate pass,none,1,Not applied.
+MTZ,EXIT_NO_POSITION_GUARD,TRUE,v18_53c_exit_state_research=NO_POSITION_CONTEXT,POSITION_CONTEXT_NOT_BUILT,2,Applied.
+MTZ,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+MTZ,BUY_CANDIDATE_CONTEXT,FALSE,WAIT_CONFIRMATION,none,6,Not applied.
+VECO,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True,v53c_ok=True",pass,1,Source gate precedence.
+VECO,SOURCE_INVALIDITY_OVERRIDE,FALSE,gate pass,none,1,Not applied.
+VECO,EXIT_NO_POSITION_GUARD,TRUE,v18_53c_exit_state_research=NO_POSITION_CONTEXT,POSITION_CONTEXT_NOT_BUILT,2,Applied.
+VECO,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+VECO,BUY_CANDIDATE_CONTEXT,TRUE,v18_53b=BUY_CANDIDATE_RESEARCH,requires portfolio context before sizing,6,Applied.
+PUMP,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True,v53c_ok=True",pass,1,Source gate precedence.
+PUMP,SOURCE_INVALIDITY_OVERRIDE,FALSE,gate pass,none,1,Not applied.
+PUMP,EXIT_NO_POSITION_GUARD,TRUE,v18_53c_exit_state_research=NO_POSITION_CONTEXT,POSITION_CONTEXT_NOT_BUILT,2,Applied.
+PUMP,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+PUMP,BUY_CANDIDATE_CONTEXT,FALSE,WAIT_CONFIRMATION,none,6,Not applied.
+ICHR,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True,v53c_ok=True",pass,1,Source gate precedence.
+ICHR,SOURCE_INVALIDITY_OVERRIDE,FALSE,gate pass,none,1,Not applied.
+ICHR,EXIT_NO_POSITION_GUARD,TRUE,v18_53c_exit_state_research=NO_POSITION_CONTEXT,POSITION_CONTEXT_NOT_BUILT,2,Applied.
+ICHR,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+ICHR,BUY_CANDIDATE_CONTEXT,TRUE,v18_53b=BUY_CANDIDATE_RESEARCH,requires portfolio context before sizing,6,Applied.
+VRT,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True,v53c_ok=True",pass,1,Source gate precedence.
+VRT,SOURCE_INVALIDITY_OVERRIDE,FALSE,gate pass,none,1,Not applied.
+VRT,EXIT_NO_POSITION_GUARD,TRUE,v18_53c_exit_state_research=NO_POSITION_CONTEXT,POSITION_CONTEXT_NOT_BUILT,2,Applied.
+VRT,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+VRT,BUY_CANDIDATE_CONTEXT,FALSE,WAIT_CONFIRMATION,none,6,Not applied.
+COHR,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True,v53c_ok=True",pass,1,Source gate precedence.
+COHR,SOURCE_INVALIDITY_OVERRIDE,FALSE,gate pass,none,1,Not applied.
+COHR,EXIT_NO_POSITION_GUARD,TRUE,v18_53c_exit_state_research=NO_POSITION_CONTEXT,POSITION_CONTEXT_NOT_BUILT,2,Applied.
+COHR,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+COHR,BUY_CANDIDATE_CONTEXT,TRUE,v18_53b=BUY_CANDIDATE_RESEARCH,requires portfolio context before sizing,6,Applied.
+TTMI,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,v53a_ok=True,v53b_ok=True,v53c_ok=True",pass,1,Source gate precedence.
+TTMI,SOURCE_INVALIDITY_OVERRIDE,FALSE,gate pass,none,1,Not applied.
+TTMI,EXIT_NO_POSITION_GUARD,TRUE,v18_53c_exit_state_research=NO_POSITION_CONTEXT,POSITION_CONTEXT_NOT_BUILT,2,Applied.
+TTMI,FORWARD_EVIDENCE_GUARD,TRUE,V18.52B forward pending,confidence capped,8,Applied.
+TTMI,BUY_CANDIDATE_CONTEXT,TRUE,v18_53b=BUY_CANDIDATE_RESEARCH,requires portfolio context before sizing,6,Applied.

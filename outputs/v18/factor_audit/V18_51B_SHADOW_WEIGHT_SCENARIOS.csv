@@ -1,0 +1,8 @@
+﻿scenario_name,scenario_type,formula_confidence,columns_used,skipped_columns,notes,official_ranking_changed,official_weight_changed
+CURRENT_BASELINE,BASELINE,OFFICIAL_BASELINE,rank,,Uses existing official rank as baseline mirror; no formula rewrite.,FALSE,FALSE
+COMPOSITE_ONLY_BASELINE,BASELINE,OFFICIAL_BASELINE,composite_candidate_score,,Sort proxy by existing composite score only.,FALSE,FALSE
+FACTOR_SCORE_HEAVY_PROXY,SKIPPED_INSUFFICIENT_COLUMNS,INSUFFICIENT,,factor_score:LOW_COVERAGE,factor_score insufficient.,FALSE,FALSE
+TECHNICAL_SCORE_HEAVY_PROXY,SKIPPED_INSUFFICIENT_COLUMNS,INSUFFICIENT,,technical_score:LOW_COVERAGE,technical_score insufficient.,FALSE,FALSE
+BALANCED_FACTOR_TECHNICAL_PROXY,SKIPPED_INSUFFICIENT_COLUMNS,INSUFFICIENT,,factor_score:LOW_COVERAGE;technical_score:LOW_COVERAGE,Requires both factor_score and technical_score with coverage/variance.,FALSE,FALSE
+RISK_CONTROL_PROXY,PROXY_SHADOW_SCENARIO,LOW_PROXY,composite_candidate_score;ranking_source_policy;primary_score_source_files;audit_only_source_files;score_source_status;score_source_files;score_source_columns;event_risk_status;factor_source_true,,Proxy composite score with risk/source/freshness penalties.,FALSE,FALSE
+ENTRY_SIGNAL_AWARE_PROXY,ENTRY_SIGNAL_OVERLAY_PROXY,LOW_PROXY,composite_candidate_score;D1_PULLBACK_FLAG;D2_MOMENTUM_FLAG,,Research-only overlay bonus from D1/D2 entry signals; not official ranking factor.,FALSE,FALSE

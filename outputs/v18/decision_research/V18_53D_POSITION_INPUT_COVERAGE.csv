@@ -1,0 +1,7 @@
+﻿input_name,required_or_optional,available_count,missing_count,coverage_pct,impact_if_missing,status
+v18_53b_decision_state_research,REQUIRED,20,0,100.00,entry context missing,OK
+v18_53c_exit_state_research,REQUIRED,20,0,100.00,exit context missing,OK
+position_context,REQUIRED,0,20,0.00,position sizing blocked,NOT_BUILT_YET
+cost_basis,REQUIRED,0,20,0.00,weight/risk sizing blocked,NOT_BUILT_YET
+holding_quantity,REQUIRED,0,20,0.00,current portfolio sync blocked,NOT_BUILT_YET
+volatility_input,OPTIONAL,0,20,0.00,vol-adjusted research not runnable,OPTIONAL_MISSING

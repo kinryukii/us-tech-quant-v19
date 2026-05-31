@@ -1,0 +1,9 @@
+﻿limitation
+Signal-level only; not portfolio-level performance.
+No equity curve or portfolio CAGR/Sharpe/Sortino/max drawdown.
+"No position sizing, no transaction costs/slippage."
+No sell/exit rules or order execution logic.
+Entry convention may use SAME_DAY_CLOSE_PROXY.
+Current snapshot inputs can introduce survivorship/current-constituent bias.
+Results are research-only and not trading advice.
+No official ranking/weight changes should be made based on this alone.

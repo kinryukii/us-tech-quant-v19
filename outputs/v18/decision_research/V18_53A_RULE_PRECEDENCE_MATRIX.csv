@@ -1,0 +1,9 @@
+﻿precedence_rank,rule_name,applies_to,required_inputs,output_state,risk_override,reason,implemented_now,future_module
+1,SOURCE_DATA_INVALID_OVERRIDE,ALL,source gate flags,SKIP_SOURCE_RISK,TRUE,Source invalidity overrides all states.,FALSE,V18.53B_TRADING_DECISION_MATRIX
+2,DELISTED_OR_DATA_QUALITY_FAIL_OVERRIDE,ALL,data quality/delisted flags,SKIP_DATA_RISK,TRUE,Unavailable/delisted blocks decision.,FALSE,V18.53B_TRADING_DECISION_MATRIX
+3,EXISTING_POSITION_EXIT_PRIORITY,HOLD/TRIM/EXIT,real position availability + risk,EXIT_CANDIDATE_RESEARCH,TRUE,Existing risk exits outrank new entries.,FALSE,V18.53C_EXIT_STRATEGY_MATRIX
+4,SEVERE_EVENT_OR_OPTIONS_RISK,ENTRY/HOLD,event/options/risk diagnostics,SKIP_EVENT_RISK,TRUE,Severe risk can force skip/trim/exit research state.,FALSE,V18.53C_EXIT_STRATEGY_MATRIX
+5,OVEREXTENSION_WAIT_RULE,ENTRY,technical extension fields,OVEREXTENDED_WATCH,FALSE,Overextension pushes wait state.,FALSE,V18.53B_TRADING_DECISION_MATRIX
+6,ENTRY_SIGNAL_PASS_RULE,ENTRY,D1/D2 candidate + source/risk pass,BUY_CANDIDATE_RESEARCH,FALSE,D1/D2 can nominate research-only buy candidate.,FALSE,V18.53B_TRADING_DECISION_MATRIX
+7,POSITION_DATA_MISSING_RULE,HOLD/TRIM/EXIT,real position availability,INSUFFICIENT_EVIDENCE,TRUE,"Without position context, exit/trim remains blueprint-only.",FALSE,V18.53D_POSITION_MATRIX
+8,FORWARD_EVIDENCE_GUARD,ALL,V18.52B strategy summary,WAIT_CONFIRMATION,FALSE,Pending forward evidence keeps confidence unvalidated.,FALSE,V18.52C_PORTFOLIO_BACKTEST_LATER

@@ -1,0 +1,10 @@
+﻿rule_name,required_inputs,current_implementability,missing_inputs,suggested_weight_logic_text,risk_limit_text,research_only,official_trade_permission
+NO_POSITION_DATA_AVAILABLE,real position feed,NOT_READY,position feed + broker snapshot,No sizing until position data exists.,Block live sizing.,TRUE,FALSE
+EQUAL_WEIGHT_RESEARCH,top20 + risk gates,PARTIAL,position caps,Equal-weight sandbox only.,Single-name cap required.,TRUE,FALSE
+RANK_WEIGHT_RESEARCH,rank history + risk gates,PARTIAL,rank persistence model,Weight by rank bucket in research.,Concentration limits required.,TRUE,FALSE
+SIGNAL_CONFIDENCE_WEIGHT_RESEARCH,D1/D2 + forward evidence,NOT_READY,completed forward evidence,Weight by validated signal confidence.,Needs evidence maturity.,TRUE,FALSE
+VOLATILITY_ADJUSTED_WEIGHT_RESEARCH,volatility measures,NOT_READY,volatility data contract,Inverse-vol proxy weights in research.,Vol cap required.,TRUE,FALSE
+SECTOR_CAP_RESEARCH,sector mapping + weights,NOT_READY,sector classification,Apply sector concentration caps.,Sector override needed.,TRUE,FALSE
+SINGLE_NAME_CAP_RESEARCH,target weights,PARTIAL,position feed,Max single-name cap blueprint.,Hard cap rule needed.,TRUE,FALSE
+CASH_RESERVE_RESEARCH,risk regime indicators,NOT_READY,risk regime module,Dynamic cash reserve in stress.,Needs regime model.,TRUE,FALSE
+REAL_POSITION_SYNC_REQUIRED,broker/ledger sync,NOT_READY,broker position sync,Reconcile planned vs actual positions.,No real sync currently.,TRUE,FALSE

@@ -1,0 +1,7 @@
+﻿input_name,required_or_optional,available_count,missing_count,coverage_pct,impact_if_missing,status
+v18_53b_decision_state_research,REQUIRED,20,0,100.00,cannot inherit entry context,OK
+latest_price_date,REQUIRED,20,0,100.00,timing/watch context weak,OK
+position_context,REQUIRED,20,0,100.00,trim/exit execution-like states blocked,NOT_BUILT_YET
+cost_basis,REQUIRED,0,20,0.00,PnL-aware exit watch unavailable,NOT_BUILT_YET
+holding_quantity,REQUIRED,0,20,0.00,position-aware exits unavailable,NOT_BUILT_YET
+event_risk,OPTIONAL,0,20,0.00,event-risk exit watch less specific,OPTIONAL_MISSING

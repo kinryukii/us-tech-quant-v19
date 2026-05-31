@@ -1,0 +1,9 @@
+﻿rule_name,trigger,required_inputs,output_state,current_implementability,missing_inputs,research_only
+DROP_BELOW_MA20_TRIM_WATCH,price < MA20 with risk confirmation,"latest_close,ma20,risk flags",TRIM_CANDIDATE_RESEARCH,PARTIAL,real position/cost basis,TRUE
+DROP_BELOW_MA50_EXIT_WATCH,price < MA50 with confirmation,"latest_close,ma50,risk flags",EXIT_CANDIDATE_RESEARCH,NOT_READY,ma50 + position context,TRUE
+RANK_DROPS_OUT_OF_TOP20_HOLD_WATCH,rank > 20 sustained,rank history,HOLD_CANDIDATE_RESEARCH,PARTIAL,rank history persistence,TRUE
+RANK_DROPS_OUT_OF_TOP50_EXIT_CANDIDATE,rank > 50 sustained,rank history,EXIT_CANDIDATE_RESEARCH,PARTIAL,rank history persistence,TRUE
+EVENT_RISK_TRIM_OR_SKIP,high risk event window,event risk/status,SKIP_EVENT_RISK,PARTIAL,ticker-level event certainty,TRUE
+EXTREME_EXTENSION_TAKE_PROFIT_WATCH,extension threshold breached,distance/high fields,TRIM_CANDIDATE_RESEARCH,PARTIAL,position + threshold tuning,TRUE
+DATA_SOURCE_RISK_EXIT_WATCH,source quality degrades,source gate + data quality,SKIP_SOURCE_RISK,READY,none,TRUE
+DELISTED_OR_UNAVAILABLE_EXIT_BLOCK,delisted/unavailable signal,data availability flags,SKIP_DATA_RISK,READY,none,TRUE

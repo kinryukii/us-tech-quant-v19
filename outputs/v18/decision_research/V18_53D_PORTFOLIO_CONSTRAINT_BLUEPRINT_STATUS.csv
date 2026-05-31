@@ -1,0 +1,11 @@
+﻿constraint_name,current_status,required_inputs,missing_inputs,official_execution_allowed,notes
+equal_weight_research,BLUEPRINT_ONLY,top20 + risk gates,position caps,FALSE,Research blueprint only; no official execution in V18.53D v0.
+rank_weight_research,BLUEPRINT_ONLY,rank history + risk gates,rank persistence model,FALSE,Research blueprint only; no official execution in V18.53D v0.
+signal_confidence_weight_research,BLUEPRINT_ONLY,D1/D2 + forward evidence,completed forward evidence,FALSE,Research blueprint only; no official execution in V18.53D v0.
+volatility_adjusted_weight_research,BLUEPRINT_ONLY,volatility measures,volatility data contract,FALSE,Research blueprint only; no official execution in V18.53D v0.
+sector_cap_research,BLUEPRINT_ONLY,sector mapping + weights,sector classification,FALSE,Research blueprint only; no official execution in V18.53D v0.
+single_name_cap_research,BLUEPRINT_ONLY,target weights,position feed,FALSE,Research blueprint only; no official execution in V18.53D v0.
+cash_reserve_research,BLUEPRINT_ONLY,risk regime indicators,risk regime module,FALSE,Research blueprint only; no official execution in V18.53D v0.
+real_position_sync,BLUEPRINT_ONLY,broker/ledger sync,broker position sync,FALSE,Research blueprint only; no official execution in V18.53D v0.
+simulated_position_ledger,BLUEPRINT_ONLY,real position feed,position feed + broker snapshot,FALSE,Research blueprint only; no official execution in V18.53D v0.
+portfolio_backtest_later,NOT_READY,"position ledger, sizing inputs, constraints","real/simulated position context, cost basis, qty, weights",FALSE,Research blueprint only; no official execution in V18.53D v0.

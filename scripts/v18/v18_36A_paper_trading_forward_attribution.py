@@ -16,6 +16,8 @@ from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
 
+PATCH_VERSION = "V18.36A-R1"
+PATCH_NAME = "SIGNAL_TRACKING_REFRESH_INTEGRATION"
 
 OFFICIAL_DECISION_IMPACT = "NONE"
 AUTO_TRADE = "DISABLED"
@@ -614,6 +616,28 @@ def main() -> int:
         "forbidden_modified": "FALSE",
     }
 
+    # R1 source-gate checks (reporting-only; no ranking/action mutations)
+    read50b = {}
+    read50b_path = root / "outputs/v18/ops/V18_50B_R2_READ_FIRST.txt"
+    if read50b_path.exists():
+        for ln in read50b_path.read_text(encoding="utf-8", errors="replace").splitlines():
+            if ":" in ln:
+                k, v = ln.split(":", 1)
+                read50b[k.strip().upper()] = v.strip()
+    source_gate_ok = (
+        read50b.get("STATUS") == "PASS"
+        and read50b.get("PATCH_VERSION") == "V18.50B-R2"
+        and read50b.get("SOLE_WRITER_AUDIT_OK") == "TRUE"
+        and read50b.get("CURRENT_TOP20_WRITE_ALLOWED") == "TRUE"
+    )
+    current_top20_found = len(top_candidates_raw) > 0
+    current_ranked_found = len(ranked_candidates_raw) > 0
+    top20_count = len(top_candidates_raw)
+    ranked_count = len(ranked_candidates_raw)
+    top20_tickers = [str(r.get("ticker", "")).strip().upper() for r in sorted(top_candidates_raw, key=lambda x: as_int(x.get("rank")))]
+    ranked_tickers = [str(r.get("ticker", "")).strip().upper() for r in sorted(ranked_candidates_raw, key=lambda x: as_int(x.get("rank")))[:top20_count]]
+    top20_consistent = top20_tickers == ranked_tickers if current_top20_found and current_ranked_found else False
+
     entry_fields = [
         "paper_run_id", "signal_date", "portfolio_name", "ticker", "candidate_rank", "candidate_score",
         "factor_score", "technical_timing_score", "entry_price", "entry_price_date", "entry_price_source",
@@ -716,11 +740,35 @@ This is paper trading only. No real orders were created. No broker/API/account/t
 
     read_first_lines = [
         f"STATUS: {status}",
+        f"PATCH_VERSION: {PATCH_VERSION}",
+        f"PATCH_NAME: {PATCH_NAME}",
+        f"SIGNAL_TRACKING_REFRESHED: {str(not status.startswith('FAIL_')).upper()}",
+        f"CURRENT_WORKFLOW_REFRESH_OK: {str(source_gate_ok and current_top20_found and current_ranked_found and top20_consistent).upper()}",
+        f"LATEST_REFRESH_TIME: {generated_at}",
         f"RUN_ID: {run_id}",
         f"UPDATE_PAPER_TRADING_LEDGER: {str(bool(args.update_paper_trading_ledger)).upper()}",
         f"USE_YFINANCE_FOR_PAPER_TRADING_PRICES: {str(bool(args.use_yfinance_for_paper_trading_prices)).upper()}",
         f"LATEST_SIGNAL_DATE: {signal_date}",
         f"LATEST_FREEZE_COUNT: {len(latest_freeze)}",
+        f"FREEZE_LEDGER_ROWS: {len(latest_freeze)}",
+        f"FORWARD_RETURNS_ROWS: {len(forward_rows)}",
+        f"PAPER_ENTRY_PLAN_ROWS: {len(entry_rows)}",
+        f"PAPER_POSITIONS_PREVIEW_ROWS: {len(entry_rows)}",
+        f"SOURCE_GATE_OK: {str(source_gate_ok).upper()}",
+        f"CURRENT_TOP20_FOUND: {str(current_top20_found).upper()}",
+        f"CURRENT_TOP20_ROW_COUNT: {top20_count}",
+        f"CURRENT_RANKED_FOUND: {str(current_ranked_found).upper()}",
+        f"CURRENT_RANKED_ROW_COUNT: {ranked_count}",
+        "OFFICIAL_RANKING_CHANGED: FALSE",
+        "FACTOR_WEIGHTS_CHANGED: FALSE",
+        "TOP20_ALIAS_WRITTEN: FALSE",
+        "CURRENT_RANKED_ALIAS_WRITTEN: FALSE",
+        "ACTION_PACKET_CHANGED: FALSE",
+        "TRADING_EXECUTION_ALLOWED: FALSE",
+        "BROKER_API_USED: FALSE",
+        "ORDER_EXECUTION_USED: FALSE",
+        f"AUTO_TRADE: {AUTO_TRADE}",
+        f"AUTO_SELL: {AUTO_SELL}",
         f"CURRENT_FULL_CANDIDATE_COUNT: {len(candidates)}",
         f"CURRENT_TOP_CANDIDATE_COUNT: {len(top_candidates_raw)}",
         f"PAPER_PORTFOLIO_COUNT: {len(config_rows)}",
@@ -749,8 +797,7 @@ This is paper trading only. No real orders were created. No broker/API/account/t
         f"BENCHMARK_COMPARISON_CSV: {paths['benchmark']}",
         f"SUMMARY_CSV: {paths['summary']}",
         f"OFFICIAL_DECISION_IMPACT: {OFFICIAL_DECISION_IMPACT}",
-        f"AUTO_TRADE: {AUTO_TRADE}",
-        f"AUTO_SELL: {AUTO_SELL}",
+        "FINAL_NEXT_STEP: V18.52A_RECHECK_OR_V18.52B_SIGNAL_HARNESS_IF_READY",
         "FORBIDDEN_MODIFIED: FALSE",
     ]
     write_text(paths["read_first"], "\n".join(read_first_lines) + "\n")

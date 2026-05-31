@@ -1,0 +1,9 @@
+﻿input_name,required_or_optional,available_count,missing_count,coverage_pct,impact_if_missing,status
+rank,REQUIRED,20,0,100.00,cannot order decisions,OK
+composite_candidate_score,REQUIRED,20,0,100.00,reduced ranking context,OK
+d1_pullback_candidate_flag,REQUIRED,20,0,100.00,entry-state ambiguity,OK
+d2_momentum_candidate_flag,REQUIRED,20,0,100.00,entry-state ambiguity,OK
+v18_52b_forward_status,REQUIRED,20,0,100.00,confidence gating unavailable,OK
+factor_score,OPTIONAL,20,0,100.00,weaker ranking interpretation,PARTIAL
+technical_score,OPTIONAL,20,0,100.00,weaker timing interpretation,PARTIAL
+position_context,REQUIRED,0,20,0.00,hold/trim/exit not executable,NOT_BUILT_YET

@@ -1,0 +1,7 @@
+﻿module_id,module_name,purpose,prerequisites,expected_outputs,risk_level,recommended_model,reason
+V18.53B,Trading Decision Matrix v0,daily research decision-state engine,V18.53A blueprint + source gates pass,research decision state panel,MEDIUM,GPT-5.3-Codex medium,Converts blueprint to deterministic research states.
+V18.53C,Exit Strategy Matrix v0,exit/trim research-state engine,V18.53B + position inputs partial,research exit state panel,HIGH,GPT-5.3-Codex medium,Exit precedence requires stricter risk controls.
+V18.53D,Position/Portfolio Matrix v0,research-only sizing policy matrix,V18.53C + position data contracts,research position sizing panel,HIGH,GPT-5.3-Codex medium,Sizing requires complete position data.
+V18.52B-RERUN,Rerun signal-level harness after cache refresh,refresh forward evidence availability,price cache freshness update,updated forward-return coverage,MEDIUM,GPT-5.3-Codex medium,Current V18.52B forward windows are pending.
+V18.52C-LATER,Portfolio-level backtest later,portfolio harness once rules exist,V18.53B/C/D available,portfolio backtest research outputs,HIGH,GPT-5.3-Codex medium,Must follow rule-module completion.
+V18.60-LATER,Candidate promotion/dynamic weight research,promotion/weight research stage,portfolio evidence + governance,promotion/weight research report,HIGH,GPT-5.3-Codex medium,Not allowed until prior modules mature.

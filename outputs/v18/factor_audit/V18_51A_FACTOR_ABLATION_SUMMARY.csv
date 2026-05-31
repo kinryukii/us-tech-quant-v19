@@ -1,0 +1,2 @@
+﻿scenario_name,scenario_type,top20_overlap_count,top20_changed_count,rank_shift_avg,rank_shift_max,new_entries,dropped_entries,notes_on_formula_confidence
+REMOVE_COMPONENT_EXACT_FORMULA,EXACT_COMPONENT_ABLATION,,,,,,,INSUFFICIENT_FORMULA_EVIDENCE

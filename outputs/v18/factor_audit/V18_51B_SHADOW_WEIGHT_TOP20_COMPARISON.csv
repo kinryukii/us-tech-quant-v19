@@ -1,0 +1,5 @@
+﻿scenario_name,scenario_type,formula_confidence,official_top20_count,shadow_top20_count,top20_overlap_count,top20_changed_count,new_entries,dropped_entries,avg_abs_rank_delta_top20,max_abs_rank_delta_top20,avg_shadow_score_top20,notes
+CURRENT_BASELINE,BASELINE,OFFICIAL_BASELINE,20,20,20,0,,,0.000000,0.000000,-10.500000,Uses existing official rank as baseline mirror; no formula rewrite.
+COMPOSITE_ONLY_BASELINE,BASELINE,OFFICIAL_BASELINE,20,20,20,0,,,0.000000,0.000000,2.305615,Sort proxy by existing composite score only.
+RISK_CONTROL_PROXY,PROXY_SHADOW_SCENARIO,LOW_PROXY,20,20,20,0,,,0.000000,0.000000,2.235615,Proxy composite score with risk/source/freshness penalties.
+ENTRY_SIGNAL_AWARE_PROXY,ENTRY_SIGNAL_OVERLAY_PROXY,LOW_PROXY,20,20,20,0,,,0.800000,4.000000,2.365615,Research-only overlay bonus from D1/D2 entry signals; not official ranking factor.

@@ -1,0 +1,81 @@
+﻿ticker,rule_name,rule_applied,input_evidence,output_effect,precedence_rank,notes
+VIAV,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,d1_ok=True,d2_ok=True,v52b_ok=True,v53a_ok=True",gate pass,1,Source gate overrides all.
+VIAV,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+VIAV,FORWARD_EVIDENCE_GUARD,TRUE,FORWARD_20D_COMPLETE_COUNT=0,confidence capped to UNVALIDATED/LOW,8,Applied.
+VIAV,NO_ENTRY_SIGNAL,TRUE,"d1=false,d2=false",WAIT_CONFIRMATION,6,Applied.
+BW,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,d1_ok=True,d2_ok=True,v52b_ok=True,v53a_ok=True",gate pass,1,Source gate overrides all.
+BW,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+BW,FORWARD_EVIDENCE_GUARD,TRUE,FORWARD_20D_COMPLETE_COUNT=0,confidence capped to UNVALIDATED/LOW,8,Applied.
+BW,NO_ENTRY_SIGNAL,TRUE,"d1=false,d2=false",WAIT_CONFIRMATION,6,Applied.
+AEHR,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,d1_ok=True,d2_ok=True,v52b_ok=True,v53a_ok=True",gate pass,1,Source gate overrides all.
+AEHR,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+AEHR,FORWARD_EVIDENCE_GUARD,TRUE,FORWARD_20D_COMPLETE_COUNT=0,confidence capped to UNVALIDATED/LOW,8,Applied.
+AEHR,ENTRY_D1_ONLY,TRUE,"d1=true,d2=false",BUY_CANDIDATE_RESEARCH,6,Applied.
+INTC,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,d1_ok=True,d2_ok=True,v52b_ok=True,v53a_ok=True",gate pass,1,Source gate overrides all.
+INTC,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+INTC,FORWARD_EVIDENCE_GUARD,TRUE,FORWARD_20D_COMPLETE_COUNT=0,confidence capped to UNVALIDATED/LOW,8,Applied.
+INTC,ENTRY_D1_ONLY,TRUE,"d1=true,d2=false",BUY_CANDIDATE_RESEARCH,6,Applied.
+SITM,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,d1_ok=True,d2_ok=True,v52b_ok=True,v53a_ok=True",gate pass,1,Source gate overrides all.
+SITM,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+SITM,FORWARD_EVIDENCE_GUARD,TRUE,FORWARD_20D_COMPLETE_COUNT=0,confidence capped to UNVALIDATED/LOW,8,Applied.
+SITM,ENTRY_D1_ONLY,TRUE,"d1=true,d2=false",BUY_CANDIDATE_RESEARCH,6,Applied.
+FORM,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,d1_ok=True,d2_ok=True,v52b_ok=True,v53a_ok=True",gate pass,1,Source gate overrides all.
+FORM,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+FORM,FORWARD_EVIDENCE_GUARD,TRUE,FORWARD_20D_COMPLETE_COUNT=0,confidence capped to UNVALIDATED/LOW,8,Applied.
+FORM,NO_ENTRY_SIGNAL,TRUE,"d1=false,d2=false",WAIT_CONFIRMATION,6,Applied.
+TSEM,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,d1_ok=True,d2_ok=True,v52b_ok=True,v53a_ok=True",gate pass,1,Source gate overrides all.
+TSEM,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+TSEM,FORWARD_EVIDENCE_GUARD,TRUE,FORWARD_20D_COMPLETE_COUNT=0,confidence capped to UNVALIDATED/LOW,8,Applied.
+TSEM,ENTRY_D1_ONLY,TRUE,"d1=true,d2=false",BUY_CANDIDATE_RESEARCH,6,Applied.
+LITE,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,d1_ok=True,d2_ok=True,v52b_ok=True,v53a_ok=True",gate pass,1,Source gate overrides all.
+LITE,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+LITE,FORWARD_EVIDENCE_GUARD,TRUE,FORWARD_20D_COMPLETE_COUNT=0,confidence capped to UNVALIDATED/LOW,8,Applied.
+LITE,NO_ENTRY_SIGNAL,TRUE,"d1=false,d2=false",WAIT_CONFIRMATION,6,Applied.
+WOLF,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,d1_ok=True,d2_ok=True,v52b_ok=True,v53a_ok=True",gate pass,1,Source gate overrides all.
+WOLF,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+WOLF,FORWARD_EVIDENCE_GUARD,TRUE,FORWARD_20D_COMPLETE_COUNT=0,confidence capped to UNVALIDATED/LOW,8,Applied.
+WOLF,NO_ENTRY_SIGNAL,TRUE,"d1=false,d2=false",WAIT_CONFIRMATION,6,Applied.
+BE,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,d1_ok=True,d2_ok=True,v52b_ok=True,v53a_ok=True",gate pass,1,Source gate overrides all.
+BE,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+BE,FORWARD_EVIDENCE_GUARD,TRUE,FORWARD_20D_COMPLETE_COUNT=0,confidence capped to UNVALIDATED/LOW,8,Applied.
+BE,ENTRY_D1_ONLY,TRUE,"d1=true,d2=false",BUY_CANDIDATE_RESEARCH,6,Applied.
+POWL,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,d1_ok=True,d2_ok=True,v52b_ok=True,v53a_ok=True",gate pass,1,Source gate overrides all.
+POWL,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+POWL,FORWARD_EVIDENCE_GUARD,TRUE,FORWARD_20D_COMPLETE_COUNT=0,confidence capped to UNVALIDATED/LOW,8,Applied.
+POWL,ENTRY_D1_ONLY,TRUE,"d1=true,d2=false",BUY_CANDIDATE_RESEARCH,6,Applied.
+ACLS,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,d1_ok=True,d2_ok=True,v52b_ok=True,v53a_ok=True",gate pass,1,Source gate overrides all.
+ACLS,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+ACLS,FORWARD_EVIDENCE_GUARD,TRUE,FORWARD_20D_COMPLETE_COUNT=0,confidence capped to UNVALIDATED/LOW,8,Applied.
+ACLS,ENTRY_D1_ONLY,TRUE,"d1=true,d2=false",BUY_CANDIDATE_RESEARCH,6,Applied.
+AMKR,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,d1_ok=True,d2_ok=True,v52b_ok=True,v53a_ok=True",gate pass,1,Source gate overrides all.
+AMKR,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+AMKR,FORWARD_EVIDENCE_GUARD,TRUE,FORWARD_20D_COMPLETE_COUNT=0,confidence capped to UNVALIDATED/LOW,8,Applied.
+AMKR,NO_ENTRY_SIGNAL,TRUE,"d1=false,d2=false",WAIT_CONFIRMATION,6,Applied.
+MTZ,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,d1_ok=True,d2_ok=True,v52b_ok=True,v53a_ok=True",gate pass,1,Source gate overrides all.
+MTZ,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+MTZ,FORWARD_EVIDENCE_GUARD,TRUE,FORWARD_20D_COMPLETE_COUNT=0,confidence capped to UNVALIDATED/LOW,8,Applied.
+MTZ,NO_ENTRY_SIGNAL,TRUE,"d1=false,d2=false",WAIT_CONFIRMATION,6,Applied.
+VECO,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,d1_ok=True,d2_ok=True,v52b_ok=True,v53a_ok=True",gate pass,1,Source gate overrides all.
+VECO,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+VECO,FORWARD_EVIDENCE_GUARD,TRUE,FORWARD_20D_COMPLETE_COUNT=0,confidence capped to UNVALIDATED/LOW,8,Applied.
+VECO,ENTRY_D1_ONLY,TRUE,"d1=true,d2=false",BUY_CANDIDATE_RESEARCH,6,Applied.
+PUMP,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,d1_ok=True,d2_ok=True,v52b_ok=True,v53a_ok=True",gate pass,1,Source gate overrides all.
+PUMP,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+PUMP,FORWARD_EVIDENCE_GUARD,TRUE,FORWARD_20D_COMPLETE_COUNT=0,confidence capped to UNVALIDATED/LOW,8,Applied.
+PUMP,NO_ENTRY_SIGNAL,TRUE,"d1=false,d2=false",WAIT_CONFIRMATION,6,Applied.
+ICHR,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,d1_ok=True,d2_ok=True,v52b_ok=True,v53a_ok=True",gate pass,1,Source gate overrides all.
+ICHR,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+ICHR,FORWARD_EVIDENCE_GUARD,TRUE,FORWARD_20D_COMPLETE_COUNT=0,confidence capped to UNVALIDATED/LOW,8,Applied.
+ICHR,ENTRY_D1_ONLY,TRUE,"d1=true,d2=false",BUY_CANDIDATE_RESEARCH,6,Applied.
+VRT,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,d1_ok=True,d2_ok=True,v52b_ok=True,v53a_ok=True",gate pass,1,Source gate overrides all.
+VRT,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+VRT,FORWARD_EVIDENCE_GUARD,TRUE,FORWARD_20D_COMPLETE_COUNT=0,confidence capped to UNVALIDATED/LOW,8,Applied.
+VRT,NO_ENTRY_SIGNAL,TRUE,"d1=false,d2=false",WAIT_CONFIRMATION,6,Applied.
+COHR,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,d1_ok=True,d2_ok=True,v52b_ok=True,v53a_ok=True",gate pass,1,Source gate overrides all.
+COHR,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+COHR,FORWARD_EVIDENCE_GUARD,TRUE,FORWARD_20D_COMPLETE_COUNT=0,confidence capped to UNVALIDATED/LOW,8,Applied.
+COHR,ENTRY_D1_ONLY,TRUE,"d1=true,d2=false",BUY_CANDIDATE_RESEARCH,6,Applied.
+TTMI,SOURCE_GATE_CHECK,TRUE,"source_gate_ok=True,chain_ok=True,d1_ok=True,d2_ok=True,v52b_ok=True,v53a_ok=True",gate pass,1,Source gate overrides all.
+TTMI,SOURCE_INVALIDITY_OVERRIDE,FALSE,PASS,none,1,Not applied.
+TTMI,FORWARD_EVIDENCE_GUARD,TRUE,FORWARD_20D_COMPLETE_COUNT=0,confidence capped to UNVALIDATED/LOW,8,Applied.
+TTMI,ENTRY_D1_D2_BOTH,TRUE,"d1=true,d2=true",BUY_CANDIDATE_RESEARCH,6,Applied.
