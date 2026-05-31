@@ -1,0 +1,15 @@
+# V18.50D-2 simulation entry strategy matrix (research-only)
+
+- STATUS: `PASS`
+- PATCH_VERSION: `V18.50D-2-R1`
+- SOURCE_GATE_V18_50B_R2_OK: `TRUE`
+- READABILITY_GATE_V18_50C_R1_OK: `TRUE`
+- PRIOR_D1_MATRIX_USED: `TRUE`
+- D2_INTERNAL_PULLBACK_RECOMPUTE_DISABLED: `TRUE`
+
+- BASELINE_TOP20 and PULLBACK_10D_20D rows are inherited from V18.50D-1-R1 matrix.
+- MOMENTUM_BREAKOUT rows are computed by V18.50D-2-R1 only.
+
+- BASELINE_TOP20 rows: `20`
+- PULLBACK_10D_20D rows: `20`
+- MOMENTUM_BREAKOUT rows: `20`
