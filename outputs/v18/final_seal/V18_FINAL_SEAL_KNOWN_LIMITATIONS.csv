@@ -1,0 +1,10 @@
+﻿limitation,severity
+"V18 is a research framework baseline, not a live trading system.",KNOWN_LIMITATION
+V18.52B forward returns are pending due signal-date and local price-cache freshness mismatch.,KNOWN_LIMITATION
+No real/simulated position ledger is currently built into active decision pipeline.,KNOWN_LIMITATION
+Exit matrix is blocked by no position context.,KNOWN_LIMITATION
+Position/portfolio matrix is blocked by missing position context and portfolio backtest readiness.,KNOWN_LIMITATION
+Portfolio-level backtest is not implemented.,KNOWN_LIMITATION
+Official ranking formula evidence is insufficient for full exact ablation or official dynamic weight rewrite.,KNOWN_LIMITATION
+V18 should not be expanded further unless a blocking defect is found.,KNOWN_LIMITATION
+Next recommended phase is V19 cleanup/consolidation.,KNOWN_LIMITATION

@@ -54,6 +54,7 @@ param(
     [switch]$RunResidualActionWarningResolver,
     [switch]$ApplyResidualActionWarningResolver,
     [switch]$RunFactorGovernanceRegistry,
+    [switch]$RunFactorImpactAblationAudit,
     [switch]$RunTop20PriorityTracker,
     [switch]$RunTop20EventEarningsRisk,
     [switch]$RunTop20EventCoverageRepair,
@@ -67,6 +68,14 @@ param(
     [switch]$RunDailyOperatorActionEntry,
     [switch]$RunDailyOperatorReadabilityLock,
     [switch]$RunSimulationEntryStrategyMatrix,
+    [switch]$RunShadowWeightSimulation,
+    [switch]$RunBacktestReadinessAudit,
+    [switch]$RunSignalLevelBacktestHarness,
+    [switch]$RunTradingDecisionBlueprint,
+    [switch]$RunTradingDecisionMatrix,
+    [switch]$RunExitStrategyMatrix,
+    [switch]$RunPositionPortfolioMatrix,
+    [switch]$RunV18FinalSeal,
     [switch]$RunUniverseRollingScan,
     [switch]$UseYFinanceForRollingScan,
     [switch]$ForceSameDayPromotion,
@@ -87,6 +96,7 @@ $Run15B = Join-Path $Root "scripts\v18\run_v18_15B_current_daily_with_manual_fee
 $Run16F = Join-Path $Root "scripts\v18\run_v18_16F_current_daily_with_rolling_universe_scan.ps1"
 $Run19A = Join-Path $Root "scripts\v18\run_v18_19A_daily_readability_refactor.ps1"
 $Run47A = Join-Path $Root "scripts\v18\run_v18_47A_factor_governance_registry.ps1"
+$Run51A = Join-Path $Root "scripts\v18\run_v18_51A_factor_impact_ablation_audit.ps1"
 $Run47B = Join-Path $Root "scripts\v18\run_v18_47B_top20_priority_tracker.ps1"
 $Run47C = Join-Path $Root "scripts\v18\run_v18_47C_top20_event_earnings_risk_layer.ps1"
 $Run47CR1 = Join-Path $Root "scripts\v18\run_v18_47C_R1_event_source_coverage_repair.ps1"
@@ -100,6 +110,15 @@ $Run49D = Join-Path $Root "scripts\v18\run_v18_49D_real_trade_upload_ledger.ps1"
 $Run50A = Join-Path $Root "scripts\v18\run_v18_50A_daily_operator_action_entry.ps1"
 $Run50C = Join-Path $Root "scripts\v18\run_v18_50C_daily_operator_readability_and_source_audit_lock.ps1"
 $Run50D1 = Join-Path $Root "scripts\v18\run_v18_50D1_pullback_10d_20d_research_strategy.ps1"
+$Run50D2 = Join-Path $Root "scripts\v18\run_v18_50D2_momentum_breakout_research_strategy.ps1"
+$Run51B = Join-Path $Root "scripts\v18\run_v18_51B_shadow_weight_simulation.ps1"
+$Run52A = Join-Path $Root "scripts\v18\run_v18_52A_backtest_readiness_audit.ps1"
+$Run52B = Join-Path $Root "scripts\v18\run_v18_52B_signal_level_backtest_harness.ps1"
+$Run53A = Join-Path $Root "scripts\v18\run_v18_53A_trading_decision_exit_position_blueprint.ps1"
+$Run53B = Join-Path $Root "scripts\v18\run_v18_53B_trading_decision_matrix_v0.ps1"
+$Run53C = Join-Path $Root "scripts\v18\run_v18_53C_exit_strategy_matrix_v0.ps1"
+$Run53D = Join-Path $Root "scripts\v18\run_v18_53D_position_portfolio_matrix_v0.ps1"
+$RunFinalSeal = Join-Path $Root "scripts\v18\run_v18_final_seal_research_baseline.ps1"
 $Script50B = Join-Path $Root "scripts\v18\v18_50B_current_alias_authoritative_source_repair.py"
 
 if (-not (Test-Path $Python)) { throw "Missing Python executable: $Python" }
@@ -113,6 +132,7 @@ if ($RunManualFeedback -and -not (Test-Path $Run15B)) { throw "Missing V18.15B w
 if ($RunUniverseRollingScan -and -not (Test-Path $Run16F)) { throw "Missing V18.16F wrapper: $Run16F" }
 if (-not (Test-Path $Run19A)) { throw "Missing V18.19A wrapper: $Run19A" }
 if ($RunFactorGovernanceRegistry -and -not (Test-Path $Run47A)) { throw "Missing V18.47A wrapper: $Run47A" }
+if ($RunFactorImpactAblationAudit -and -not (Test-Path $Run51A)) { throw "Missing V18.51A wrapper: $Run51A" }
 if ($RunTop20PriorityTracker -and -not (Test-Path $Run47B)) { throw "Missing V18.47B wrapper: $Run47B" }
 if ($RunTop20EventEarningsRisk -and -not (Test-Path $Run47C)) { throw "Missing V18.47C wrapper: $Run47C" }
 if ($RunTop20EventCoverageRepair -and -not (Test-Path $Run47CR1)) { throw "Missing V18.47C-R1 wrapper: $Run47CR1" }
@@ -126,6 +146,15 @@ if ($RunRealTradeUploadLedger -and -not (Test-Path $Run49D)) { throw "Missing V1
 if ($RunDailyOperatorActionEntry -and -not (Test-Path $Run50A)) { throw "Missing V18.50A wrapper: $Run50A" }
 if ($RunDailyOperatorReadabilityLock -and -not (Test-Path $Run50C)) { throw "Missing V18.50C wrapper: $Run50C" }
 if ($RunSimulationEntryStrategyMatrix -and -not (Test-Path $Run50D1)) { throw "Missing V18.50D-1 wrapper: $Run50D1" }
+if ($RunSimulationEntryStrategyMatrix -and -not (Test-Path $Run50D2)) { throw "Missing V18.50D-2 wrapper: $Run50D2" }
+if ($RunShadowWeightSimulation -and -not (Test-Path $Run51B)) { throw "Missing V18.51B wrapper: $Run51B" }
+if ($RunBacktestReadinessAudit -and -not (Test-Path $Run52A)) { throw "Missing V18.52A wrapper: $Run52A" }
+if ($RunSignalLevelBacktestHarness -and -not (Test-Path $Run52B)) { throw "Missing V18.52B wrapper: $Run52B" }
+if ($RunTradingDecisionBlueprint -and -not (Test-Path $Run53A)) { throw "Missing V18.53A wrapper: $Run53A" }
+if ($RunTradingDecisionMatrix -and -not (Test-Path $Run53B)) { throw "Missing V18.53B wrapper: $Run53B" }
+if ($RunExitStrategyMatrix -and -not (Test-Path $Run53C)) { throw "Missing V18.53C wrapper: $Run53C" }
+if ($RunPositionPortfolioMatrix -and -not (Test-Path $Run53D)) { throw "Missing V18.53D wrapper: $Run53D" }
+if ($RunV18FinalSeal -and -not (Test-Path $RunFinalSeal)) { throw "Missing V18 final seal wrapper: $RunFinalSeal" }
 if (-not (Test-Path $Script50B)) { throw "Missing V18.50B repair script: $Script50B" }
 
 $RefreshModeExplicit = $PSBoundParameters.ContainsKey("RefreshMode")
@@ -137,7 +166,12 @@ $ManualModeExplicit = (
     $RunTop20OptionsRiskRadar -or $RunFactorWeightBuySellBacktest -or
     $RunSimulationPolicyWeightEngine -or $RunDualBookActionPlanner -or
     $RunRealTradeUploadLedger -or $RunDailyOperatorActionEntry -or
-    $RunDailyOperatorReadabilityLock -or $RunSimulationEntryStrategyMatrix
+    $RunDailyOperatorReadabilityLock -or $RunSimulationEntryStrategyMatrix -or
+    $RunFactorImpactAblationAudit -or $RunShadowWeightSimulation -or
+    $RunBacktestReadinessAudit -or $RunSignalLevelBacktestHarness -or
+    $RunTradingDecisionBlueprint -or $RunTradingDecisionMatrix -or
+    $RunExitStrategyMatrix -or $RunPositionPortfolioMatrix -or
+    $RunV18FinalSeal
 )
 $ApplyRefreshModePreset = $RefreshModeExplicit -or -not $ManualModeExplicit
 if ($ApplyRefreshModePreset) {
@@ -349,6 +383,7 @@ function Invoke-V18_19AReadabilityRefresh {
         Write-Host "V18_35A_UNIVERSE_CANDIDATE_AUDIT_PATH: $(Join-Path $Root 'outputs\v18\read_center\V18_CURRENT_UNIVERSE_TO_CANDIDATE_AUDIT.md')"
     }
     if ($RunPaperTradingForwardAttribution) {
+        Invoke-V18_50BCurrentAliasAuthoritativeSourceRepair
         Write-Host ""
         Write-Host "STEP FINAL: run V18.36A paper trading forward attribution"
         $Run36A = Join-Path $Root "scripts\v18\run_v18_36A_paper_trading_forward_attribution.ps1"
@@ -676,6 +711,141 @@ function Invoke-V18_47AFactorGovernanceRegistry {
     }
 }
 
+function Invoke-V18_51AFactorImpactAblationAudit {
+    if ($RunFactorImpactAblationAudit) {
+        Invoke-V18_50BCurrentAliasAuthoritativeSourceRepair
+        Write-Host ""
+        Write-Host "STEP FINAL: run V18.51A factor impact / ablation audit"
+        & powershell -NoProfile -ExecutionPolicy Bypass -File $Run51A -Root $Root -WriteCurrent
+        if ($LASTEXITCODE -ne 0) {
+            Write-Host "V18_51A_FACTOR_IMPACT_ABLATION_AUDIT_STATUS: NONZERO_EXIT_$LASTEXITCODE"
+            exit $LASTEXITCODE
+        }
+        Write-Host "V18_51A_READ_FIRST_PATH: $(Join-Path $Root 'outputs\v18\ops\V18_51A_READ_FIRST.txt')"
+        Write-Host "V18_51A_CURRENT_REPORT_PATH: $(Join-Path $Root 'outputs\v18\read_center\V18_CURRENT_FACTOR_IMPACT_ABLATION_AUDIT.md')"
+    }
+}
+
+function Invoke-V18_51BShadowWeightSimulation {
+    if ($RunShadowWeightSimulation) {
+        Invoke-V18_50BCurrentAliasAuthoritativeSourceRepair
+        Write-Host ""
+        Write-Host "STEP FINAL: run V18.51B shadow weight simulation"
+        & powershell -NoProfile -ExecutionPolicy Bypass -File $Run51B -Root $Root -WriteCurrent
+        if ($LASTEXITCODE -ne 0) {
+            Write-Host "V18_51B_SHADOW_WEIGHT_SIMULATION_STATUS: NONZERO_EXIT_$LASTEXITCODE"
+            exit $LASTEXITCODE
+        }
+        Write-Host "V18_51B_READ_FIRST_PATH: $(Join-Path $Root 'outputs\v18\ops\V18_51B_READ_FIRST.txt')"
+        Write-Host "V18_51B_CURRENT_REPORT_PATH: $(Join-Path $Root 'outputs\v18\read_center\V18_CURRENT_SHADOW_WEIGHT_SIMULATION.md')"
+    }
+}
+
+function Invoke-V18_52ABacktestReadinessAudit {
+    if ($RunBacktestReadinessAudit) {
+        Invoke-V18_50BCurrentAliasAuthoritativeSourceRepair
+        Write-Host ""
+        Write-Host "STEP FINAL: run V18.52A backtest readiness audit"
+        & powershell -NoProfile -ExecutionPolicy Bypass -File $Run52A -Root $Root -WriteCurrent
+        if ($LASTEXITCODE -ne 0) {
+            Write-Host "V18_52A_BACKTEST_READINESS_AUDIT_STATUS: NONZERO_EXIT_$LASTEXITCODE"
+            exit $LASTEXITCODE
+        }
+        Write-Host "V18_52A_READ_FIRST_PATH: $(Join-Path $Root 'outputs\v18\ops\V18_52A_READ_FIRST.txt')"
+        Write-Host "V18_52A_CURRENT_REPORT_PATH: $(Join-Path $Root 'outputs\v18\read_center\V18_CURRENT_BACKTEST_READINESS_AUDIT.md')"
+    }
+}
+
+function Invoke-V18_52BSignalLevelBacktestHarness {
+    if ($RunSignalLevelBacktestHarness) {
+        Invoke-V18_50BCurrentAliasAuthoritativeSourceRepair
+        Write-Host ""
+        Write-Host "STEP FINAL: run V18.52B signal-level backtest harness"
+        & powershell -NoProfile -ExecutionPolicy Bypass -File $Run52B -Root $Root
+        if ($LASTEXITCODE -ne 0) {
+            Write-Host "V18_52B_SIGNAL_LEVEL_BACKTEST_HARNESS_STATUS: NONZERO_EXIT_$LASTEXITCODE"
+            exit $LASTEXITCODE
+        }
+        Write-Host "V18_52B_READ_FIRST_PATH: $(Join-Path $Root 'outputs\v18\ops\V18_52B_READ_FIRST.txt')"
+        Write-Host "V18_52B_CURRENT_REPORT_PATH: $(Join-Path $Root 'outputs\v18\read_center\V18_CURRENT_SIGNAL_LEVEL_BACKTEST.md')"
+    }
+}
+
+function Invoke-V18_53ATradingDecisionBlueprint {
+    if ($RunTradingDecisionBlueprint) {
+        Invoke-V18_50BCurrentAliasAuthoritativeSourceRepair
+        Write-Host ""
+        Write-Host "STEP FINAL: run V18.53A trading decision/exit/position blueprint"
+        & powershell -NoProfile -ExecutionPolicy Bypass -File $Run53A -Root $Root
+        if ($LASTEXITCODE -ne 0) {
+            Write-Host "V18_53A_TRADING_DECISION_BLUEPRINT_STATUS: NONZERO_EXIT_$LASTEXITCODE"
+            exit $LASTEXITCODE
+        }
+        Write-Host "V18_53A_READ_FIRST_PATH: $(Join-Path $Root 'outputs\v18\ops\V18_53A_READ_FIRST.txt')"
+        Write-Host "V18_53A_CURRENT_REPORT_PATH: $(Join-Path $Root 'outputs\v18\read_center\V18_CURRENT_TRADING_DECISION_BLUEPRINT.md')"
+    }
+}
+
+function Invoke-V18_53BTradingDecisionMatrix {
+    if ($RunTradingDecisionMatrix) {
+        Invoke-V18_50BCurrentAliasAuthoritativeSourceRepair
+        Write-Host ""
+        Write-Host "STEP FINAL: run V18.53B trading decision matrix v0"
+        & powershell -NoProfile -ExecutionPolicy Bypass -File $Run53B -Root $Root
+        if ($LASTEXITCODE -ne 0) {
+            Write-Host "V18_53B_TRADING_DECISION_MATRIX_STATUS: NONZERO_EXIT_$LASTEXITCODE"
+            exit $LASTEXITCODE
+        }
+        Write-Host "V18_53B_READ_FIRST_PATH: $(Join-Path $Root 'outputs\v18\ops\V18_53B_READ_FIRST.txt')"
+        Write-Host "V18_53B_CURRENT_REPORT_PATH: $(Join-Path $Root 'outputs\v18\read_center\V18_CURRENT_TRADING_DECISION_MATRIX.md')"
+    }
+}
+
+function Invoke-V18_53CExitStrategyMatrix {
+    if ($RunExitStrategyMatrix) {
+        Invoke-V18_50BCurrentAliasAuthoritativeSourceRepair
+        Write-Host ""
+        Write-Host "STEP FINAL: run V18.53C exit strategy matrix v0"
+        & powershell -NoProfile -ExecutionPolicy Bypass -File $Run53C -Root $Root
+        if ($LASTEXITCODE -ne 0) {
+            Write-Host "V18_53C_EXIT_STRATEGY_MATRIX_STATUS: NONZERO_EXIT_$LASTEXITCODE"
+            exit $LASTEXITCODE
+        }
+        Write-Host "V18_53C_READ_FIRST_PATH: $(Join-Path $Root 'outputs\v18\ops\V18_53C_READ_FIRST.txt')"
+        Write-Host "V18_53C_CURRENT_REPORT_PATH: $(Join-Path $Root 'outputs\v18\read_center\V18_CURRENT_EXIT_STRATEGY_MATRIX.md')"
+    }
+}
+
+function Invoke-V18_53DPositionPortfolioMatrix {
+    if ($RunPositionPortfolioMatrix) {
+        Invoke-V18_50BCurrentAliasAuthoritativeSourceRepair
+        Write-Host ""
+        Write-Host "STEP FINAL: run V18.53D position/portfolio matrix v0"
+        & powershell -NoProfile -ExecutionPolicy Bypass -File $Run53D -Root $Root
+        if ($LASTEXITCODE -ne 0) {
+            Write-Host "V18_53D_POSITION_PORTFOLIO_MATRIX_STATUS: NONZERO_EXIT_$LASTEXITCODE"
+            exit $LASTEXITCODE
+        }
+        Write-Host "V18_53D_READ_FIRST_PATH: $(Join-Path $Root 'outputs\v18\ops\V18_53D_READ_FIRST.txt')"
+        Write-Host "V18_53D_CURRENT_REPORT_PATH: $(Join-Path $Root 'outputs\v18\read_center\V18_CURRENT_POSITION_PORTFOLIO_MATRIX.md')"
+    }
+}
+
+function Invoke-V18FinalSealResearchBaseline {
+    if ($RunV18FinalSeal) {
+        Invoke-V18_50BCurrentAliasAuthoritativeSourceRepair
+        Write-Host ""
+        Write-Host "STEP FINAL: run V18_FINAL_SEAL research baseline"
+        & powershell -NoProfile -ExecutionPolicy Bypass -File $RunFinalSeal -Root $Root
+        if ($LASTEXITCODE -ne 0) {
+            Write-Host "V18_FINAL_SEAL_STATUS: NONZERO_EXIT_$LASTEXITCODE"
+            exit $LASTEXITCODE
+        }
+        Write-Host "V18_FINAL_SEAL_READ_FIRST_PATH: $(Join-Path $Root 'outputs\v18\ops\V18_FINAL_SEAL_READ_FIRST.txt')"
+        Write-Host "V18_FINAL_SEAL_CURRENT_REPORT_PATH: $(Join-Path $Root 'outputs\v18\read_center\V18_CURRENT_FINAL_SEAL_RESEARCH_BASELINE.md')"
+    }
+}
+
 function Invoke-V18_47BTop20PriorityTracker {
     if ($RunTop20PriorityTracker) {
         Write-Host ""
@@ -868,7 +1038,7 @@ function Invoke-V18_50CDailyOperatorReadabilityLock {
     }
 }
 
-function Invoke-V18_50D1SimulationEntryStrategyMatrix {
+function Invoke-V18_50D2SimulationEntryStrategyMatrix {
     if ($RunSimulationEntryStrategyMatrix) {
         Invoke-V18_50BCurrentAliasAuthoritativeSourceRepair
         Write-Host ""
@@ -886,15 +1056,22 @@ function Invoke-V18_50D1SimulationEntryStrategyMatrix {
             exit $LASTEXITCODE
         }
         Write-Host ""
-        Write-Host "STEP FINAL: run V18.50D-1 pullback 10d/20d research strategy matrix"
+        Write-Host "STEP FINAL: run V18.50D-1 pullback matrix before V18.50D-2 lineage-dependent matrix"
         & powershell -NoProfile -ExecutionPolicy Bypass -File $Run50D1 -ProjectRoot $Root
         if ($LASTEXITCODE -ne 0) {
             Write-Host "V18_50D1_SIMULATION_ENTRY_STRATEGY_MATRIX_STATUS: NONZERO_EXIT_$LASTEXITCODE"
             exit $LASTEXITCODE
         }
-        Write-Host "V18_50D1_READ_FIRST_PATH: $(Join-Path $Root 'outputs\v18\ops\V18_50D1_READ_FIRST.txt')"
-        Write-Host "V18_50D1_MATRIX_PATH: $(Join-Path $Root 'outputs\v18\strategy_research\V18_50D1_SIMULATION_ENTRY_STRATEGY_MATRIX.csv')"
-        Write-Host "V18_50D1_CURRENT_REPORT_PATH: $(Join-Path $Root 'outputs\v18\read_center\V18_CURRENT_SIMULATION_ENTRY_STRATEGY_MATRIX.md')"
+        Write-Host ""
+        Write-Host "STEP FINAL: run V18.50D-2 momentum breakout research strategy matrix"
+        & powershell -NoProfile -ExecutionPolicy Bypass -File $Run50D2 -ProjectRoot $Root
+        if ($LASTEXITCODE -ne 0) {
+            Write-Host "V18_50D2_SIMULATION_ENTRY_STRATEGY_MATRIX_STATUS: NONZERO_EXIT_$LASTEXITCODE"
+            exit $LASTEXITCODE
+        }
+        Write-Host "V18_50D2_READ_FIRST_PATH: $(Join-Path $Root 'outputs\v18\ops\V18_50D2_READ_FIRST.txt')"
+        Write-Host "V18_50D2_MATRIX_PATH: $(Join-Path $Root 'outputs\v18\strategy_research\V18_50D2_SIMULATION_ENTRY_STRATEGY_MATRIX.csv')"
+        Write-Host "V18_50D2_CURRENT_REPORT_PATH: $(Join-Path $Root 'outputs\v18\read_center\V18_CURRENT_SIMULATION_ENTRY_STRATEGY_MATRIX.md')"
     }
 }
 
@@ -995,12 +1172,159 @@ if ($RunDailyOperatorReadabilityLock -and $PSBoundParameters.Count -eq 1) {
 
 if ($RunSimulationEntryStrategyMatrix -and $PSBoundParameters.Count -eq 1) {
     Write-Host "=== V18 CURRENT DAILY COMMAND CENTER START ==="
-    Write-Host "MODE: V18_50D1_SIMULATION_ENTRY_STRATEGY_MATRIX_ONLY"
+    Write-Host "MODE: V18_50D2_SIMULATION_ENTRY_STRATEGY_MATRIX_ONLY"
     Write-Host "OFFICIAL_DECISION_IMPACT: NONE"
     Write-Host "AUTO_TRADE: DISABLED"
     Write-Host "AUTO_SELL: DISABLED"
     Write-Host "RESEARCH_ONLY: TRUE"
-    Invoke-V18_50D1SimulationEntryStrategyMatrix
+    Invoke-V18_50D2SimulationEntryStrategyMatrix
+    exit 0
+}
+
+if ($RunFactorImpactAblationAudit -and $PSBoundParameters.Count -eq 1) {
+    Write-Host "=== V18 CURRENT DAILY COMMAND CENTER START ==="
+    Write-Host "MODE: V18_51A_FACTOR_IMPACT_ABLATION_AUDIT_ONLY"
+    Write-Host "OFFICIAL_DECISION_IMPACT: NONE"
+    Write-Host "AUTO_TRADE: DISABLED"
+    Write-Host "AUTO_SELL: DISABLED"
+    Write-Host "REPORTING_ONLY: TRUE"
+    Invoke-V18_51AFactorImpactAblationAudit
+    exit 0
+}
+
+if ($RunShadowWeightSimulation -and $PSBoundParameters.Count -eq 1) {
+    Write-Host "=== V18 CURRENT DAILY COMMAND CENTER START ==="
+    Write-Host "MODE: V18_51B_SHADOW_WEIGHT_SIMULATION_ONLY"
+    Write-Host "OFFICIAL_DECISION_IMPACT: NONE"
+    Write-Host "AUTO_TRADE: DISABLED"
+    Write-Host "AUTO_SELL: DISABLED"
+    Write-Host "REPORTING_ONLY: TRUE"
+    Invoke-V18_51AFactorImpactAblationAudit
+    Invoke-V18_51BShadowWeightSimulation
+    exit 0
+}
+
+if ($RunBacktestReadinessAudit -and $PSBoundParameters.Count -eq 1) {
+    Write-Host "=== V18 CURRENT DAILY COMMAND CENTER START ==="
+    Write-Host "MODE: V18_52A_BACKTEST_READINESS_AUDIT_ONLY"
+    Write-Host "OFFICIAL_DECISION_IMPACT: NONE"
+    Write-Host "AUTO_TRADE: DISABLED"
+    Write-Host "AUTO_SELL: DISABLED"
+    Write-Host "REPORTING_ONLY: TRUE"
+    Invoke-V18_51AFactorImpactAblationAudit
+    Invoke-V18_51BShadowWeightSimulation
+    Invoke-V18_52ABacktestReadinessAudit
+    Invoke-V18_52BSignalLevelBacktestHarness
+    Invoke-V18_53ATradingDecisionBlueprint
+    exit 0
+}
+
+if ($RunSignalLevelBacktestHarness -and $PSBoundParameters.Count -eq 1) {
+    Write-Host "=== V18 CURRENT DAILY COMMAND CENTER START ==="
+    Write-Host "MODE: V18_52B_SIGNAL_LEVEL_BACKTEST_HARNESS_ONLY"
+    Write-Host "OFFICIAL_DECISION_IMPACT: NONE"
+    Write-Host "AUTO_TRADE: DISABLED"
+    Write-Host "AUTO_SELL: DISABLED"
+    Write-Host "REPORTING_ONLY: TRUE"
+    Invoke-V18_51AFactorImpactAblationAudit
+    Invoke-V18_51BShadowWeightSimulation
+    Invoke-V18_52ABacktestReadinessAudit
+    Invoke-V18_52BSignalLevelBacktestHarness
+    Invoke-V18_53ATradingDecisionBlueprint
+    exit 0
+}
+
+if ($RunTradingDecisionBlueprint -and $PSBoundParameters.Count -eq 1) {
+    Write-Host "=== V18 CURRENT DAILY COMMAND CENTER START ==="
+    Write-Host "MODE: V18_53A_TRADING_DECISION_BLUEPRINT_ONLY"
+    Write-Host "OFFICIAL_DECISION_IMPACT: NONE"
+    Write-Host "AUTO_TRADE: DISABLED"
+    Write-Host "AUTO_SELL: DISABLED"
+    Write-Host "REPORTING_ONLY: TRUE"
+    Invoke-V18_51AFactorImpactAblationAudit
+    Invoke-V18_51BShadowWeightSimulation
+    Invoke-V18_52ABacktestReadinessAudit
+    Invoke-V18_52BSignalLevelBacktestHarness
+    Invoke-V18_53ATradingDecisionBlueprint
+    Invoke-V18_53BTradingDecisionMatrix
+    Invoke-V18_53CExitStrategyMatrix
+    Invoke-V18_53DPositionPortfolioMatrix
+    Invoke-V18FinalSealResearchBaseline
+    exit 0
+}
+
+if ($RunTradingDecisionMatrix -and $PSBoundParameters.Count -eq 1) {
+    Write-Host "=== V18 CURRENT DAILY COMMAND CENTER START ==="
+    Write-Host "MODE: V18_53B_TRADING_DECISION_MATRIX_ONLY"
+    Write-Host "OFFICIAL_DECISION_IMPACT: NONE"
+    Write-Host "AUTO_TRADE: DISABLED"
+    Write-Host "AUTO_SELL: DISABLED"
+    Write-Host "REPORTING_ONLY: TRUE"
+    Invoke-V18_51AFactorImpactAblationAudit
+    Invoke-V18_51BShadowWeightSimulation
+    Invoke-V18_52ABacktestReadinessAudit
+    Invoke-V18_52BSignalLevelBacktestHarness
+    Invoke-V18_53ATradingDecisionBlueprint
+    Invoke-V18_53BTradingDecisionMatrix
+    Invoke-V18_53CExitStrategyMatrix
+    Invoke-V18_53DPositionPortfolioMatrix
+    Invoke-V18FinalSealResearchBaseline
+    exit 0
+}
+
+if ($RunExitStrategyMatrix -and $PSBoundParameters.Count -eq 1) {
+    Write-Host "=== V18 CURRENT DAILY COMMAND CENTER START ==="
+    Write-Host "MODE: V18_53C_EXIT_STRATEGY_MATRIX_ONLY"
+    Write-Host "OFFICIAL_DECISION_IMPACT: NONE"
+    Write-Host "AUTO_TRADE: DISABLED"
+    Write-Host "AUTO_SELL: DISABLED"
+    Write-Host "REPORTING_ONLY: TRUE"
+    Invoke-V18_51AFactorImpactAblationAudit
+    Invoke-V18_51BShadowWeightSimulation
+    Invoke-V18_52ABacktestReadinessAudit
+    Invoke-V18_52BSignalLevelBacktestHarness
+    Invoke-V18_53ATradingDecisionBlueprint
+    Invoke-V18_53BTradingDecisionMatrix
+    Invoke-V18_53CExitStrategyMatrix
+    Invoke-V18_53DPositionPortfolioMatrix
+    Invoke-V18FinalSealResearchBaseline
+    exit 0
+}
+
+if ($RunV18FinalSeal -and $PSBoundParameters.Count -eq 1) {
+    Write-Host "=== V18 CURRENT DAILY COMMAND CENTER START ==="
+    Write-Host "MODE: V18_FINAL_SEAL_RESEARCH_BASELINE_ONLY"
+    Write-Host "OFFICIAL_DECISION_IMPACT: NONE"
+    Write-Host "AUTO_TRADE: DISABLED"
+    Write-Host "AUTO_SELL: DISABLED"
+    Write-Host "REPORTING_ONLY: TRUE"
+    Invoke-V18_51AFactorImpactAblationAudit
+    Invoke-V18_51BShadowWeightSimulation
+    Invoke-V18_52ABacktestReadinessAudit
+    Invoke-V18_52BSignalLevelBacktestHarness
+    Invoke-V18_53ATradingDecisionBlueprint
+    Invoke-V18_53BTradingDecisionMatrix
+    Invoke-V18_53CExitStrategyMatrix
+    Invoke-V18_53DPositionPortfolioMatrix
+    Invoke-V18FinalSealResearchBaseline
+    exit 0
+}
+
+if ($RunPositionPortfolioMatrix -and $PSBoundParameters.Count -eq 1) {
+    Write-Host "=== V18 CURRENT DAILY COMMAND CENTER START ==="
+    Write-Host "MODE: V18_53D_POSITION_PORTFOLIO_MATRIX_ONLY"
+    Write-Host "OFFICIAL_DECISION_IMPACT: NONE"
+    Write-Host "AUTO_TRADE: DISABLED"
+    Write-Host "AUTO_SELL: DISABLED"
+    Write-Host "REPORTING_ONLY: TRUE"
+    Invoke-V18_51AFactorImpactAblationAudit
+    Invoke-V18_51BShadowWeightSimulation
+    Invoke-V18_52ABacktestReadinessAudit
+    Invoke-V18_52BSignalLevelBacktestHarness
+    Invoke-V18_53ATradingDecisionBlueprint
+    Invoke-V18_53BTradingDecisionMatrix
+    Invoke-V18_53CExitStrategyMatrix
+    Invoke-V18_53DPositionPortfolioMatrix
     exit 0
 }
 
@@ -1019,6 +1343,15 @@ if ($RunUniverseRollingScan) {
     $DelegateExit = $LASTEXITCODE
     Invoke-V18_19AReadabilityRefresh
     Invoke-V18_47AFactorGovernanceRegistry
+    Invoke-V18_51AFactorImpactAblationAudit
+    Invoke-V18_51BShadowWeightSimulation
+    Invoke-V18_52ABacktestReadinessAudit
+    Invoke-V18_52BSignalLevelBacktestHarness
+    Invoke-V18_53ATradingDecisionBlueprint
+    Invoke-V18_53BTradingDecisionMatrix
+    Invoke-V18_53CExitStrategyMatrix
+    Invoke-V18_53DPositionPortfolioMatrix
+    Invoke-V18FinalSealResearchBaseline
     Invoke-V18_47BTop20PriorityTracker
     Invoke-V18_47CTop20EventEarningsRisk
     Invoke-V18_47CR1Top20EventCoverageRepair
@@ -1031,7 +1364,7 @@ if ($RunUniverseRollingScan) {
     Invoke-V18_49DRealTradeUploadLedger
     Invoke-V18_50ADailyOperatorActionEntry
     Invoke-V18_50CDailyOperatorReadabilityLock
-    Invoke-V18_50D1SimulationEntryStrategyMatrix
+    Invoke-V18_50D2SimulationEntryStrategyMatrix
     if ($DelegateExit -ne 0) {
         $Read16F = Join-Path $Root "outputs\v18\ops\V18_16F_READ_FIRST.txt"
         $Status16F = ""
@@ -1058,6 +1391,15 @@ if ($RunManualFeedback) {
     $DelegateExit = $LASTEXITCODE
     Invoke-V18_19AReadabilityRefresh
     Invoke-V18_47AFactorGovernanceRegistry
+    Invoke-V18_51AFactorImpactAblationAudit
+    Invoke-V18_51BShadowWeightSimulation
+    Invoke-V18_52ABacktestReadinessAudit
+    Invoke-V18_52BSignalLevelBacktestHarness
+    Invoke-V18_53ATradingDecisionBlueprint
+    Invoke-V18_53BTradingDecisionMatrix
+    Invoke-V18_53CExitStrategyMatrix
+    Invoke-V18_53DPositionPortfolioMatrix
+    Invoke-V18FinalSealResearchBaseline
     Invoke-V18_47BTop20PriorityTracker
     Invoke-V18_47CTop20EventEarningsRisk
     Invoke-V18_47CR1Top20EventCoverageRepair
@@ -1070,7 +1412,7 @@ if ($RunManualFeedback) {
     Invoke-V18_49DRealTradeUploadLedger
     Invoke-V18_50ADailyOperatorActionEntry
     Invoke-V18_50CDailyOperatorReadabilityLock
-    Invoke-V18_50D1SimulationEntryStrategyMatrix
+    Invoke-V18_50D2SimulationEntryStrategyMatrix
     if ($DelegateExit -ne 0 -and $ApplyRefreshModePreset) {
         $FreshnessRead = Join-Path $Root "outputs\v18\ops\V18_CURRENT_RANKED_CANDIDATE_FRESHNESS_READ_FIRST.txt"
         $FreshnessStatus = ""
@@ -1230,6 +1572,15 @@ if ($RunForwardTracker) {
     $ExitCode = $LASTEXITCODE
     Invoke-V18_19AReadabilityRefresh
     Invoke-V18_47AFactorGovernanceRegistry
+    Invoke-V18_51AFactorImpactAblationAudit
+    Invoke-V18_51BShadowWeightSimulation
+    Invoke-V18_52ABacktestReadinessAudit
+    Invoke-V18_52BSignalLevelBacktestHarness
+    Invoke-V18_53ATradingDecisionBlueprint
+    Invoke-V18_53BTradingDecisionMatrix
+    Invoke-V18_53CExitStrategyMatrix
+    Invoke-V18_53DPositionPortfolioMatrix
+    Invoke-V18FinalSealResearchBaseline
     Invoke-V18_47BTop20PriorityTracker
     Invoke-V18_47CTop20EventEarningsRisk
     Invoke-V18_47CR1Top20EventCoverageRepair
@@ -1242,12 +1593,21 @@ if ($RunForwardTracker) {
     Invoke-V18_49DRealTradeUploadLedger
     Invoke-V18_50ADailyOperatorActionEntry
     Invoke-V18_50CDailyOperatorReadabilityLock
-    Invoke-V18_50D1SimulationEntryStrategyMatrix
+    Invoke-V18_50D2SimulationEntryStrategyMatrix
     exit $ExitCode
 }
 
 Invoke-V18_19AReadabilityRefresh
 Invoke-V18_47AFactorGovernanceRegistry
+Invoke-V18_51AFactorImpactAblationAudit
+Invoke-V18_51BShadowWeightSimulation
+Invoke-V18_52ABacktestReadinessAudit
+Invoke-V18_52BSignalLevelBacktestHarness
+Invoke-V18_53ATradingDecisionBlueprint
+Invoke-V18_53BTradingDecisionMatrix
+Invoke-V18_53CExitStrategyMatrix
+Invoke-V18_53DPositionPortfolioMatrix
+Invoke-V18FinalSealResearchBaseline
 Invoke-V18_47BTop20PriorityTracker
 Invoke-V18_47CTop20EventEarningsRisk
 Invoke-V18_47CR1Top20EventCoverageRepair
@@ -1260,5 +1620,5 @@ Invoke-V18_49CDualBookActionPlanner
 Invoke-V18_49DRealTradeUploadLedger
 Invoke-V18_50ADailyOperatorActionEntry
 Invoke-V18_50CDailyOperatorReadabilityLock
-Invoke-V18_50D1SimulationEntryStrategyMatrix
+Invoke-V18_50D2SimulationEntryStrategyMatrix
 exit 0
