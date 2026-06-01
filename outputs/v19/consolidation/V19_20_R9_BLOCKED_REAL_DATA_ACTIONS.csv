@@ -1,0 +1,14 @@
+﻿action_id,blocked_action,blocked_now,reason,required_future_approval,earliest_possible_future_stage
+BLOCKED_REAL_DATA_001,download QQQ/SPY/VIX data,TRUE,R9 is scaffold planning only,future formal gate and local safe input review,V19.20-R10_OR_LATER_DRY_RUN_ONLY
+BLOCKED_REAL_DATA_002,create real benchmark history,TRUE,R9 is scaffold planning only,future formal gate and local safe input review,V19.20-R10_OR_LATER_DRY_RUN_ONLY
+BLOCKED_REAL_DATA_003,create real outcome rows,TRUE,R9 is scaffold planning only,future formal gate and local safe input review,V19.20-R10_OR_LATER_DRY_RUN_ONLY
+BLOCKED_REAL_DATA_004,create real signal history,TRUE,R9 is scaffold planning only,future formal gate and local safe input review,V19.20-R10_OR_LATER_DRY_RUN_ONLY
+BLOCKED_REAL_DATA_005,create real market regime history,TRUE,R9 is scaffold planning only,future formal gate and local safe input review,V19.20-R10_OR_LATER_DRY_RUN_ONLY
+BLOCKED_REAL_DATA_006,calculate forward returns,TRUE,R9 is scaffold planning only,future formal gate and local safe input review,V19.20-R10_OR_LATER_DRY_RUN_ONLY
+BLOCKED_REAL_DATA_007,calculate benchmark-relative returns,TRUE,R9 is scaffold planning only,future formal gate and local safe input review,V19.20-R10_OR_LATER_DRY_RUN_ONLY
+BLOCKED_REAL_DATA_008,calculate hit rate/performance metrics,TRUE,R9 is scaffold planning only,future formal gate and local safe input review,V19.20-R10_OR_LATER_DRY_RUN_ONLY
+BLOCKED_REAL_DATA_009,promote scaffold to canonical production table,TRUE,R9 is scaffold planning only,future formal gate and local safe input review,V19.20-R10_OR_LATER_DRY_RUN_ONLY
+BLOCKED_REAL_DATA_010,enable official backtest,TRUE,R9 is scaffold planning only,future formal gate and local safe input review,V19.20-R10_OR_LATER_DRY_RUN_ONLY
+BLOCKED_REAL_DATA_011,enable factor evidence,TRUE,R9 is scaffold planning only,future formal gate and local safe input review,V19.20-R10_OR_LATER_DRY_RUN_ONLY
+BLOCKED_REAL_DATA_012,enable dynamic weighting,TRUE,R9 is scaffold planning only,future formal gate and local safe input review,V19.20-R10_OR_LATER_DRY_RUN_ONLY
+BLOCKED_REAL_DATA_013,enable trading signal,TRUE,R9 is scaffold planning only,future formal gate and local safe input review,V19.20-R10_OR_LATER_DRY_RUN_ONLY

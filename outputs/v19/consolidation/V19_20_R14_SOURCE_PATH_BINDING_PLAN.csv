@@ -1,0 +1,10 @@
+﻿binding_item,required_for_signal,required_for_outcome,required_for_benchmark,required_for_regime,required_for_sample_metadata,binding_method_future,binding_applied_now,blocks_scaffold_if_missing,blocks_official_if_missing,reason
+source file path,TRUE,TRUE,TRUE,TRUE,TRUE,bind explicit source metadata in scaffold/run manifest,FALSE,TRUE,TRUE,R14 designs path binding only
+source family,TRUE,TRUE,TRUE,TRUE,TRUE,bind explicit source metadata in scaffold/run manifest,FALSE,TRUE,TRUE,R14 designs path binding only
+source version,TRUE,TRUE,TRUE,TRUE,TRUE,bind explicit source metadata in scaffold/run manifest,FALSE,TRUE,TRUE,R14 designs path binding only
+source stage,TRUE,TRUE,TRUE,TRUE,TRUE,bind explicit source metadata in scaffold/run manifest,FALSE,TRUE,TRUE,R14 designs path binding only
+source role,TRUE,TRUE,TRUE,TRUE,TRUE,bind explicit source metadata in scaffold/run manifest,FALSE,TRUE,TRUE,R14 designs path binding only
+source artifact id,TRUE,TRUE,TRUE,TRUE,TRUE,bind explicit source metadata in scaffold/run manifest,FALSE,TRUE,TRUE,R14 designs path binding only
+current alias source pointer,TRUE,TRUE,TRUE,TRUE,TRUE,bind explicit source metadata in scaffold/run manifest,FALSE,TRUE,TRUE,R14 designs path binding only
+original source path for current alias,TRUE,TRUE,TRUE,TRUE,TRUE,bind explicit source metadata in scaffold/run manifest,FALSE,TRUE,TRUE,R14 designs path binding only
+protected baseline pointer if relevant,TRUE,TRUE,TRUE,TRUE,TRUE,bind explicit source metadata in scaffold/run manifest,FALSE,TRUE,TRUE,R14 designs path binding only

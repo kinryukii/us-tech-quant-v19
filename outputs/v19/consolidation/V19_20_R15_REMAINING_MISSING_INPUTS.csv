@@ -1,0 +1,16 @@
+﻿scaffold_type,missing_input,blocks_retry,blocks_official_use,reason
+GLOBAL,ticker,TRUE,TRUE,remaining before normalized scaffold retry can produce usable scaffold rows
+GLOBAL,as_of_date,TRUE,TRUE,remaining before normalized scaffold retry can produce usable scaffold rows
+GLOBAL,signal_date,TRUE,TRUE,remaining before normalized scaffold retry can produce usable scaffold rows
+GLOBAL,price_date,TRUE,TRUE,remaining before normalized scaffold retry can produce usable scaffold rows
+GLOBAL,benchmark_id,TRUE,TRUE,remaining before normalized scaffold retry can produce usable scaffold rows
+GLOBAL,run_id,TRUE,TRUE,remaining before normalized scaffold retry can produce usable scaffold rows
+GLOBAL,source_hash,TRUE,TRUE,remaining before normalized scaffold retry can produce usable scaffold rows
+GLOBAL,source_path binding,TRUE,TRUE,remaining before normalized scaffold retry can produce usable scaffold rows
+GLOBAL,version binding,TRUE,TRUE,remaining before normalized scaffold retry can produce usable scaffold rows
+GLOBAL,stale-data fields,TRUE,TRUE,remaining before normalized scaffold retry can produce usable scaffold rows
+GLOBAL,leakage-check fields,TRUE,TRUE,remaining before normalized scaffold retry can produce usable scaffold rows
+GLOBAL,outcome windows,TRUE,TRUE,remaining before normalized scaffold retry can produce usable scaffold rows
+GLOBAL,benchmark windows,TRUE,TRUE,remaining before normalized scaffold retry can produce usable scaffold rows
+GLOBAL,sample metadata,TRUE,TRUE,remaining before normalized scaffold retry can produce usable scaffold rows
+GLOBAL,formal gate approval,TRUE,TRUE,remaining before normalized scaffold retry can produce usable scaffold rows

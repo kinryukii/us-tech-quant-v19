@@ -1,0 +1,12 @@
+﻿validation_id,validation_name,applies_to,required_in_future_rebuild_stage,must_pass_before_recompute_execution,notes
+VAL_001,SOURCE_FILE_EXISTS,all_rebuild_groups,TRUE,TRUE,
+VAL_002,ROW_COUNT_NON_ZERO,all_rebuild_groups,TRUE,TRUE,
+VAL_003,TICKER_OR_SECURITY_ID_PRESENT_WHERE_REQUIRED,all_rebuild_groups,TRUE,TRUE,
+VAL_004,AS_OF_OR_EFFECTIVE_TIMESTAMP_PRESENT,all_rebuild_groups,TRUE,TRUE,
+VAL_005,NO_POST_AS_OF_LEAKAGE,all_rebuild_groups,TRUE,TRUE,
+VAL_006,CURRENT_ALIASES_NOT_HISTORICAL_TRUTH,all_rebuild_groups,TRUE,TRUE,
+VAL_007,PRICE_ONLY_RECONSTRUCTION_NOT_USED,all_rebuild_groups,TRUE,TRUE,
+VAL_008,V19_2_AND_V19_9_GUARDRAILS_PRESERVED,all_rebuild_groups,TRUE,TRUE,
+VAL_009,PROTECTED_HASHES_UNCHANGED,all_rebuild_groups,TRUE,TRUE,
+VAL_010,UTF8_REPORT_READABLE,all_rebuild_groups,TRUE,TRUE,
+VAL_011,NO_RESULT_BEARING_OUTPUTS_IN_PLANNING_STAGE,all_rebuild_groups,TRUE,TRUE,

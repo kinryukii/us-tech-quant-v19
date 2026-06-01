@@ -1,0 +1,15 @@
+﻿blocker_id,blocker_name,severity,blocks_recompute_execution,required_fix_or_condition,notes
+EEL_B01,NO_SAFE_AS_OF_EXCLUSION_ELIGIBILITY_HISTORY_CANDIDATE,HIGH,TRUE,address in later rebuild stages with guardrails preserved,V19_15_SOURCE_QUALITY_HISTORY_BLOCKED_ONLY
+EEL_B02,CURRENT_ELIGIBILITY_REFERENCE_ONLY,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+EEL_B03,MISSING_EXCLUSION_RULE_EFFECTIVE_DATES,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+EEL_B04,MISSING_ELIGIBILITY_VERSION_HISTORY,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+EEL_B05,MISSING_BLOCKED_REASON_LINEAGE,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+EEL_B06,REPORT_ONLY_EXCLUSION_ELIGIBILITY_REFERENCES,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+EEL_B07,PRICE_ONLY_FILTER_CANNOT_PROVE_FULL_ELIGIBILITY,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+EEL_B08,FACTOR_SOURCE_HISTORY_UNAVAILABLE,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+EEL_B09,SCORE_COMPONENT_HISTORY_UNAVAILABLE,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+EEL_B10,FORMULA_WEIGHT_VERSION_LINEAGE_UNAVAILABLE,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+EEL_B11,SOURCE_QUALITY_HISTORY_UNAVAILABLE,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+EEL_B12,FACTOR_EVIDENCE_DISABLED,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+EEL_B13,DYNAMIC_WEIGHTS_DISABLED,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+EEL_B14,RECOMPUTE_RANKING_TOP20_REPLAY_DISABLED_IN_V19_16,HIGH,TRUE,address in later rebuild stages with guardrails preserved,

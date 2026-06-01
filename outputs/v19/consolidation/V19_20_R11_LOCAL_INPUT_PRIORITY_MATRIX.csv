@@ -1,0 +1,15 @@
+﻿priority,candidate_or_requirement,source_family,why_needed,blocks_scaffold_dry_run,blocks_exploratory_computation,blocks_official_use,suggested_future_stage,action_type,execution_allowed_now
+P0,signal source candidates with ticker/as_of_date/score/rank fields,SIGNAL,needed to generate clean signal scaffold; current candidate count=258,TRUE,TRUE,TRUE,FIELD_NORMALIZATION_DESIGN,DOCUMENTATION_OR_MAPPING_PLAN_ONLY,FALSE
+P0,local price source candidates with ticker/price_date/close fields,PRICE_OUTCOME,needed before outcome scaffold and forward windows; current candidate count=468,TRUE,TRUE,TRUE,FIELD_NORMALIZATION_DESIGN,DOCUMENTATION_OR_MAPPING_PLAN_ONLY,FALSE
+P0,run_id/source_hash binding gaps,ALL,required to bind local inputs safely; current candidate count=n/a,TRUE,TRUE,TRUE,FIELD_NORMALIZATION_DESIGN,DOCUMENTATION_OR_MAPPING_PLAN_ONLY,FALSE
+P0,QQQ/SPY benchmark availability gaps,BENCHMARK,required for benchmark normalization; current candidate count=74,TRUE,TRUE,TRUE,LOCAL_BENCHMARK_SOURCE_REVIEW,DOCUMENTATION_OR_MAPPING_PLAN_ONLY,FALSE
+P0,stale/leakage field gaps,ALL,required before any scaffold computation retry; current candidate count=n/a,TRUE,TRUE,TRUE,CHECK_MAPPING_DESIGN,DOCUMENTATION_OR_MAPPING_PLAN_ONLY,FALSE
+P1,technical/strategy signal source candidates,SIGNAL,likely signal sources but need normalization; current candidate count=258,TRUE,TRUE,TRUE,FIELD_NORMALIZATION_DESIGN,DOCUMENTATION_OR_MAPPING_PLAN_ONLY,FALSE
+P1,event/options risk source candidates,RISK_REGIME,possible risk/regime signal sources; current candidate count=n/a,FALSE,FALSE,TRUE,FIELD_NORMALIZATION_DESIGN,DOCUMENTATION_OR_MAPPING_PLAN_ONLY,FALSE
+P1,sample metadata design,SAMPLE,required for quality review; current candidate count=n/a,TRUE,TRUE,TRUE,SAMPLE_METADATA_DESIGN,DOCUMENTATION_OR_MAPPING_PLAN_ONLY,FALSE
+P1,version binding gaps,ALL,required for reliable lineage; current candidate count=n/a,TRUE,TRUE,TRUE,VERSION_BINDING_DESIGN,DOCUMENTATION_OR_MAPPING_PLAN_ONLY,FALSE
+P2,VIX/market-regime local source candidates,REGIME,useful for normalization buckets; current candidate count=57,FALSE,FALSE,TRUE,REGIME_SOURCE_REVIEW,DOCUMENTATION_OR_MAPPING_PLAN_ONLY,FALSE
+P2,CPI/FOMC/NFP/earnings/quarter-end event sources,REGIME,future event windows; current candidate count=57,FALSE,FALSE,TRUE,REGIME_SOURCE_REVIEW,DOCUMENTATION_OR_MAPPING_PLAN_ONLY,FALSE
+P2,advanced benchmark families,BENCHMARK,IWM/SOXX/VTI are optional broader benchmarks; current candidate count=74,FALSE,FALSE,TRUE,BENCHMARK_SOURCE_REVIEW,DOCUMENTATION_OR_MAPPING_PLAN_ONLY,FALSE
+P3,official promotion requirements,GOVERNANCE,formal gate only after safe data exists; current candidate count=n/a,FALSE,FALSE,TRUE,FUTURE_GATE_REVIEW,DOCUMENTATION_OR_MAPPING_PLAN_ONLY,FALSE
+P3,advanced dynamic adjustment metadata,DYNAMIC,not needed until shadow review exists; current candidate count=n/a,FALSE,FALSE,TRUE,FUTURE_SHADOW_REVIEW,DOCUMENTATION_OR_MAPPING_PLAN_ONLY,FALSE

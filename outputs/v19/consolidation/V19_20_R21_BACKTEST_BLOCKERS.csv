@@ -1,0 +1,9 @@
+blocker_id,blocker_category,current_status,blocks_backtest,blocks_official_use,blocks_factor_evidence,blocks_dynamic_weighting,blocks_trading,reason
+BB01,NO_REAL_SIGNAL_HISTORY,BLOCKED,TRUE,TRUE,TRUE,TRUE,TRUE,No real signal history exists.
+BB02,NO_REAL_OUTCOME_TABLE,BLOCKED,TRUE,TRUE,TRUE,TRUE,TRUE,No real outcome table exists.
+BB03,NO_BENCHMARK_TABLE,BLOCKED,TRUE,TRUE,TRUE,TRUE,TRUE,No benchmark table exists.
+BB04,NO_MARKET_REGIME_TABLE,BLOCKED,TRUE,TRUE,TRUE,TRUE,TRUE,No market-regime table exists.
+BB05,NO_SAMPLE_METADATA,BLOCKED,TRUE,TRUE,TRUE,TRUE,TRUE,No sample metadata exists.
+BB06,NO_LEAKAGE_SAFE_GATE,BLOCKED,TRUE,TRUE,TRUE,TRUE,TRUE,Leakage-safe gate is not executed.
+BB07,NO_LINEAGE_CERTIFICATION,BLOCKED,TRUE,TRUE,TRUE,TRUE,TRUE,Lineage certification is absent.
+BB08,NO_BACKTEST_APPROVAL,BLOCKED,TRUE,TRUE,TRUE,TRUE,TRUE,Backtest execution approval is absent.

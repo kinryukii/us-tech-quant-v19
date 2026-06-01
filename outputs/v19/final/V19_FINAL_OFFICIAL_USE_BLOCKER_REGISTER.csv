@@ -1,0 +1,17 @@
+blocker_id,blocker_category,current_status,blocks_official_use,blocks_factor_evidence,blocks_dynamic_weighting,blocks_trading,reason
+OB01,OFFICIAL_USE,BLOCKED,TRUE,TRUE,TRUE,TRUE,real normalized data not created
+OB02,OFFICIAL_USE,BLOCKED,TRUE,TRUE,TRUE,TRUE,historical truth not certified
+OB03,OFFICIAL_USE,BLOCKED,TRUE,TRUE,TRUE,TRUE,lineage not executed
+OB04,OFFICIAL_USE,BLOCKED,TRUE,TRUE,TRUE,TRUE,stale/leakage not executed
+OB05,OFFICIAL_USE,BLOCKED,TRUE,TRUE,TRUE,TRUE,outcome table not created
+OB06,OFFICIAL_USE,BLOCKED,TRUE,TRUE,TRUE,TRUE,benchmark/regime history not created
+OB07,OFFICIAL_USE,BLOCKED,TRUE,TRUE,TRUE,TRUE,sample quality not certified
+OB08,OFFICIAL_USE,BLOCKED,TRUE,TRUE,TRUE,TRUE,forward returns not calculated
+OB09,OFFICIAL_USE,BLOCKED,TRUE,TRUE,TRUE,TRUE,benchmark-relative returns not calculated
+OB10,OFFICIAL_USE,BLOCKED,TRUE,TRUE,TRUE,TRUE,performance metrics not calculated
+OB11,OFFICIAL_USE,BLOCKED,TRUE,TRUE,TRUE,TRUE,exploratory backtest not executed
+OB12,OFFICIAL_USE,BLOCKED,TRUE,TRUE,TRUE,TRUE,official backtest not executed
+OB13,OFFICIAL_USE,BLOCKED,TRUE,TRUE,TRUE,TRUE,factor evidence not created
+OB14,OFFICIAL_USE,BLOCKED,TRUE,TRUE,TRUE,TRUE,dynamic weighting not enabled
+OB15,OFFICIAL_USE,BLOCKED,TRUE,TRUE,TRUE,TRUE,trading gate not opened
+OB16,OFFICIAL_USE,BLOCKED,TRUE,TRUE,TRUE,TRUE,formal approval not granted

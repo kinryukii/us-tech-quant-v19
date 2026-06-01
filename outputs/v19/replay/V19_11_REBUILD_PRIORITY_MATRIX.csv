@@ -1,0 +1,10 @@
+﻿priority_level,input_group,reason,required_before_stage,notes
+P0,FACTOR_SOURCE_HISTORY,as_of-safe lineage not execution-ready,recompute dry-run,
+P0,SCORE_COMPONENT_HISTORY,as_of-safe lineage not execution-ready,recompute dry-run,
+P1,SOURCE_QUALITY_HISTORY,"partial policy/version lineage, not execution-safe yet",recompute dry-run,
+P1,RANKING_FORMULA_AND_WEIGHT_VERSION,"partial policy/version lineage, not execution-safe yet",recompute dry-run,
+P1,EXCLUSION_AND_ELIGIBILITY_RULES,"partial policy/version lineage, not execution-safe yet",recompute dry-run,
+P1,AS_OF_CALENDAR,coverage exists but execution readiness chain incomplete,recompute dry-run,
+P0,CURRENT_ALIASES_REFERENCE_ONLY,must remain reference-only; cannot be historical truth,recompute dry-run,
+P3,PRICE_HISTORY_UP_TO_AS_OF,already available as dependency; V19.11 does not execute rebuild,later validation/reporting,
+P3,TICKER_UNIVERSE_AS_OF,already available as dependency; V19.11 does not execute rebuild,later validation/reporting,

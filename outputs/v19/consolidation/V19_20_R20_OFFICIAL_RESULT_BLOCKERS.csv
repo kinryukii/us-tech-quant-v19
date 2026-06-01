@@ -1,0 +1,9 @@
+blocker_id,blocker_description,blocks_official_results,reason
+R20-OFF-001,no backtest executed,TRUE,Official results remain blocked.
+R20-OFF-002,no real normalized data,TRUE,Official results remain blocked.
+R20-OFF-003,no certified historical truth,TRUE,Official results remain blocked.
+R20-OFF-004,no forward returns calculated,TRUE,Official results remain blocked.
+R20-OFF-005,no benchmark-relative returns calculated,TRUE,Official results remain blocked.
+R20-OFF-006,no performance metrics calculated,TRUE,Official results remain blocked.
+R20-OFF-007,no sample quality certification,TRUE,Official results remain blocked.
+R20-OFF-008,no formal official-use review,TRUE,Official results remain blocked.

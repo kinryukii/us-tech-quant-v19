@@ -1,0 +1,9 @@
+﻿blocker_id,blocker,active,official_use_allowed,reason
+DYNAMIC_ADJUSTMENT_BLOCKER_001,no official backtest,TRUE,FALSE,carried forward in R11 planning-only stage
+DYNAMIC_ADJUSTMENT_BLOCKER_002,no factor evidence,TRUE,FALSE,carried forward in R11 planning-only stage
+DYNAMIC_ADJUSTMENT_BLOCKER_003,no certified outcome linkage,TRUE,FALSE,carried forward in R11 planning-only stage
+DYNAMIC_ADJUSTMENT_BLOCKER_004,no sample quality,TRUE,FALSE,carried forward in R11 planning-only stage
+DYNAMIC_ADJUSTMENT_BLOCKER_005,no shadow review result,TRUE,FALSE,carried forward in R11 planning-only stage
+DYNAMIC_ADJUSTMENT_BLOCKER_006,no promotion criteria applied,TRUE,FALSE,carried forward in R11 planning-only stage
+DYNAMIC_ADJUSTMENT_BLOCKER_007,official weight changes disabled,TRUE,FALSE,carried forward in R11 planning-only stage
+DYNAMIC_ADJUSTMENT_BLOCKER_008,no formal gate approval,TRUE,FALSE,carried forward in R11 planning-only stage

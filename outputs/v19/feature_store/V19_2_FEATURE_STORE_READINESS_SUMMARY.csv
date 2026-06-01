@@ -1,0 +1,16 @@
+﻿metric,value
+total_features,5271
+contract_rows,5271
+allowed_for_historical_replay_v1_count,71
+allowed_for_factor_evidence_v1_count,64
+allowed_for_dynamic_weighting_v1_count,0
+allowed_for_simulated_buy_sell_v1_count,0
+blocked_current_snapshot_only_count,955
+blocked_unknown_review_count,2827
+blocked_high_leakage_count,0
+requires_historical_rebuild_count,1052
+requires_as_of_date_count,423
+design_only,TRUE
+backtest_results_created,FALSE
+dynamic_weights_created,FALSE
+simulated_buy_sell_created,FALSE

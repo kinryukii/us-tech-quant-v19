@@ -1,0 +1,6 @@
+﻿output_file,rows_checked,missing_scaffold_only_label_count,missing_not_historical_truth_label_count,missing_not_official_backtest_label_count,missing_not_factor_evidence_label_count,missing_not_dynamic_weighting_label_count,missing_not_trading_signal_label_count,official_use_true_rows,label_audit_status
+V19_20_R10_SIGNAL_SCAFFOLD_DRY_RUN_ROWS.csv,1,0,0,0,0,0,0,0,PASS
+V19_20_R10_OUTCOME_SCAFFOLD_DRY_RUN_ROWS.csv,1,0,0,0,0,0,0,0,PASS
+V19_20_R10_BENCHMARK_SCAFFOLD_DRY_RUN_ROWS.csv,1,0,0,0,0,0,0,0,PASS
+V19_20_R10_MARKET_REGIME_SCAFFOLD_DRY_RUN_ROWS.csv,1,0,0,0,0,0,0,0,PASS
+V19_20_R10_SAMPLE_METADATA_SCAFFOLD_DRY_RUN_ROWS.csv,1,0,0,0,0,0,0,0,PASS

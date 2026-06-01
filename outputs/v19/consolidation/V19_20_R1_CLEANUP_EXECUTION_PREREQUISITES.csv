@@ -1,0 +1,11 @@
+﻿prerequisite_id,prerequisite,complete_now,cleanup_execution_allowed_now,delete_allowed_now,move_allowed_now,reason
+CLEANUP_PREREQ_001,protected manifest reviewed,FALSE,FALSE,FALSE,FALSE,cleanup execution is not allowed in R1
+CLEANUP_PREREQ_002,cleanup candidate manifest reviewed,FALSE,FALSE,FALSE,FALSE,cleanup execution is not allowed in R1
+CLEANUP_PREREQ_003,rollback plan created,FALSE,FALSE,FALSE,FALSE,cleanup execution is not allowed in R1
+CLEANUP_PREREQ_004,git status checked,FALSE,FALSE,FALSE,FALSE,cleanup execution is not allowed in R1
+CLEANUP_PREREQ_005,human approval recorded,FALSE,FALSE,FALSE,FALSE,cleanup execution is not allowed in R1
+CLEANUP_PREREQ_006,dry-run output generated,FALSE,FALSE,FALSE,FALSE,cleanup execution is not allowed in R1
+CLEANUP_PREREQ_007,exact file list frozen,FALSE,FALSE,FALSE,FALSE,cleanup execution is not allowed in R1
+CLEANUP_PREREQ_008,V18 protected baseline hash check passed,FALSE,FALSE,FALSE,FALSE,cleanup execution is not allowed in R1
+CLEANUP_PREREQ_009,accepted review artifacts excluded,FALSE,FALSE,FALSE,FALSE,cleanup execution is not allowed in R1
+CLEANUP_PREREQ_010,delete/move flags explicitly switched only in a later approved execution stage,FALSE,FALSE,FALSE,FALSE,cleanup execution is not allowed in R1

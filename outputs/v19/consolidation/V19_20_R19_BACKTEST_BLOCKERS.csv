@@ -1,0 +1,11 @@
+blocker_id,blocker_description,blocks_backtest,reason
+R19-BT-001,R19 is registry-only,TRUE,Backtest execution remains blocked until framework contracts exist.
+R19-BT-002,scaffold retry remains blocked,TRUE,Backtest execution remains blocked until framework contracts exist.
+R19-BT-003,no real signal history,TRUE,Backtest execution remains blocked until framework contracts exist.
+R19-BT-004,no outcome table,TRUE,Backtest execution remains blocked until framework contracts exist.
+R19-BT-005,no benchmark table,TRUE,Backtest execution remains blocked until framework contracts exist.
+R19-BT-006,no market-regime table,TRUE,Backtest execution remains blocked until framework contracts exist.
+R19-BT-007,no sample metadata,TRUE,Backtest execution remains blocked until framework contracts exist.
+R19-BT-008,no stale/leakage execution,TRUE,Backtest execution remains blocked until framework contracts exist.
+R19-BT-009,no lineage certification,TRUE,Backtest execution remains blocked until framework contracts exist.
+R19-BT-010,no backtest framework contract finalized yet,TRUE,Backtest execution remains blocked until framework contracts exist.

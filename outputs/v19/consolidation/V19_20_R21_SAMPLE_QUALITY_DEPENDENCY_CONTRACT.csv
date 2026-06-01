@@ -1,0 +1,7 @@
+sample_quality_dependency_id,required_quality_component,requires_sample_metadata,requires_sample_count_threshold,requires_missing_data_policy,requires_survivorship_policy,requires_liquidity_policy,requires_event_exclusion_policy,sample_quality_certified_now,ready_for_dynamic_weighting,reason
+SQD01,universe_definition,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Sample quality remains a future prerequisite; no certification is created now.
+SQD02,survivorship_policy,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Sample quality remains a future prerequisite; no certification is created now.
+SQD03,liquidity_filter_policy,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Sample quality remains a future prerequisite; no certification is created now.
+SQD04,missing_data_policy,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Sample quality remains a future prerequisite; no certification is created now.
+SQD05,event_exclusion_policy,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Sample quality remains a future prerequisite; no certification is created now.
+SQD06,sample_count_threshold,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Sample quality remains a future prerequisite; no certification is created now.

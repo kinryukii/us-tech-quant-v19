@@ -1,0 +1,6 @@
+checkpoint,checkpoint_role,status,primary_finding,blocker_type,blocker_persisted_to_r18,resolved_now,execution_done_now,safe_for_real_data,safe_for_official_use,reason
+R13 normalized scaffold dry-run blocker review,review,BLOCKED,Normalized scaffold rows were not safe to generate.,NORMALIZED_SCAFFOLD_BLOCKER,TRUE,FALSE,FALSE,FALSE,FALSE,R18 freezes the blocker chain instead of resolving it.
+R14 blocker resolution plan,plan,BLOCKED,Blockers were documented but not executed.,LINEAGE_RESOLUTION_PLAN,TRUE,FALSE,FALSE,FALSE,FALSE,R18 freezes the blocker chain instead of resolving it.
+R15 scaffold retry or blocker review,retry-review,BLOCKED,Retry remained blocker-only because R14 was documentary only.,SCAFFOLD_RETRY_BLOCKER,TRUE,FALSE,FALSE,FALSE,FALSE,R18 freezes the blocker chain instead of resolving it.
+R16 lineage binding dry-run plan,lineage-plan,BLOCKED,Lineage binding requirements were documented but not executed.,LINEAGE_BINDING_BLOCKER,TRUE,FALSE,FALSE,FALSE,FALSE,R18 freezes the blocker chain instead of resolving it.
+R17 version/stale/leakage/scaffold retry gate,gate,BLOCKED,"Version, stale-data, leakage, and scaffold retry gates stayed blocked.",GATE_BLOCKER,TRUE,FALSE,FALSE,FALSE,FALSE,R18 freezes the blocker chain instead of resolving it.

@@ -1,0 +1,2 @@
+﻿decision_id,patch_name,status,formal_review_verdict,formal_review_accepted,blocking_findings_count,patch_required,v20_started,v19_continues,post_gate_decision_only,input_files_ok_count,input_files_missing_count,next_internal_step,next_recommended_model,reason
+V19_20_R1_DECISION_001,V19.20-R1_POST_GATE_EXECUTION_DECISION,WARN,WARN_ACCEPTED_NO_PATCH_NEEDED,TRUE,0,FALSE,FALSE,TRUE,TRUE,13,0,V19.20-R2_CANONICAL_DATA_LAYER_AND_RUN_MANIFEST_EXECUTION_PLAN,GPT-5.5,accept V19.20 gate review and define conservative V19 internal execution order before any V20 entry

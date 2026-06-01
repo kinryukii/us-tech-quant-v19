@@ -1,0 +1,7 @@
+﻿dependency_name,upstream_stage,downstream_usage,current_status,blocks_recompute,reason
+FACTOR_SOURCE_TO_SCORE_COMPONENT,V19.12,score component recompute,BLOCKED,TRUE,factor source history is prerequisite for score component recompute
+SCORE_COMPONENT_TO_RANKED,V19.13,ranked recompute,BLOCKED,TRUE,score component history is prerequisite for ranked recompute
+FORMULA_WEIGHT_VERSION_TO_SCORE_INTERPRETATION,V19.14,score interpretation,BLOCKED,TRUE,formula/weight/version lineage is prerequisite for score interpretation
+SOURCE_QUALITY_TO_CONFIDENCE,V19.15,as-of source confidence,BLOCKED,TRUE,source quality history is prerequisite for source confidence/as-of quality
+EXCLUSION_ELIGIBILITY_TO_UNIVERSE,V19.16,universe membership and blocker logic,BLOCKED,TRUE,exclusion/eligibility lineage is prerequisite for universe membership and blocker logic
+CURRENT_ALIASES_REFERENCE_ONLY,V18_CURRENT,reference checks only,REFERENCE_ONLY,TRUE,current aliases cannot be used as historical truth

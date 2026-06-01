@@ -1,0 +1,14 @@
+factor_family_id,dynamic_weight_dependency,requires_factor_evidence,requires_official_backtest,requires_sample_quality_gate,requires_shadow_review,requires_promotion_gate,current_weight_change_allowed,official_dynamic_weighting_allowed,reason
+FF01,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked by design.
+FF02,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked by design.
+FF03,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked by design.
+FF04,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked by design.
+FF05,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked by design.
+FF06,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked by design.
+FF07,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked by design.
+FF08,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked by design.
+FF09,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked by design.
+FF10,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked by design.
+FF11,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked by design.
+FF12,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked by design.
+FF13,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked by design.

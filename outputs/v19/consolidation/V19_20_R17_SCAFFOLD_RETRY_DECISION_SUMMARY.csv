@@ -1,0 +1,6 @@
+scaffold_type,safe_to_retry_scaffold_only_next,safe_to_create_real_normalized_rows,safe_for_official_use,decision,next_required_condition,reason
+SIGNAL,FALSE,FALSE,FALSE,BLOCKED,Complete executable lineage binding and validated gate evidence.,Gate review remains documentary; retry cannot proceed safely now.
+OUTCOME,FALSE,FALSE,FALSE,BLOCKED,Complete executable lineage binding and validated gate evidence.,Gate review remains documentary; retry cannot proceed safely now.
+BENCHMARK,FALSE,FALSE,FALSE,BLOCKED,Complete executable lineage binding and validated gate evidence.,Gate review remains documentary; retry cannot proceed safely now.
+MARKET_REGIME,FALSE,FALSE,FALSE,BLOCKED,Complete executable lineage binding and validated gate evidence.,Gate review remains documentary; retry cannot proceed safely now.
+SAMPLE_METADATA,FALSE,FALSE,FALSE,BLOCKED,Complete executable lineage binding and validated gate evidence.,Gate review remains documentary; retry cannot proceed safely now.

@@ -1,0 +1,22 @@
+﻿metric_id,metric_name,definition,required_inputs,requires_future_price,requires_benchmark,requires_pit_as_of_date,exploratory_allowed_future,official_claim_allowed,reason
+METRIC_001,forward_return_1d,future close / as_of close - 1,price_as_of;price_t1,TRUE,FALSE,TRUE,TRUE,FALSE,metric is design-only and cannot support official claims in R6
+METRIC_002,forward_return_5d,5 trading day forward return,price_as_of;price_t5,TRUE,FALSE,TRUE,TRUE,FALSE,metric is design-only and cannot support official claims in R6
+METRIC_003,forward_return_10d,10 trading day forward return,price_as_of;price_t10,TRUE,FALSE,TRUE,TRUE,FALSE,metric is design-only and cannot support official claims in R6
+METRIC_004,forward_return_20d,20 trading day forward return,price_as_of;price_t20,TRUE,FALSE,TRUE,TRUE,FALSE,metric is design-only and cannot support official claims in R6
+METRIC_005,relative_return_vs_qqq_5d,5d return minus QQQ 5d return,forward_return_5d;qqq_return_5d,TRUE,TRUE,TRUE,TRUE,FALSE,metric is design-only and cannot support official claims in R6
+METRIC_006,relative_return_vs_qqq_10d,10d return minus QQQ 10d return,forward_return_10d;qqq_return_10d,TRUE,TRUE,TRUE,TRUE,FALSE,metric is design-only and cannot support official claims in R6
+METRIC_007,relative_return_vs_qqq_20d,20d return minus QQQ 20d return,forward_return_20d;qqq_return_20d,TRUE,TRUE,TRUE,TRUE,FALSE,metric is design-only and cannot support official claims in R6
+METRIC_008,relative_return_vs_spy_5d,5d return minus SPY 5d return,forward_return_5d;spy_return_5d,TRUE,TRUE,TRUE,TRUE,FALSE,metric is design-only and cannot support official claims in R6
+METRIC_009,relative_return_vs_spy_10d,10d return minus SPY 10d return,forward_return_10d;spy_return_10d,TRUE,TRUE,TRUE,TRUE,FALSE,metric is design-only and cannot support official claims in R6
+METRIC_010,relative_return_vs_spy_20d,20d return minus SPY 20d return,forward_return_20d;spy_return_20d,TRUE,TRUE,TRUE,TRUE,FALSE,metric is design-only and cannot support official claims in R6
+METRIC_011,max_drawdown_5d,maximum drawdown inside 5d outcome window,price_path_5d,TRUE,FALSE,TRUE,TRUE,FALSE,metric is design-only and cannot support official claims in R6
+METRIC_012,max_drawdown_10d,maximum drawdown inside 10d outcome window,price_path_10d,TRUE,FALSE,TRUE,TRUE,FALSE,metric is design-only and cannot support official claims in R6
+METRIC_013,max_drawdown_20d,maximum drawdown inside 20d outcome window,price_path_20d,TRUE,FALSE,TRUE,TRUE,FALSE,metric is design-only and cannot support official claims in R6
+METRIC_014,hit_rate,share of positive outcome rows,outcome_rows,FALSE,FALSE,TRUE,TRUE,FALSE,metric is design-only and cannot support official claims in R6
+METRIC_015,avg_return,mean forward return,outcome_rows,FALSE,FALSE,TRUE,TRUE,FALSE,metric is design-only and cannot support official claims in R6
+METRIC_016,median_return,median forward return,outcome_rows,FALSE,FALSE,TRUE,TRUE,FALSE,metric is design-only and cannot support official claims in R6
+METRIC_017,win_loss_ratio,average win divided by average loss,outcome_rows,FALSE,FALSE,TRUE,TRUE,FALSE,metric is design-only and cannot support official claims in R6
+METRIC_018,sample_count,count of clean rows,clean_row_flags,FALSE,FALSE,TRUE,TRUE,FALSE,metric is design-only and cannot support official claims in R6
+METRIC_019,coverage_ratio,clean rows divided by candidate rows,clean_row_flags;candidate_count,FALSE,FALSE,TRUE,TRUE,FALSE,metric is design-only and cannot support official claims in R6
+METRIC_020,market_regime_bucket,bucket assigned from regime fields,regime_history,FALSE,TRUE,TRUE,TRUE,FALSE,metric is design-only and cannot support official claims in R6
+METRIC_021,data_quality_bucket,bucket assigned from quality flags,quality_flags,FALSE,FALSE,TRUE,TRUE,FALSE,metric is design-only and cannot support official claims in R6

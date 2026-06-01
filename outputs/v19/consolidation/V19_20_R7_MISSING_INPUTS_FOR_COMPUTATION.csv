@@ -1,0 +1,43 @@
+﻿entity_type,entity_id,entity_name,missing_input,priority,blocks_computation,reason
+GLOBAL,GLOBAL,GLOBAL,clean signal table,HIGH,TRUE,required before safe exploratory computation
+GLOBAL,GLOBAL,GLOBAL,as_of_date,HIGH,TRUE,required before safe exploratory computation
+GLOBAL,GLOBAL,GLOBAL,ticker,HIGH,TRUE,required before safe exploratory computation
+GLOBAL,GLOBAL,GLOBAL,forward outcome fields,HIGH,TRUE,required before safe exploratory computation
+GLOBAL,GLOBAL,GLOBAL,future price windows,HIGH,TRUE,required before safe exploratory computation
+GLOBAL,GLOBAL,GLOBAL,QQQ benchmark,HIGH,TRUE,required before safe exploratory computation
+GLOBAL,GLOBAL,GLOBAL,SPY benchmark,HIGH,TRUE,required before safe exploratory computation
+GLOBAL,GLOBAL,GLOBAL,VIX/regime fields,HIGH,TRUE,required before safe exploratory computation
+GLOBAL,GLOBAL,GLOBAL,run_id,HIGH,TRUE,required before safe exploratory computation
+GLOBAL,GLOBAL,GLOBAL,source hash,HIGH,TRUE,required before safe exploratory computation
+GLOBAL,GLOBAL,GLOBAL,formula/weight version binding,HIGH,TRUE,required before safe exploratory computation
+GLOBAL,GLOBAL,GLOBAL,factor/strategy registry version binding,HIGH,TRUE,required before safe exploratory computation
+GLOBAL,GLOBAL,GLOBAL,sample metadata,HIGH,TRUE,required before safe exploratory computation
+GLOBAL,GLOBAL,GLOBAL,stale data flags,HIGH,TRUE,required before safe exploratory computation
+GLOBAL,GLOBAL,GLOBAL,leakage check fields,HIGH,TRUE,required before safe exploratory computation
+FACTOR,TEC_021,VOLATILITY,as_of_date,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+FACTOR,TEC_021,VOLATILITY,ticker,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+FACTOR,TEC_021,VOLATILITY,forward outcome fields,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+FACTOR,TEC_021,VOLATILITY,QQQ benchmark,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+FACTOR,TEC_021,VOLATILITY,SPY benchmark,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+FACTOR,TEC_021,VOLATILITY,run_id,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+FACTOR,TEC_021,VOLATILITY,source hash,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+FACTOR,TEC_021,VOLATILITY,PIT certification,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+FACTOR,TEC_021,VOLATILITY,sample metadata,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+FACTOR,DAT_051,SOURCE_QUALITY,as_of_date,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+FACTOR,DAT_051,SOURCE_QUALITY,ticker,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+FACTOR,DAT_051,SOURCE_QUALITY,forward outcome fields,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+FACTOR,DAT_051,SOURCE_QUALITY,QQQ benchmark,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+FACTOR,DAT_051,SOURCE_QUALITY,SPY benchmark,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+FACTOR,DAT_051,SOURCE_QUALITY,run_id,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+FACTOR,DAT_051,SOURCE_QUALITY,source hash,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+FACTOR,DAT_051,SOURCE_QUALITY,PIT certification,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+FACTOR,DAT_051,SOURCE_QUALITY,sample metadata,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+STRATEGY,STRATEGY_006,KDJ_MACD_CONFIRMATION,as_of_date,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+STRATEGY,STRATEGY_006,KDJ_MACD_CONFIRMATION,ticker,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+STRATEGY,STRATEGY_006,KDJ_MACD_CONFIRMATION,forward outcome fields,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+STRATEGY,STRATEGY_006,KDJ_MACD_CONFIRMATION,QQQ benchmark,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+STRATEGY,STRATEGY_006,KDJ_MACD_CONFIRMATION,SPY benchmark,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+STRATEGY,STRATEGY_006,KDJ_MACD_CONFIRMATION,run_id,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+STRATEGY,STRATEGY_006,KDJ_MACD_CONFIRMATION,source hash,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+STRATEGY,STRATEGY_006,KDJ_MACD_CONFIRMATION,PIT certification,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results
+STRATEGY,STRATEGY_006,KDJ_MACD_CONFIRMATION,sample metadata,HIGH,TRUE,missing safe as_of_date/ticker/run_id/source_hash/outcome/benchmark/PIT certification; no fabricated results

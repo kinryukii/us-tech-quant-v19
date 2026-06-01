@@ -1,0 +1,22 @@
+﻿field_name,required,default_or_allowed_value,notes
+run_id,TRUE,explicit value required,must be persisted for every future execution-capable stage
+run_timestamp,TRUE,explicit value required,must be persisted for every future execution-capable stage
+stage_id,TRUE,explicit value required,must be persisted for every future execution-capable stage
+stage_name,TRUE,explicit value required,must be persisted for every future execution-capable stage
+as_of_date,TRUE,explicit value required,must be persisted for every future execution-capable stage
+input_artifact_paths,TRUE,explicit value required,must be persisted for every future execution-capable stage
+input_hashes,TRUE,explicit value required,must be persisted for every future execution-capable stage
+output_artifact_paths,TRUE,explicit value required,must be persisted for every future execution-capable stage
+output_hashes,TRUE,explicit value required,must be persisted for every future execution-capable stage
+formula_version,TRUE,explicit value required,must be persisted for every future execution-capable stage
+weight_version,TRUE,explicit value required,must be persisted for every future execution-capable stage
+factor_registry_version,TRUE,explicit value required,must be persisted for every future execution-capable stage
+strategy_registry_version,TRUE,explicit value required,must be persisted for every future execution-capable stage
+source_policy_version,TRUE,explicit value required,must be persisted for every future execution-capable stage
+eligibility_rule_version,TRUE,explicit value required,must be persisted for every future execution-capable stage
+current_snapshot_used,TRUE,explicit value required,must be persisted for every future execution-capable stage
+historical_truth_used,TRUE,explicit value required,must be persisted for every future execution-capable stage
+replay_result_created,TRUE,explicit value required,must be persisted for every future execution-capable stage
+official_weight_changed,TRUE,explicit value required,must be persisted for every future execution-capable stage
+official_recommendation_created,TRUE,explicit value required,must be persisted for every future execution-capable stage
+performance_claim_created,TRUE,explicit value required,must be persisted for every future execution-capable stage

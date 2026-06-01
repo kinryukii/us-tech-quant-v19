@@ -1,0 +1,10 @@
+source_path_or_family,version_field,version_plan_available,version_inferred_now,version_binding_executed_now,blocks_scaffold_retry,blocks_real_data_generation,blocks_official_use,reason
+R18_FINAL_VERSION_BLOCKERS,factor_registry_version,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Version binding remains documentary only and unresolved.
+R18_FINAL_VERSION_BLOCKERS,strategy_registry_version,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Version binding remains documentary only and unresolved.
+R18_FINAL_VERSION_BLOCKERS,formula_version,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Version binding remains documentary only and unresolved.
+R18_FINAL_VERSION_BLOCKERS,weight_version,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Version binding remains documentary only and unresolved.
+R18_FINAL_VERSION_BLOCKERS,source_policy_version,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Version binding remains documentary only and unresolved.
+R18_FINAL_VERSION_BLOCKERS,eligibility_rule_version,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Version binding remains documentary only and unresolved.
+R18_FINAL_VERSION_BLOCKERS,risk_policy_version,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Version binding remains documentary only and unresolved.
+R18_FINAL_VERSION_BLOCKERS,market_regime_version,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Version binding remains documentary only and unresolved.
+R18_FINAL_VERSION_BLOCKERS,data_trustworthiness_policy_version,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Version binding remains documentary only and unresolved.

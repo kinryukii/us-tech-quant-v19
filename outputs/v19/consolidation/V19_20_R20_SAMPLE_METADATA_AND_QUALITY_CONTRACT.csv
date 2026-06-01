@@ -1,0 +1,7 @@
+sample_quality_component_id,sample_quality_requirement,required_fields,requires_universe_definition,requires_survivorship_policy,requires_liquidity_filter_policy,requires_missing_data_policy,requires_event_exclusion_policy,requires_sample_count_threshold,sample_metadata_created_now,sample_quality_certified_now,ready_for_framework_only,ready_for_execution,reason
+SQ01,universe_definition,sample_count;universe;coverage;quality_flags,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,Sample metadata and quality contract is framework-only.
+SQ02,survivorship_policy,sample_count;universe;coverage;quality_flags,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,Sample metadata and quality contract is framework-only.
+SQ03,liquidity_filter_policy,sample_count;universe;coverage;quality_flags,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,Sample metadata and quality contract is framework-only.
+SQ04,missing_data_policy,sample_count;universe;coverage;quality_flags,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,Sample metadata and quality contract is framework-only.
+SQ05,event_exclusion_policy,sample_count;universe;coverage;quality_flags,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,Sample metadata and quality contract is framework-only.
+SQ06,sample_count_threshold,sample_count;universe;coverage;quality_flags,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,Sample metadata and quality contract is framework-only.

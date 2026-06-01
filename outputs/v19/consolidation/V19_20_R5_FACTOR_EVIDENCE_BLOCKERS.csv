@@ -1,0 +1,11 @@
+﻿blocker_id,blocker,active_in_r5,blocks_official_backtest,blocks_factor_evidence,reason
+FACTOR_EVIDENCE_BLOCKER_001,insufficient factor source history,TRUE,FALSE,TRUE,R5 is audit-only and official outputs remain disabled
+FACTOR_EVIDENCE_BLOCKER_002,insufficient score history,TRUE,FALSE,TRUE,R5 is audit-only and official outputs remain disabled
+FACTOR_EVIDENCE_BLOCKER_003,insufficient clean outcome linkage,TRUE,FALSE,TRUE,R5 is audit-only and official outputs remain disabled
+FACTOR_EVIDENCE_BLOCKER_004,insufficient PIT certification,TRUE,FALSE,TRUE,R5 is audit-only and official outputs remain disabled
+FACTOR_EVIDENCE_BLOCKER_005,sample size not established,TRUE,FALSE,TRUE,R5 is audit-only and official outputs remain disabled
+FACTOR_EVIDENCE_BLOCKER_006,benchmark normalization missing,TRUE,FALSE,TRUE,R5 is audit-only and official outputs remain disabled
+FACTOR_EVIDENCE_BLOCKER_007,market regime missing,TRUE,FALSE,TRUE,R5 is audit-only and official outputs remain disabled
+FACTOR_EVIDENCE_BLOCKER_008,current snapshot only,TRUE,FALSE,TRUE,R5 is audit-only and official outputs remain disabled
+FACTOR_EVIDENCE_BLOCKER_009,factor registry version not binding historical rows,TRUE,FALSE,TRUE,R5 is audit-only and official outputs remain disabled
+FACTOR_EVIDENCE_BLOCKER_010,official factor evidence disabled in R5,TRUE,FALSE,TRUE,R5 is audit-only and official outputs remain disabled

@@ -1,0 +1,10 @@
+﻿version_binding_field,required,blocks_official_backtest_if_missing,blocks_factor_evidence_if_missing,blocks_official_dynamic_weighting_if_missing,blocks_official_ranking_changes_if_missing,blocks_performance_claims_if_missing,reason
+factor_registry_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,future runs must be reproducible and tied to explicit policy/registry/formula versions
+strategy_registry_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,future runs must be reproducible and tied to explicit policy/registry/formula versions
+formula_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,future runs must be reproducible and tied to explicit policy/registry/formula versions
+weight_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,future runs must be reproducible and tied to explicit policy/registry/formula versions
+source_policy_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,future runs must be reproducible and tied to explicit policy/registry/formula versions
+eligibility_rule_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,future runs must be reproducible and tied to explicit policy/registry/formula versions
+risk_policy_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,future runs must be reproducible and tied to explicit policy/registry/formula versions
+market_regime_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,future runs must be reproducible and tied to explicit policy/registry/formula versions
+data_trustworthiness_policy_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,future runs must be reproducible and tied to explicit policy/registry/formula versions

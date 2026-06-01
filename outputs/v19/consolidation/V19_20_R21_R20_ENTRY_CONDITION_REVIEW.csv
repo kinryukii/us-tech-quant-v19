@@ -1,0 +1,2 @@
+entry_condition,r20_condition_status,accepted_for_r21,allows_dynamic_weighting_framework_design,allows_dynamic_weighting_input_creation,allows_factor_weight_change,allows_official_dynamic_weighting,allows_official_ranking_change,allows_trading,reason
+backtest_and_outcome_framework_defined;design_only_boundary_maintained,SATISFIED,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,R20 only defined framework contracts; R21 may define dynamic-weighting gates without enabling execution.

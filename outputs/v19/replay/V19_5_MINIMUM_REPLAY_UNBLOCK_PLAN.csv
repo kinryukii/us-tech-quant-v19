@@ -1,0 +1,10 @@
+﻿step_order,step_id,purpose,required_inputs,expected_outputs_later,acceptance_criteria,blocks_if_failed,allowed_in_v19_5,earliest_patch,notes
+1,BUILD_TRADING_CALENDAR,build local trading-day calendar,calendar metadata,trading_calendar_history,calendar has no gaps and no future dates,blocks replay date generation,FALSE,V19.6,
+2,BUILD_PRICE_HISTORY_INDEX,build ticker-date price index,price cache/source files,price_history_index,ticker/date index complete for replay set,blocks as_of joins,FALSE,V19.6,
+3,BUILD_TICKER_UNIVERSE_HISTORY,archive point-in-time universe,universe snapshots,ticker_universe_history,as_of snapshots available,survivorship bias risk,FALSE,V19.6,
+4,BUILD_TOP20_SNAPSHOT_ARCHIVE,archive top20 by as_of,current top20 lineage,top20_history,daily top20 snapshots available,blocks minimal replay,FALSE,V19.6,
+5,BUILD_RANKED_SNAPSHOT_ARCHIVE,archive full ranked by as_of,current ranked lineage,ranked_history,daily ranked snapshots available,blocks minimal replay,FALSE,V19.6,
+6,BUILD_SOURCE_AVAILABILITY_HISTORY,archive read_first/source status timeline,ops read_first logs,source_availability_history,source timeline queryable,blocks trustable filtering,FALSE,V19.6,
+7,VALIDATE_AS_OF_JOIN_RULES,validate no-future-data join rules,all rebuilt histories,as_of_join_validation_log,zero future-join violations,blocks replay execution,FALSE,V19.6,
+8,RUN_REPLAY_DRY_RUN_R2,run v19.4-style dry-run on rebuilt sources,rebuild outputs,replay_dry_run_r2_summary,real_replay_ready can be re-evaluated,cannot proceed to replay execution decision,FALSE,V19.6,
+9,ONLY_AFTER_PASS_ALLOW_LIMITED_REPLAY_EXECUTION,gate to limited replay execution decision,dry-run-r2 pass,v19.7 decision gate,all hard blockers cleared,blocks replay execution,FALSE,V19.7,

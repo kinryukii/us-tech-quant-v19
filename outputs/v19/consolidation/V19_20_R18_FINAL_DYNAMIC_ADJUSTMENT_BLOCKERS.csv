@@ -1,0 +1,9 @@
+blocker_id,blocker_description,blocks_dynamic_adjustment,reason
+R18-DYN-001,no official backtest,TRUE,Dynamic adjustment remains blocked while only blocker registers are produced.
+R18-DYN-002,no factor evidence,TRUE,Dynamic adjustment remains blocked while only blocker registers are produced.
+R18-DYN-003,no certified outcome table,TRUE,Dynamic adjustment remains blocked while only blocker registers are produced.
+R18-DYN-004,no sample quality certification,TRUE,Dynamic adjustment remains blocked while only blocker registers are produced.
+R18-DYN-005,no shadow review output,TRUE,Dynamic adjustment remains blocked while only blocker registers are produced.
+R18-DYN-006,no promotion gate,TRUE,Dynamic adjustment remains blocked while only blocker registers are produced.
+R18-DYN-007,official factor weight changes disabled,TRUE,Dynamic adjustment remains blocked while only blocker registers are produced.
+R18-DYN-008,R18 outputs are not dynamic-weight inputs,TRUE,Dynamic adjustment remains blocked while only blocker registers are produced.

@@ -1,0 +1,11 @@
+﻿requirement_id,requirement,future_threshold,actual_claim_created,required_before_official_promotion
+SAMPLE_COVERAGE_001,minimum observations per factor,>= 100 clean PIT observations before promotion review,FALSE,TRUE
+SAMPLE_COVERAGE_002,minimum observations per strategy,>= 50 clean PIT strategy events before promotion review,FALSE,TRUE
+SAMPLE_COVERAGE_003,minimum distinct as_of_dates,>= 20 distinct as_of_dates,FALSE,TRUE
+SAMPLE_COVERAGE_004,minimum market regimes covered,risk_on and risk_off represented,FALSE,TRUE
+SAMPLE_COVERAGE_005,minimum benchmark coverage,QQQ/SPY aligned for all outcome rows,FALSE,TRUE
+SAMPLE_COVERAGE_006,minimum forward horizons,"5d, 10d, 20d defined",FALSE,TRUE
+SAMPLE_COVERAGE_007,minimum ticker diversity,avoid single-ticker dominance,FALSE,TRUE
+SAMPLE_COVERAGE_008,minimum clean PIT rows,all rows with source hash/run_id/as_of_date,FALSE,TRUE
+SAMPLE_COVERAGE_009,warning thresholds for overfitting,flag narrow samples and excessive parameter splits,FALSE,TRUE
+SAMPLE_COVERAGE_010,warning thresholds for single-period dominance,flag one-period concentration,FALSE,TRUE

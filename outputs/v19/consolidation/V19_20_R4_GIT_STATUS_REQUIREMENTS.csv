@@ -1,0 +1,7 @@
+﻿git_check_id,git_check,required_before_future_cleanup_execution,required_to_generate_r4_plan,r4_status
+GIT_CHECK_001,git status --short,TRUE,FALSE,DOCUMENTED_REQUIREMENT_ONLY
+GIT_CHECK_002,git log --oneline -5,TRUE,FALSE,DOCUMENTED_REQUIREMENT_ONLY
+GIT_CHECK_003,optional branch/tag backup,TRUE,FALSE,DOCUMENTED_REQUIREMENT_ONLY
+GIT_CHECK_004,ensure no unrelated uncommitted work,TRUE,FALSE,DOCUMENTED_REQUIREMENT_ONLY
+GIT_CHECK_005,ensure cleanup dry-run manifests are committed or otherwise backed up,TRUE,FALSE,DOCUMENTED_REQUIREMENT_ONLY
+GIT_CHECK_006,ensure protected baseline hashes match before and after,TRUE,FALSE,DOCUMENTED_REQUIREMENT_ONLY

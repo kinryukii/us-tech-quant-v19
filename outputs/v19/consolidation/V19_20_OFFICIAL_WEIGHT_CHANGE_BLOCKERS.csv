@@ -1,0 +1,13 @@
+﻿blocker_id,blocker,blocks_official_weight_change,blocks_official_dynamic_weighting,v19_20_status
+WEIGHT_BLOCKER_001,insufficient point-in-time lineage,TRUE,TRUE,ACTIVE
+WEIGHT_BLOCKER_002,insufficient factor source history,TRUE,TRUE,ACTIVE
+WEIGHT_BLOCKER_003,insufficient score component history,TRUE,TRUE,ACTIVE
+WEIGHT_BLOCKER_004,insufficient formula/weight version lineage,TRUE,TRUE,ACTIVE
+WEIGHT_BLOCKER_005,insufficient source quality history,TRUE,TRUE,ACTIVE
+WEIGHT_BLOCKER_006,insufficient exclusion/eligibility lineage,TRUE,TRUE,ACTIVE
+WEIGHT_BLOCKER_007,insufficient forward outcome data,TRUE,TRUE,ACTIVE
+WEIGHT_BLOCKER_008,insufficient sample size,TRUE,TRUE,ACTIVE
+WEIGHT_BLOCKER_009,current snapshot leakage risk,TRUE,TRUE,ACTIVE
+WEIGHT_BLOCKER_010,performance claim disabled,TRUE,TRUE,ACTIVE
+WEIGHT_BLOCKER_011,official ranking change disabled,TRUE,TRUE,ACTIVE
+WEIGHT_BLOCKER_012,trading disabled,TRUE,TRUE,ACTIVE

@@ -1,0 +1,12 @@
+blocker_id,blocker_description,blocks_official_use,reason
+R19-OFF-001,R19 is factor/strategy registry only,TRUE,Official use remains blocked at the registry-only checkpoint.
+R19-OFF-002,lineage blockers remain final,TRUE,Official use remains blocked at the registry-only checkpoint.
+R19-OFF-003,scaffold retry remains blocked,TRUE,Official use remains blocked at the registry-only checkpoint.
+R19-OFF-004,no real normalized signal history,TRUE,Official use remains blocked at the registry-only checkpoint.
+R19-OFF-005,no real outcome table,TRUE,Official use remains blocked at the registry-only checkpoint.
+R19-OFF-006,no benchmark/regime history,TRUE,Official use remains blocked at the registry-only checkpoint.
+R19-OFF-007,no sample metadata certification,TRUE,Official use remains blocked at the registry-only checkpoint.
+R19-OFF-008,no factor evidence,TRUE,Official use remains blocked at the registry-only checkpoint.
+R19-OFF-009,no official backtest,TRUE,Official use remains blocked at the registry-only checkpoint.
+R19-OFF-010,no performance metrics,TRUE,Official use remains blocked at the registry-only checkpoint.
+R19-OFF-011,no promotion gate,TRUE,Official use remains blocked at the registry-only checkpoint.

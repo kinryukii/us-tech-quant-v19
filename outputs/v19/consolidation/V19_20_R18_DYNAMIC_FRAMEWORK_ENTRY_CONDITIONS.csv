@@ -1,0 +1,6 @@
+entry_condition,condition_status,allows_dynamic_framework_design,allows_shadow_review_output,allows_factor_weight_change,allows_official_dynamic_weighting,allows_trading,reason
+final lineage blockers registered,SATISFIED,TRUE,FALSE,FALSE,FALSE,FALSE,Framework-only dynamic contract work may proceed.
+real data remains blocked,SATISFIED,FALSE,FALSE,FALSE,FALSE,FALSE,Real dynamic use remains blocked.
+shadow review output remains blocked,SATISFIED,FALSE,FALSE,FALSE,FALSE,FALSE,No shadow review output is created.
+factor weight changes remain blocked,SATISFIED,FALSE,FALSE,FALSE,FALSE,FALSE,Weights are not changed.
+official dynamic weighting remains blocked,SATISFIED,FALSE,FALSE,FALSE,FALSE,FALSE,Official dynamic weighting remains blocked.

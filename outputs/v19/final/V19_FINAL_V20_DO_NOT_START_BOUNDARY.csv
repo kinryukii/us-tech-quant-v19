@@ -1,0 +1,2 @@
+boundary_rule,current_status,v20_started_now,v20_artifacts_created_now,allowed_after_v19_tag,reason
+V20 must not start from the final V19 seal script,BLOCKED,FALSE,0,TRUE,V20 can only be started after the user confirms tag/release and any optional prune review.

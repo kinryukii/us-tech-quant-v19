@@ -1,0 +1,10 @@
+﻿version_field,resolution_method_candidate,can_bind_from_existing_registry,can_bind_from_stage_metadata,can_bind_from_read_first,requires_manual_review,inference_allowed_now,blocks_scaffold_if_missing,blocks_official_if_missing,reason
+factor_registry_version,bind from explicit registry/stage metadata when available; otherwise mark blocked,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,TRUE,version inference cannot fabricate lineage
+strategy_registry_version,bind from explicit registry/stage metadata when available; otherwise mark blocked,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,TRUE,version inference cannot fabricate lineage
+formula_version,bind from explicit registry/stage metadata when available; otherwise mark blocked,FALSE,TRUE,TRUE,TRUE,FALSE,TRUE,TRUE,version inference cannot fabricate lineage
+weight_version,bind from explicit registry/stage metadata when available; otherwise mark blocked,FALSE,TRUE,TRUE,TRUE,FALSE,TRUE,TRUE,version inference cannot fabricate lineage
+source_policy_version,bind from explicit registry/stage metadata when available; otherwise mark blocked,FALSE,TRUE,TRUE,TRUE,FALSE,TRUE,TRUE,version inference cannot fabricate lineage
+eligibility_rule_version,bind from explicit registry/stage metadata when available; otherwise mark blocked,FALSE,TRUE,TRUE,TRUE,FALSE,TRUE,TRUE,version inference cannot fabricate lineage
+risk_policy_version,bind from explicit registry/stage metadata when available; otherwise mark blocked,FALSE,TRUE,TRUE,TRUE,FALSE,TRUE,TRUE,version inference cannot fabricate lineage
+market_regime_version,bind from explicit registry/stage metadata when available; otherwise mark blocked,FALSE,TRUE,TRUE,TRUE,FALSE,TRUE,TRUE,version inference cannot fabricate lineage
+data_trustworthiness_policy_version,bind from explicit registry/stage metadata when available; otherwise mark blocked,FALSE,TRUE,TRUE,TRUE,FALSE,TRUE,TRUE,version inference cannot fabricate lineage

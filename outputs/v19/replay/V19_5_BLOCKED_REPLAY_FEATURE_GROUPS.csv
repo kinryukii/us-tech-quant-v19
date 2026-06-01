@@ -1,0 +1,7 @@
+﻿blocked_group_id,blocker_type,exclusion_reason,affected_rows,affected_features,affected_sources,blocks_real_replay,blocks_factor_evidence,blocks_forward_return,recommended_fix,priority,notes
+BG_001,CURRENT_SNAPSHOT_ONLY_NOT_HISTORICAL,CURRENT_SNAPSHOT_ONLY_NOT_HISTORICAL,426,,,TRUE,TRUE,TRUE,historical_source_rebuild,P0,
+BG_002,HISTORICAL_SOURCE_MISSING,HISTORICAL_SOURCE_MISSING,42,,,TRUE,TRUE,TRUE,historical_source_rebuild,P0,
+BG_003,TRADING_CALENDAR_MISSING,TRADING_CALENDAR_MISSING,0,,,TRUE,TRUE,TRUE,historical_source_rebuild,P0,
+BG_005,FORWARD_RETURN_DISABLED_IN_V19_4,FORWARD_RETURN_DISABLED_IN_V19_4,1,,,TRUE,TRUE,TRUE,keep_blocked_until_later_patch,P1,
+BG_006,DYNAMIC_WEIGHT_DISABLED_IN_V19_4,DYNAMIC_WEIGHT_DISABLED_IN_V19_4,1,,,TRUE,TRUE,TRUE,keep_blocked_until_later_patch,P1,
+BG_007,SIMULATED_BUY_SELL_DISABLED_IN_V19_4,SIMULATED_BUY_SELL_DISABLED_IN_V19_4,1,,,TRUE,TRUE,TRUE,keep_blocked_until_later_patch,P1,

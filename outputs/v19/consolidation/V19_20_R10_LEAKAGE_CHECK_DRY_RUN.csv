@@ -1,0 +1,5 @@
+﻿check_id,check_name,candidate_inputs_found,required_fields_present,check_executable_now,check_result,blocks_scaffold_generation,blocks_official_use,reason
+LEAKAGE_001,current alias used as source,385,FALSE,FALSE,NOT_EXECUTABLE_BLOCKED,TRUE,TRUE,required fields and cross-layer linkage are incomplete
+LEAKAGE_002,post-as-of price used in signal,385,FALSE,FALSE,NOT_EXECUTABLE_BLOCKED,TRUE,TRUE,required fields and cross-layer linkage are incomplete
+LEAKAGE_003,post-as-of benchmark data used in signal,385,FALSE,FALSE,NOT_EXECUTABLE_BLOCKED,TRUE,TRUE,required fields and cross-layer linkage are incomplete
+LEAKAGE_004,signal date after outcome start,385,FALSE,FALSE,NOT_EXECUTABLE_BLOCKED,TRUE,TRUE,required fields and cross-layer linkage are incomplete

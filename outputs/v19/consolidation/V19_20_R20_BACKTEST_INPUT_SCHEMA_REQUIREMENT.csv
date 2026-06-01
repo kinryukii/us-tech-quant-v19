@@ -1,0 +1,13 @@
+input_schema_component,required_for_layer,required_fields,source_dependency,lineage_dependency,version_dependency,stale_leakage_dependency,current_availability_status,ready_for_framework_only,ready_for_execution,reason
+signal_table,signal_backtest,ticker;signal_date;as_of_date;source_hash;run_id;rank_value;score_value,TRUE,TRUE,TRUE,TRUE,FRAMEWORK_ONLY,TRUE,FALSE,Backtest input schema is defined for framework-only use.
+strategy_table,strategy_backtest,strategy_id;signal_schema;run_id;source_hash,TRUE,TRUE,TRUE,TRUE,FRAMEWORK_ONLY,TRUE,FALSE,Backtest input schema is defined for framework-only use.
+portfolio_state,portfolio_backtest,portfolio_id;position_state;cash_state;weight_state,TRUE,TRUE,TRUE,TRUE,FRAMEWORK_ONLY,TRUE,FALSE,Backtest input schema is defined for framework-only use.
+outcome_table,outcome_backtest,outcome_window;outcome_value;benchmark_relative_outcome,TRUE,TRUE,TRUE,TRUE,FRAMEWORK_ONLY,TRUE,FALSE,Backtest input schema is defined for framework-only use.
+benchmark_table,benchmark_backtest,benchmark_id;benchmark_date;benchmark_return,TRUE,TRUE,TRUE,TRUE,FRAMEWORK_ONLY,TRUE,FALSE,Backtest input schema is defined for framework-only use.
+market_regime_table,regime_backtest,regime_name;regime_date;regime_state,TRUE,TRUE,TRUE,TRUE,FRAMEWORK_ONLY,TRUE,FALSE,Backtest input schema is defined for framework-only use.
+sample_metadata_table,all,sample_count;universe;quality_flags;coverage,TRUE,TRUE,TRUE,TRUE,FRAMEWORK_ONLY,TRUE,FALSE,Backtest input schema is defined for framework-only use.
+leakage_gate_inputs,all,source_hash;run_id;as_of_date;signal_date;price_date,TRUE,TRUE,TRUE,TRUE,FRAMEWORK_ONLY,TRUE,FALSE,Backtest input schema is defined for framework-only use.
+version_binding_inputs,all,version_binding;source_policy_version;eligibility_rule_version,TRUE,TRUE,TRUE,TRUE,FRAMEWORK_ONLY,TRUE,FALSE,Backtest input schema is defined for framework-only use.
+transaction_cost_policy,portfolio_backtest,transaction_cost;slippage;commission,TRUE,TRUE,TRUE,TRUE,FRAMEWORK_ONLY,TRUE,FALSE,Backtest input schema is defined for framework-only use.
+rebalance_policy,portfolio_backtest,rebalance_frequency;rebalance_threshold,TRUE,TRUE,TRUE,TRUE,FRAMEWORK_ONLY,TRUE,FALSE,Backtest input schema is defined for framework-only use.
+risk_policy,portfolio_backtest,risk_budget;max_drawdown;exposure_limit,TRUE,TRUE,TRUE,TRUE,FRAMEWORK_ONLY,TRUE,FALSE,Backtest input schema is defined for framework-only use.

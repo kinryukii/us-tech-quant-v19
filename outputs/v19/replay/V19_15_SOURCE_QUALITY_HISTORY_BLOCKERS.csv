@@ -1,0 +1,12 @@
+﻿blocker_id,blocker_name,severity,blocks_recompute_execution,required_fix_or_condition,notes
+SQH_B01,NO_SAFE_AS_OF_SOURCE_QUALITY_HISTORY_CANDIDATE,HIGH,TRUE,address in later rebuild stages with guardrails preserved,V19_14_FORMULA_WEIGHT_VERSION_LINEAGE_BLOCKED_ONLY
+SQH_B02,REGISTRY_ONLY_CURRENT_REFERENCE,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+SQH_B03,MISSING_SOURCE_QUALITY_EFFECTIVE_DATES,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+SQH_B04,MISSING_FRESHNESS_AVAILABILITY_HISTORY,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+SQH_B05,REPORT_ONLY_SOURCE_QUALITY_REFERENCES,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+SQH_B06,FACTOR_SOURCE_HISTORY_UNAVAILABLE,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+SQH_B07,SCORE_COMPONENT_HISTORY_UNAVAILABLE,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+SQH_B08,FORMULA_WEIGHT_VERSION_LINEAGE_UNAVAILABLE,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+SQH_B09,FACTOR_EVIDENCE_DISABLED,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+SQH_B10,DYNAMIC_WEIGHTS_DISABLED,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+SQH_B11,RECOMPUTE_RANKING_TOP20_REPLAY_DISABLED_IN_V19_15,HIGH,TRUE,address in later rebuild stages with guardrails preserved,

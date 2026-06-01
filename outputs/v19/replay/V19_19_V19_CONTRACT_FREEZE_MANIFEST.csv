@@ -1,0 +1,13 @@
+﻿freeze_id,contract_area,source_stage,artifact_path,freeze_status,execution_allowed,mutation_allowed,reason
+V19_FREEZE_001,factor source history blocked contract,V19.12,outputs/v19/replay/V19_12_FACTOR_SOURCE_HISTORY_MINIMAL_SCAFFOLD.csv,FROZEN_AS_V19_PLANNING_CONTRACT,FALSE,FALSE,V19.12 found no safe usable factor source history
+V19_FREEZE_002,score component history blocked contract,V19.13,outputs/v19/replay/V19_13_SCORE_COMPONENT_HISTORY_MINIMAL_SCAFFOLD.csv,FROZEN_AS_V19_PLANNING_CONTRACT,FALSE,FALSE,V19.13 found no safe usable score component history
+V19_FREEZE_003,formula weight version lineage blocked contract,V19.14,outputs/v19/replay/V19_14_FORMULA_WEIGHT_VERSION_MINIMAL_SCAFFOLD.csv,FROZEN_AS_V19_PLANNING_CONTRACT,FALSE,FALSE,V19.14 found no safe usable formula/weight/version lineage
+V19_FREEZE_004,source quality history blocked contract,V19.15,outputs/v19/replay/V19_15_SOURCE_QUALITY_HISTORY_MINIMAL_SCAFFOLD.csv,FROZEN_AS_V19_PLANNING_CONTRACT,FALSE,FALSE,V19.15 found no safe usable source quality history
+V19_FREEZE_005,exclusion eligibility lineage blocked contract,V19.16,outputs/v19/replay/V19_16_EXCLUSION_ELIGIBILITY_MINIMAL_SCAFFOLD.csv,FROZEN_AS_V19_PLANNING_CONTRACT,FALSE,FALSE,V19.16 found no safe usable exclusion/eligibility lineage
+V19_FREEZE_006,recompute dry-run readiness decision,V19.17,outputs/v19/replay/V19_17_RECOMPUTE_DRY_RUN_DECISION.csv,FROZEN_AS_V19_PLANNING_CONTRACT,FALSE,FALSE,V19.17 concluded recompute dry run is not ready
+V19_FREEZE_007,historical input backfill and V20 cleanup decision,V19.18,outputs/v19/replay/V19_18_HISTORICAL_INPUT_BACKFILL_DECISION.csv,FROZEN_AS_V19_PLANNING_CONTRACT,FALSE,FALSE,V19.18 recommended V20 cleanup and contract freeze
+V19_FREEZE_008,READ_FIRST safety flag vocabulary,V19.12-V19.19,outputs/v19/ops,FROZEN_AS_V19_PLANNING_CONTRACT,FALSE,FALSE,freeze planning-only and false execution flag vocabulary
+V19_FREEZE_009,output path and name conventions,V19.12-V19.19,outputs/v19/replay,FROZEN_AS_V19_PLANNING_CONTRACT,FALSE,FALSE,freeze exact artifact contract paths
+V19_FREEZE_010,read_center CURRENT aliases,V19.12-V19.19,outputs/v19/read_center,FROZEN_AS_V19_PLANNING_CONTRACT,FALSE,FALSE,current aliases remain reports/reference only
+V19_FREEZE_011,forbidden output scan requirements,V19.12-V19.19,outputs/v19/replay,FROZEN_AS_V19_PLANNING_CONTRACT,FALSE,FALSE,forbidden scans required before acceptance
+V19_FREEZE_012,protected hash verification requirements,V18 protected baselines,outputs/v18,FROZEN_AS_V19_PLANNING_CONTRACT,FALSE,FALSE,protected V18 hashes must remain unchanged

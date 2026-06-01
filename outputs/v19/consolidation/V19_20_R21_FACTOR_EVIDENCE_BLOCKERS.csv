@@ -1,0 +1,9 @@
+blocker_id,blocker_category,current_status,blocks_factor_evidence,blocks_official_use,blocks_dynamic_weighting,reason
+FEB01,NO_REAL_SIGNAL_HISTORY,BLOCKED,TRUE,TRUE,TRUE,No real signal history exists.
+FEB02,NO_REAL_OUTCOME_TABLE,BLOCKED,TRUE,TRUE,TRUE,No real outcome table exists.
+FEB03,NO_BENCHMARK_RELATIVE_OUTCOME,BLOCKED,TRUE,TRUE,TRUE,No benchmark-relative outcome exists.
+FEB04,NO_SAMPLE_QUALITY_CERTIFICATION,BLOCKED,TRUE,TRUE,TRUE,Sample quality is not certified.
+FEB05,NO_BACKTEST_EXECUTION,BLOCKED,TRUE,TRUE,TRUE,No exploratory or official backtest was executed.
+FEB06,NO_PERFORMANCE_METRICS,BLOCKED,TRUE,TRUE,TRUE,No performance metrics were calculated.
+FEB07,NO_EVIDENCE_METHOD_GATE,BLOCKED,TRUE,TRUE,TRUE,No evidence methodology gate exists.
+FEB08,NO_PROMOTION_GATE,BLOCKED,TRUE,TRUE,TRUE,No promotion gate exists for evidence use.

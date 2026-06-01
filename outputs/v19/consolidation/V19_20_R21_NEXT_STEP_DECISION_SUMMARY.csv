@@ -1,0 +1,2 @@
+recommended_next_step,next_step_type,why,official_dynamic_weighting_allowed,official_factor_weights_changed,official_formula_changed,trading_allowed
+V19_FINAL_HANDOFF_AND_SEAL,final-handoff,R21 completes the dynamic-weighting gate framework as design-only; execution and trading remain blocked.,FALSE,FALSE,FALSE,FALSE

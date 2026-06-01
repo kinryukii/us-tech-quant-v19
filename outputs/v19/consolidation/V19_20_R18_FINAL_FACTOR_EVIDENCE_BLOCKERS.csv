@@ -1,0 +1,9 @@
+blocker_id,blocker_description,blocks_factor_evidence,reason
+R18-FE-001,no official backtest,TRUE,Factor evidence cannot be created from blocker registers.
+R18-FE-002,no real outcome table,TRUE,Factor evidence cannot be created from blocker registers.
+R18-FE-003,no sample quality certification,TRUE,Factor evidence cannot be created from blocker registers.
+R18-FE-004,no factor registry finalization yet,TRUE,Factor evidence cannot be created from blocker registers.
+R18-FE-005,no performance metrics,TRUE,Factor evidence cannot be created from blocker registers.
+R18-FE-006,no benchmark-relative outcome,TRUE,Factor evidence cannot be created from blocker registers.
+R18-FE-007,no promotion gate,TRUE,Factor evidence cannot be created from blocker registers.
+R18-FE-008,lineage blocker register outputs are not evidence,TRUE,Factor evidence cannot be created from blocker registers.

@@ -1,0 +1,5 @@
+approval_requirement_id,approval_requirement_name,required_preconditions,requires_evidence,requires_backtest,requires_shadow_review,requires_formal_approval,requires_rollback_plan,weight_change_requested_now,weight_change_approved_now,weight_change_executed_now,reason
+A01,evidence_pack,evidence;backtest;shadow_review;rollback_plan;formal_approval,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,Weight change approvals remain future-only and are not granted now.
+A02,backtest_pack,evidence;backtest;shadow_review;rollback_plan;formal_approval,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,Weight change approvals remain future-only and are not granted now.
+A03,shadow_review_pack,evidence;backtest;shadow_review;rollback_plan;formal_approval,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,Weight change approvals remain future-only and are not granted now.
+A04,formal_approval_pack,evidence;backtest;shadow_review;rollback_plan;formal_approval,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,Weight change approvals remain future-only and are not granted now.

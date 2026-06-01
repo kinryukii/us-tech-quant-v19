@@ -1,0 +1,10 @@
+﻿schema_group,required_primary_keys,required_dates,required_lineage_fields,prohibited_fields_or_usage,validation_gate,execution_allowed_before_formal_review
+HISTORICAL_SOURCE_INGESTION_CONTRACT,"source_id,ticker,as_of_date","as_of_date,ingested_at","source_path,source_type,lineage_id",current_alias_as_history,formal ingestion contract review,FALSE
+FACTOR_SOURCE_HISTORY_SCHEMA,"ticker,factor_name,as_of_date","as_of_date,source_effective_date","source_id,field_name,raw_value,normalized_value",modified_timestamp_as_as_of,factor source history validation,FALSE
+SCORE_COMPONENT_HISTORY_SCHEMA,"ticker,component_name,as_of_date","as_of_date,component_effective_date","score_value,component_formula_id,input_lineage_id",current_score_snapshot_as_history,score component history validation,FALSE
+FORMULA_WEIGHT_VERSION_LINEAGE_SCHEMA,"formula_id,version_id,effective_date","effective_date,retired_date","formula_terms,weights,normalization_rule",dynamic_weights_without_review,formula/weight/version lineage validation,FALSE
+SOURCE_QUALITY_HISTORY_SCHEMA,"source_id,quality_metric,as_of_date","as_of_date,effective_date","freshness,availability,policy_status,lineage_id",source_quality_for_factor_evidence,source quality history validation,FALSE
+EXCLUSION_ELIGIBILITY_LINEAGE_SCHEMA,"ticker,rule_id,as_of_date","as_of_date,effective_date","eligibility_status,exclusion_reason,universe_id",price_only_eligibility_reconstruction,exclusion/eligibility validation,FALSE
+AS_OF_CALENDAR_SCHEMA,"as_of_date,calendar_id",as_of_date,"market_session,holiday_flag,cutoff_time",calendar_as_recompute_authorization,calendar validation,FALSE
+NO_FUTURE_DATA_VALIDATION_SCHEMA,"artifact_id,as_of_date","as_of_date,validation_run_date","source_cutoff,max_source_date,violation_count",post_as_of_source_usage,no-future-data gate,FALSE
+RECOMPUTE_DRY_RUN_GATE_SCHEMA,"gate_id,as_of_date","as_of_date,review_date","all_lineage_ready,protected_hashes_ok,forbidden_scan_ok",execution_before_formal_review,formal dry-run gate review,FALSE

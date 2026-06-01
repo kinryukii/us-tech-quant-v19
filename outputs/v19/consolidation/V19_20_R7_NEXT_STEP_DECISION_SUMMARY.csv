@@ -1,0 +1,2 @@
+﻿current_patch,status,exploratory_computation_rows_created,next_internal_step,r8_purpose,v20_started,v19_21_created,official_outputs_created,reason
+V19.20-R7_EXPLORATORY_EFFECTIVENESS_COMPUTATION_DRY_RUN_OR_BLOCKER_REVIEW,WARN,0,V19.20-R8_EFFECTIVENESS_INPUT_BACKLOG_AND_DATA_COLLECTION_PLAN,"R8 must remain non-official; use blocker review/data collection if no safe computation, or shadow dry-run planning if safe labelled rows exist.",FALSE,FALSE,FALSE,no safe certified exploratory computation inputs were available

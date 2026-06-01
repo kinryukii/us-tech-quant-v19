@@ -1,0 +1,7 @@
+﻿sequence_order,future_stage,priority_focus,status_now,purpose
+1,V19.12_FACTOR_SOURCE_HISTORY_REBUILD_PLAN_OR_MINIMAL_REBUILD,P0,planned,factor source lineage
+2,V19.13_SCORE_COMPONENT_HISTORY_REBUILD_PLAN,P0,planned,score component lineage
+3,V19.14_FORMULA_WEIGHT_VERSION_LINEAGE_REBUILD,P1,planned,formula/weight lineage
+4,V19.15_SOURCE_QUALITY_HISTORY_REBUILD,P1,planned,source quality/freshness
+5,V19.16_EXCLUSION_ELIGIBILITY_LINEAGE_REBUILD,P1,planned,eligibility lineage
+6,V19.17_RECOMPUTE_DRY_RUN_READINESS_REVIEW,P0/P1 gate,planned,readiness gate only

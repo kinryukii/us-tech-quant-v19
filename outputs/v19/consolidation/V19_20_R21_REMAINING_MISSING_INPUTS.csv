@@ -1,0 +1,15 @@
+missing_input_id,missing_input_category,blocking_area,current_status,reason
+MM01,factor evidence,dynamic weighting,MISSING,Required future-condition is not available in the current framework-only checkpoint.
+MM02,official backtest,dynamic weighting,MISSING,Required future-condition is not available in the current framework-only checkpoint.
+MM03,sample quality certification,dynamic weighting,MISSING,Required future-condition is not available in the current framework-only checkpoint.
+MM04,real outcome table,backtest and evidence,MISSING,Required future-condition is not available in the current framework-only checkpoint.
+MM05,benchmark-relative outcomes,backtest and evidence,MISSING,Required future-condition is not available in the current framework-only checkpoint.
+MM06,performance metrics,backtest and dynamic weighting,MISSING,Required future-condition is not available in the current framework-only checkpoint.
+MM07,shadow review policy,dynamic weighting,MISSING,Required future-condition is not available in the current framework-only checkpoint.
+MM08,shadow weight output,dynamic weighting,MISSING,Required future-condition is not available in the current framework-only checkpoint.
+MM09,promotion gate,dynamic weighting,MISSING,Required future-condition is not available in the current framework-only checkpoint.
+MM10,rollback/freeze/audit policy,dynamic weighting,MISSING,Required future-condition is not available in the current framework-only checkpoint.
+MM11,formal approval,dynamic weighting,MISSING,Required future-condition is not available in the current framework-only checkpoint.
+MM12,portfolio state certification,trading isolation,MISSING,Required future-condition is not available in the current framework-only checkpoint.
+MM13,broker/order/trading gate,trading isolation,MISSING,Required future-condition is not available in the current framework-only checkpoint.
+MM14,official trading policy gate,trading isolation,MISSING,Required future-condition is not available in the current framework-only checkpoint.

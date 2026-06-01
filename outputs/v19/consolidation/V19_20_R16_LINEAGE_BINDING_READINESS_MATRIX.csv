@@ -1,0 +1,6 @@
+source_path_or_family,source_category,artifact_binding_dry_run_ready,path_binding_dry_run_ready,source_hash_dry_run_ready,input_hash_requirement_ready,run_id_dry_run_ready,hash_run_id_pairing_ready,lineage_ready_for_future_scaffold_retry,lineage_ready_for_real_data_now,lineage_ready_for_official_use_now,reason
+outputs/v18/action_plan/V18_49B_SIMULATION_POLICY_DECISION.csv,SIGNAL,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,Lineage remains blocked for SIGNAL; binding execution is not allowed now.
+outputs/v18/action_plan/V18_49B_SIMULATION_POLICY_DECISION.csv,SIGNAL,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,Lineage remains blocked for OUTCOME; binding execution is not allowed now.
+outputs/v18/action_plan/V18_49B_SIMULATION_POLICY_DECISION.csv,SIGNAL,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,Lineage remains blocked for BENCHMARK; binding execution is not allowed now.
+outputs/v18/action_plan/V18_49B_SIMULATION_POLICY_DECISION.csv,SIGNAL,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,Lineage remains blocked for MARKET_REGIME; binding execution is not allowed now.
+outputs/v18/action_plan/V18_49B_SIMULATION_POLICY_DECISION.csv,SIGNAL,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,Lineage remains blocked for SAMPLE_METADATA; binding execution is not allowed now.

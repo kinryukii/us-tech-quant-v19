@@ -1,0 +1,17 @@
+missing_input,framework_category,needed_for,reason
+final lineage execution,LINEAGE,ALL,Still unresolved at the backtest/outcome framework checkpoint.
+normalized signal history,SIGNAL,ALL,Still unresolved at the backtest/outcome framework checkpoint.
+normalized outcome table,OUTCOME,ALL,Still unresolved at the backtest/outcome framework checkpoint.
+benchmark history,BENCHMARK,ALL,Still unresolved at the backtest/outcome framework checkpoint.
+market-regime history,REGIME,ALL,Still unresolved at the backtest/outcome framework checkpoint.
+sample metadata,SAMPLE_METADATA,ALL,Still unresolved at the backtest/outcome framework checkpoint.
+stale/leakage execution,GATES,ALL,Still unresolved at the backtest/outcome framework checkpoint.
+exploratory backtest execution gate,BACKTEST,ALL,Still unresolved at the backtest/outcome framework checkpoint.
+official backtest gate,OFFICIAL_BACKTEST,ALL,Still unresolved at the backtest/outcome framework checkpoint.
+performance metric execution approval,METRICS,ALL,Still unresolved at the backtest/outcome framework checkpoint.
+factor evidence methodology,EVIDENCE,ALL,Still unresolved at the backtest/outcome framework checkpoint.
+dynamic weighting promotion gate,DYNAMIC,ALL,Still unresolved at the backtest/outcome framework checkpoint.
+shadow review policy,SHADOW,ALL,Still unresolved at the backtest/outcome framework checkpoint.
+portfolio state certification,PORTFOLIO,ALL,Still unresolved at the backtest/outcome framework checkpoint.
+broker/order/trading gate,TRADING,ALL,Still unresolved at the backtest/outcome framework checkpoint.
+formal approval gate,GOVERNANCE,ALL,Still unresolved at the backtest/outcome framework checkpoint.

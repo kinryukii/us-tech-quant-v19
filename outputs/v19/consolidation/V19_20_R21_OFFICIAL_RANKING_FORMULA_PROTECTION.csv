@@ -1,0 +1,6 @@
+protection_id,protected_component,current_protection_status,formula_change_requested_now,formula_change_allowed_now,formula_change_executed_now,ranking_recompute_allowed_now,official_ranking_changed_now,reason
+P01,official_ranking_formula,LOCKED,FALSE,FALSE,FALSE,FALSE,FALSE,Official ranking formula is protected and cannot be changed in a framework-only checkpoint.
+P02,factor_weight_vector,LOCKED,FALSE,FALSE,FALSE,FALSE,FALSE,Official ranking formula is protected and cannot be changed in a framework-only checkpoint.
+P03,ordering_rule,LOCKED,FALSE,FALSE,FALSE,FALSE,FALSE,Official ranking formula is protected and cannot be changed in a framework-only checkpoint.
+P04,tie_break_policy,LOCKED,FALSE,FALSE,FALSE,FALSE,FALSE,Official ranking formula is protected and cannot be changed in a framework-only checkpoint.
+P05,recompute_scope,LOCKED,FALSE,FALSE,FALSE,FALSE,FALSE,Official ranking formula is protected and cannot be changed in a framework-only checkpoint.

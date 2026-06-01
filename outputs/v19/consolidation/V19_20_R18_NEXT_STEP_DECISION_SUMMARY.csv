@@ -1,0 +1,2 @@
+recommended_next_step,next_step_type,why,official_use_allowed,performance_claim_allowed,factor_evidence_allowed,dynamic_weighting_allowed,trading_allowed
+V19.20-R19_FACTOR_STRATEGY_REGISTRY,framework-only,Final lineage blockers are frozen and V19 may proceed to framework-only registry work.,FALSE,FALSE,FALSE,FALSE,FALSE

@@ -1,0 +1,7 @@
+blocker_id,blocker_category,current_status,blocks_official_use,blocks_factor_evidence,blocks_dynamic_weighting,blocks_trading,reason
+OUB01,NO_FACTOR_EVIDENCE,BLOCKED,TRUE,TRUE,TRUE,TRUE,No factor evidence exists.
+OUB02,NO_OFFICIAL_BACKTEST,BLOCKED,TRUE,TRUE,TRUE,TRUE,No official backtest exists.
+OUB03,NO_SAMPLE_QUALITY_CERTIFICATION,BLOCKED,TRUE,TRUE,TRUE,TRUE,Sample quality is not certified.
+OUB04,NO_PERFORMANCE_METRICS,BLOCKED,TRUE,TRUE,TRUE,TRUE,Performance metrics were not calculated.
+OUB05,NO_PROMOTION_GATE,BLOCKED,TRUE,TRUE,TRUE,TRUE,No promotion gate exists for official use.
+OUB06,NO_FORMAL_APPROVAL,BLOCKED,TRUE,TRUE,TRUE,TRUE,Formal approval has not been granted.

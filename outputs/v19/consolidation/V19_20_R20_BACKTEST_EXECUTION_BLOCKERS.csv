@@ -1,0 +1,11 @@
+blocker_id,blocker_description,blocks_backtest_execution,reason
+R20-BT-001,R20 is framework-only,TRUE,Backtest execution remains blocked.
+R20-BT-002,no real normalized signal history,TRUE,Backtest execution remains blocked.
+R20-BT-003,no real outcome table,TRUE,Backtest execution remains blocked.
+R20-BT-004,no benchmark table,TRUE,Backtest execution remains blocked.
+R20-BT-005,no market-regime table,TRUE,Backtest execution remains blocked.
+R20-BT-006,no sample metadata,TRUE,Backtest execution remains blocked.
+R20-BT-007,no leakage-safe gate execution,TRUE,Backtest execution remains blocked.
+R20-BT-008,no lineage certification,TRUE,Backtest execution remains blocked.
+R20-BT-009,no backtest execution approval,TRUE,Backtest execution remains blocked.
+R20-BT-010,no output schema promotion,TRUE,Backtest execution remains blocked.

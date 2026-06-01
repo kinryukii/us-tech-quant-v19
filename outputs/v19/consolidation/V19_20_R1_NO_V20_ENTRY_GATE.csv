@@ -1,0 +1,10 @@
+﻿gate_id,required_before_v20_entry,complete_now,v20_entry_allowed_now,reason
+NO_V20_GATE_001,canonical data layer execution plan accepted,FALSE,FALSE,V20 entry is blocked until every R1 no-entry prerequisite is complete and formally reviewed
+NO_V20_GATE_002,prior-result remap plan accepted,FALSE,FALSE,V20 entry is blocked until every R1 no-entry prerequisite is complete and formally reviewed
+NO_V20_GATE_003,cleanup dry-run plan accepted,FALSE,FALSE,V20 entry is blocked until every R1 no-entry prerequisite is complete and formally reviewed
+NO_V20_GATE_004,effectiveness input audit completed,FALSE,FALSE,V20 entry is blocked until every R1 no-entry prerequisite is complete and formally reviewed
+NO_V20_GATE_005,shadow dynamic adjustment dry-run plan completed,FALSE,FALSE,V20 entry is blocked until every R1 no-entry prerequisite is complete and formally reviewed
+NO_V20_GATE_006,V19 final engineering gate review passed,FALSE,FALSE,V20 entry is blocked until every R1 no-entry prerequisite is complete and formally reviewed
+NO_V20_GATE_007,V19 final protected baseline check passed,FALSE,FALSE,V20 entry is blocked until every R1 no-entry prerequisite is complete and formally reviewed
+NO_V20_GATE_008,V19 final current-vs-historical separation check passed,FALSE,FALSE,V20 entry is blocked until every R1 no-entry prerequisite is complete and formally reviewed
+NO_V20_GATE_009,V19 final official-weight-change blocker check passed,FALSE,FALSE,V20 entry is blocked until every R1 no-entry prerequisite is complete and formally reviewed

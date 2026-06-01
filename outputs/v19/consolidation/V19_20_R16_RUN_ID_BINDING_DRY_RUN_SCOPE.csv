@@ -1,0 +1,6 @@
+source_path_or_family,source_category,r15_retry_scope_present,r14_run_id_design_available,source_run_id_present,normalization_run_id_required,run_id_created_now,run_id_dry_run_ready,run_id_ready_for_real_data,run_id_ready_for_official_use,reason
+outputs/v18/action_plan/V18_49B_SIMULATION_POLICY_DECISION.csv,SIGNAL,TRUE,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,"Run ID schema exists as a design, but no certified run ID is created for SIGNAL."
+outputs/v18/action_plan/V18_49B_SIMULATION_POLICY_DECISION.csv,SIGNAL,TRUE,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,"Run ID schema exists as a design, but no certified run ID is created for OUTCOME."
+outputs/v18/action_plan/V18_49B_SIMULATION_POLICY_DECISION.csv,SIGNAL,TRUE,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,"Run ID schema exists as a design, but no certified run ID is created for BENCHMARK."
+outputs/v18/action_plan/V18_49B_SIMULATION_POLICY_DECISION.csv,SIGNAL,TRUE,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,"Run ID schema exists as a design, but no certified run ID is created for MARKET_REGIME."
+outputs/v18/action_plan/V18_49B_SIMULATION_POLICY_DECISION.csv,SIGNAL,TRUE,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,"Run ID schema exists as a design, but no certified run ID is created for SAMPLE_METADATA."

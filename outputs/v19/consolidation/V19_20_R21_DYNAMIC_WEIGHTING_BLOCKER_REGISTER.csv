@@ -1,0 +1,13 @@
+blocker_id,blocker_category,factor_family_id,required_condition,current_status,blocks_dynamic_weighting_input,blocks_shadow_review,blocks_weight_change,blocks_official_dynamic_weighting,blocks_trading,resolution_required_in_future_version,recommended_future_version,reason
+DBR01,NO_FACTOR_EVIDENCE,ALL,factor evidence,BLOCKED,TRUE,TRUE,TRUE,TRUE,TRUE,V20+,V20+,Dynamic weighting remains blocked until the required framework gates and execution prerequisites exist.
+DBR02,NO_OFFICIAL_BACKTEST,ALL,official backtest,BLOCKED,TRUE,TRUE,TRUE,TRUE,TRUE,V20+,V20+,Dynamic weighting remains blocked until the required framework gates and execution prerequisites exist.
+DBR03,NO_SAMPLE_QUALITY_CERTIFICATION,ALL,sample quality certification,BLOCKED,TRUE,TRUE,TRUE,TRUE,TRUE,V20+,V20+,Dynamic weighting remains blocked until the required framework gates and execution prerequisites exist.
+DBR04,NO_PERFORMANCE_METRICS,ALL,performance metrics,BLOCKED,TRUE,TRUE,TRUE,TRUE,TRUE,V20+,V20+,Dynamic weighting remains blocked until the required framework gates and execution prerequisites exist.
+DBR05,NO_SHADOW_REVIEW,ALL,shadow review,BLOCKED,TRUE,TRUE,TRUE,TRUE,TRUE,V20+,V20+,Dynamic weighting remains blocked until the required framework gates and execution prerequisites exist.
+DBR06,NO_PROMOTION_GATE,ALL,promotion gate,BLOCKED,TRUE,TRUE,TRUE,TRUE,TRUE,V20+,V20+,Dynamic weighting remains blocked until the required framework gates and execution prerequisites exist.
+DBR07,NO_ROLLBACK_POLICY_EXECUTION,ALL,rollback/freeze/audit policy execution,BLOCKED,TRUE,TRUE,TRUE,TRUE,TRUE,V20+,V20+,Dynamic weighting remains blocked until the required framework gates and execution prerequisites exist.
+DBR08,NO_FORMAL_APPROVAL,ALL,formal approval,BLOCKED,TRUE,TRUE,TRUE,TRUE,TRUE,V20+,V20+,Dynamic weighting remains blocked until the required framework gates and execution prerequisites exist.
+DBR09,LINEAGE_BLOCKERS_REMAIN,ALL,lineage blockers,BLOCKED,TRUE,TRUE,TRUE,TRUE,TRUE,V20+,V20+,Dynamic weighting remains blocked until the required framework gates and execution prerequisites exist.
+DBR10,NO_REAL_OUTCOME_TABLE,ALL,real outcome table,BLOCKED,TRUE,TRUE,TRUE,TRUE,TRUE,V20+,V20+,Dynamic weighting remains blocked until the required framework gates and execution prerequisites exist.
+DBR11,NO_PORTFOLIO_STATE_CERTIFICATION,ALL,portfolio state certification,BLOCKED,TRUE,TRUE,TRUE,TRUE,TRUE,V20+,V20+,Dynamic weighting remains blocked until the required framework gates and execution prerequisites exist.
+DBR12,NO_BROKER_ORDER_GATE,ALL,broker/order gate,BLOCKED,TRUE,TRUE,TRUE,TRUE,TRUE,V20+,V20+,Dynamic weighting remains blocked until the required framework gates and execution prerequisites exist.

@@ -1,0 +1,11 @@
+blocker_id,blocker_description,affected_scaffold_type,blocks_real_data_promotion,blocks_official_result,blocks_dynamic_adjustment,reason
+R16-BLK-001,missing source artifact ID binding,SIGNAL,TRUE,TRUE,TRUE,Planning-only lineage binding has not been executed.
+R16-BLK-002,missing canonical source path binding,SIGNAL,TRUE,TRUE,TRUE,Planning-only lineage binding has not been executed.
+R16-BLK-003,missing source hash,SIGNAL,TRUE,TRUE,TRUE,Planning-only lineage binding has not been executed.
+R16-BLK-004,missing input hash,SIGNAL,TRUE,TRUE,TRUE,Planning-only lineage binding has not been executed.
+R16-BLK-005,missing source run_id,SIGNAL,TRUE,TRUE,TRUE,Planning-only lineage binding has not been executed.
+R16-BLK-006,missing normalization run_id,SIGNAL,TRUE,TRUE,TRUE,Planning-only lineage binding has not been executed.
+R16-BLK-007,missing version binding,SIGNAL,TRUE,TRUE,TRUE,Planning-only lineage binding has not been executed.
+R16-BLK-008,missing stale/leakage execution,SIGNAL,TRUE,TRUE,TRUE,Planning-only lineage binding has not been executed.
+R16-BLK-009,missing real normalized rows,SIGNAL,TRUE,TRUE,TRUE,Planning-only lineage binding has not been executed.
+R16-BLK-010,missing official gate review,SIGNAL,TRUE,TRUE,TRUE,Planning-only lineage binding has not been executed.

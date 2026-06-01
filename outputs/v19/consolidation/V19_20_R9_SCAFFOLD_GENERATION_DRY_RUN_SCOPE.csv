@@ -1,0 +1,11 @@
+﻿dry_run_area,source_family,target_scaffold,future_dry_run_allowed,real_data_rows_created_now,external_download_allowed_now,official_use_allowed_now,required_prerequisites,blocker_reason
+clean signal scaffold from V18 ranked candidates,V18_RANKED_CANDIDATES,SIGNAL_TABLE,TRUE,FALSE,FALSE,FALSE,local safe inputs;hash/run/as_of binding;scaffold-only labels;human review,R9 creates plan only
+clean signal scaffold from V18 technical signals,V18_TECHNICAL_SIGNALS,SIGNAL_TABLE,TRUE,FALSE,FALSE,FALSE,local safe inputs;hash/run/as_of binding;scaffold-only labels;human review,R9 creates plan only
+clean signal scaffold from V18 strategy research outputs,V18_STRATEGY_RESEARCH,SIGNAL_TABLE,TRUE,FALSE,FALSE,FALSE,local safe inputs;hash/run/as_of binding;scaffold-only labels;human review,R9 creates plan only
+clean risk signal scaffold from V18 event risk,V18_EVENT_RISK,SIGNAL_TABLE,TRUE,FALSE,FALSE,FALSE,local safe inputs;hash/run/as_of binding;scaffold-only labels;human review,R9 creates plan only
+clean risk signal scaffold from V18 options risk,V18_OPTIONS_RISK,SIGNAL_TABLE,TRUE,FALSE,FALSE,FALSE,local safe inputs;hash/run/as_of binding;scaffold-only labels;human review,R9 creates plan only
+outcome scaffold from existing price history,LOCAL_PRICE_HISTORY,OUTCOME_TABLE,TRUE,FALSE,FALSE,FALSE,local safe inputs;hash/run/as_of binding;scaffold-only labels;human review,R9 creates plan only
+benchmark scaffold from existing QQQ/SPY data if already present locally,LOCAL_BENCHMARK_HISTORY,BENCHMARK_TABLE,TRUE,FALSE,FALSE,FALSE,local safe inputs;hash/run/as_of binding;scaffold-only labels;human review,R9 creates plan only
+market regime scaffold from local existing data if present,LOCAL_MARKET_REGIME,MARKET_REGIME_TABLE,TRUE,FALSE,FALSE,FALSE,local safe inputs;hash/run/as_of binding;scaffold-only labels;human review,R9 creates plan only
+sample metadata scaffold,SCAFFOLD_OUTPUTS,SAMPLE_METADATA,TRUE,FALSE,FALSE,FALSE,local safe inputs;hash/run/as_of binding;scaffold-only labels;human review,R9 creates plan only
+stale/leakage check scaffold,SCAFFOLD_OUTPUTS,VALIDATION_CHECKS,TRUE,FALSE,FALSE,FALSE,local safe inputs;hash/run/as_of binding;scaffold-only labels;human review,R9 creates plan only

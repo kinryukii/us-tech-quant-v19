@@ -1,0 +1,21 @@
+﻿check_id,check_status,observed,field_normalization_planning_only,normalized_real_rows_created,official_results_created,official_dynamic_weighting_enabled,reason
+V19_20_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,R12 maps fields only; no rows or official outputs are created
+V19_20_R1_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,R12 maps fields only; no rows or official outputs are created
+V19_20_R2_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,R12 maps fields only; no rows or official outputs are created
+V19_20_R3_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,R12 maps fields only; no rows or official outputs are created
+V19_20_R4_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,R12 maps fields only; no rows or official outputs are created
+V19_20_R5_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,R12 maps fields only; no rows or official outputs are created
+V19_20_R6_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,R12 maps fields only; no rows or official outputs are created
+V19_20_R7_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,R12 maps fields only; no rows or official outputs are created
+V19_20_R8_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,R12 maps fields only; no rows or official outputs are created
+V19_20_R9_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,R12 maps fields only; no rows or official outputs are created
+V19_20_R10_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,R12 maps fields only; no rows or official outputs are created
+V19_20_R11_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,R12 maps fields only; no rows or official outputs are created
+R11_SELECTED_R12,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,R12 maps fields only; no rows or official outputs are created
+V20_NOT_STARTED,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,R12 maps fields only; no rows or official outputs are created
+V19_CONTINUES,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,R12 maps fields only; no rows or official outputs are created
+R12_FIELD_NORMALIZATION_PLANNING_ONLY,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,R12 maps fields only; no rows or official outputs are created
+NO_NORMALIZED_REAL_ROWS,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,R12 maps fields only; no rows or official outputs are created
+NO_OFFICIAL_RESULTS,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,R12 maps fields only; no rows or official outputs are created
+NO_DYNAMIC_WEIGHTING,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,R12 maps fields only; no rows or official outputs are created
+INPUT_REFERENCE_SUMMARY,PASS,OK=31;MISSING=0,TRUE,FALSE,FALSE,FALSE,"missing inputs are recorded, not fatal"

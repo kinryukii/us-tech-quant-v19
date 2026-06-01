@@ -1,0 +1,2 @@
+gate_row_id,gate_category,lineage_gate_status,version_gate_status,stale_gate_status,leakage_gate_status,combined_gate_ready_for_scaffold_retry,combined_gate_ready_for_real_data,combined_gate_ready_for_official_use,execution_done_now,reason,version_rows_reviewed,stale_rows_reviewed,leakage_rows_reviewed
+R17-COMBINED-GATE-001,VERSION_STALE_LEAKAGE,BLOCKED,BLOCKED,BLOCKED,BLOCKED,FALSE,FALSE,FALSE,FALSE,All three gates are documentary only and do not authorize retry.,9,9,10

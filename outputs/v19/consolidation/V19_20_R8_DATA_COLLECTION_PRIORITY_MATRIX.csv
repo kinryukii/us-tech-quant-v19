@@ -1,0 +1,15 @@
+﻿priority,input_requirement,why_needed,blocks_exploratory,blocks_official,blocks_dynamic_adjustment,suggested_future_stage,collection_or_design_only_now
+P0,safe signal table base fields,minimum entity signal rows,TRUE,TRUE,TRUE,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN,DESIGN_ONLY
+P0,as_of_date/ticker/run_id/source hash,PIT and traceability,TRUE,TRUE,TRUE,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN,DESIGN_ONLY
+P0,forward outcome table schema,outcome linkage,TRUE,TRUE,TRUE,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN,DESIGN_ONLY
+P0,QQQ/SPY benchmark requirements,relative normalization,TRUE,TRUE,TRUE,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN,DESIGN_ONLY
+P0,leakage/stale checks,safety gate,TRUE,TRUE,TRUE,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN,DESIGN_ONLY
+P1,VIX and market regime requirements,regime stratification,PARTIAL,TRUE,TRUE,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN,DESIGN_ONLY
+P1,sample metadata,quality gates,PARTIAL,TRUE,TRUE,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN,DESIGN_ONLY
+P1,formula/weight/factor/strategy version binding,reproducibility,PARTIAL,TRUE,TRUE,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN,DESIGN_ONLY
+P2,event calendar,event windows,PARTIAL,TRUE,TRUE,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN,DESIGN_ONLY
+P2,earnings season,earnings context,PARTIAL,TRUE,TRUE,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN,DESIGN_ONLY
+P2,macro windows,CPI/FOMC/NFP context,PARTIAL,TRUE,TRUE,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN,DESIGN_ONLY
+P2,broader benchmarks IWM/SOXX/VTI,optional normalization,PARTIAL,TRUE,TRUE,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN,DESIGN_ONLY
+P3,official promotion requirements,future official review only,PARTIAL,TRUE,TRUE,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN,DESIGN_ONLY
+P3,advanced shadow dynamic adjustment metadata,future shadow review only,PARTIAL,TRUE,TRUE,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN,DESIGN_ONLY

@@ -1,0 +1,16 @@
+missing_input,registry_category,needed_for,reason
+final lineage execution,LINEAGE,ALL,Still unresolved at the framework-only registry checkpoint.
+normalized signal history,SIGNAL,ALL,Still unresolved at the framework-only registry checkpoint.
+normalized outcome table,OUTCOME,ALL,Still unresolved at the framework-only registry checkpoint.
+benchmark history,BENCHMARK,ALL,Still unresolved at the framework-only registry checkpoint.
+market-regime history,REGIME,ALL,Still unresolved at the framework-only registry checkpoint.
+sample metadata,SAMPLE_METADATA,ALL,Still unresolved at the framework-only registry checkpoint.
+factor evidence methodology,EVIDENCE,ALL,Still unresolved at the framework-only registry checkpoint.
+exploratory backtest framework,BACKTEST,ALL,Still unresolved at the framework-only registry checkpoint.
+official backtest gate,OFFICIAL_BACKTEST,ALL,Still unresolved at the framework-only registry checkpoint.
+performance metric definitions,METRICS,ALL,Still unresolved at the framework-only registry checkpoint.
+dynamic weighting promotion gate,DYNAMIC,ALL,Still unresolved at the framework-only registry checkpoint.
+shadow review policy,SHADOW,ALL,Still unresolved at the framework-only registry checkpoint.
+portfolio state certification,PORTFOLIO,ALL,Still unresolved at the framework-only registry checkpoint.
+broker/order/trading gate,TRADING,ALL,Still unresolved at the framework-only registry checkpoint.
+formal approval gate,GOVERNANCE,ALL,Still unresolved at the framework-only registry checkpoint.

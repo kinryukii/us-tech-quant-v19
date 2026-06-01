@@ -1,0 +1,12 @@
+﻿blocker_id,blocker,active,official_use_allowed,reason
+OFFICIAL_RESULT_BLOCKER_001,R15 is scaffold-only retry,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+OFFICIAL_RESULT_BLOCKER_002,no real normalized signal history,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+OFFICIAL_RESULT_BLOCKER_003,no real outcome table,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+OFFICIAL_RESULT_BLOCKER_004,no real benchmark table,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+OFFICIAL_RESULT_BLOCKER_005,no certified historical truth,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+OFFICIAL_RESULT_BLOCKER_006,no forward returns calculated,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+OFFICIAL_RESULT_BLOCKER_007,no benchmark-relative returns calculated,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+OFFICIAL_RESULT_BLOCKER_008,no performance metrics calculated,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+OFFICIAL_RESULT_BLOCKER_009,no sample quality certification,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+OFFICIAL_RESULT_BLOCKER_010,no factor evidence lineage,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+OFFICIAL_RESULT_BLOCKER_011,no formal promotion review,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review

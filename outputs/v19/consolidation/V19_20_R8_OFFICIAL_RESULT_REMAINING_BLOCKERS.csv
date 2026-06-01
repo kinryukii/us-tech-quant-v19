@@ -1,0 +1,12 @@
+﻿blocker_id,blocker,blocks_official_backtest,blocks_performance_claim,blocks_factor_evidence,active_in_r8
+OFFICIAL_BLOCKER_001,no certified PIT signal table,TRUE,TRUE,TRUE,TRUE
+OFFICIAL_BLOCKER_002,no certified outcome table,TRUE,TRUE,TRUE,TRUE
+OFFICIAL_BLOCKER_003,no official benchmark history,TRUE,TRUE,TRUE,TRUE
+OFFICIAL_BLOCKER_004,no sample thresholds met,TRUE,TRUE,TRUE,TRUE
+OFFICIAL_BLOCKER_005,no factor evidence lineage,TRUE,TRUE,TRUE,TRUE
+OFFICIAL_BLOCKER_006,no score component history,TRUE,TRUE,TRUE,TRUE
+OFFICIAL_BLOCKER_007,no source quality history,TRUE,TRUE,TRUE,TRUE
+OFFICIAL_BLOCKER_008,no eligibility/exclusion lineage,TRUE,TRUE,TRUE,TRUE
+OFFICIAL_BLOCKER_009,current snapshot leakage risk unresolved,TRUE,TRUE,TRUE,TRUE
+OFFICIAL_BLOCKER_010,no formal promotion review,TRUE,TRUE,TRUE,TRUE
+OFFICIAL_BLOCKER_011,V19.20-R8 boundary prohibits official claims,TRUE,TRUE,TRUE,TRUE

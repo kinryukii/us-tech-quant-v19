@@ -1,0 +1,11 @@
+blocker_id,blocker_description,blocks_official_result,reason
+R16-OFF-001,R16 is lineage binding dry-run plan only,TRUE,Official results remain blocked under V19.20 planning-only constraints.
+R16-OFF-002,no real normalized signal history,TRUE,Official results remain blocked under V19.20 planning-only constraints.
+R16-OFF-003,no real outcome table,TRUE,Official results remain blocked under V19.20 planning-only constraints.
+R16-OFF-004,no certified historical truth,TRUE,Official results remain blocked under V19.20 planning-only constraints.
+R16-OFF-005,no forward returns calculated,TRUE,Official results remain blocked under V19.20 planning-only constraints.
+R16-OFF-006,no benchmark-relative returns calculated,TRUE,Official results remain blocked under V19.20 planning-only constraints.
+R16-OFF-007,no performance metrics calculated,TRUE,Official results remain blocked under V19.20 planning-only constraints.
+R16-OFF-008,no sample quality certification,TRUE,Official results remain blocked under V19.20 planning-only constraints.
+R16-OFF-009,no factor evidence lineage,TRUE,Official results remain blocked under V19.20 planning-only constraints.
+R16-OFF-010,no formal official-use review,TRUE,Official results remain blocked under V19.20 planning-only constraints.

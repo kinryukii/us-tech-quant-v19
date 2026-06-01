@@ -1,0 +1,9 @@
+﻿step_id,method_step,description,allowed_in_v19_9,execution_enabled_now,requires_no_future_guardrails,notes
+MTH_001,POINT_IN_TIME_UNIVERSE_SELECTION,select eligible universe strictly by as_of-effective rules,TRUE,FALSE,TRUE,design-only
+MTH_002,POINT_IN_TIME_FEATURE_ASSEMBLY,assemble only features available at or before as_of,TRUE,FALSE,TRUE,design-only
+MTH_003,POINT_IN_TIME_FACTOR_SCORING,compute factor components from point-in-time inputs,TRUE,FALSE,TRUE,design-only
+MTH_004,POINT_IN_TIME_COMPOSITE_SCORE_REBUILD,rebuild composite score using frozen formula/weights,TRUE,FALSE,TRUE,design-only
+MTH_005,POINT_IN_TIME_RANK_ASSIGNMENT,assign ranked order from rebuilt composite scores,TRUE,FALSE,TRUE,design-only
+MTH_006,POINT_IN_TIME_TOPN_SELECTION,derive topN from same as_of ranked output,TRUE,FALSE,TRUE,design-only
+MTH_007,VALIDATION_AND_DIFF_AGAINST_CURRENT_REFERENCE,compare current snapshot for sanity only,TRUE,FALSE,TRUE,design-only
+MTH_008,REPLAY_HANDOFF_BLOCKED_UNTIL_EXECUTION_APPROVED,do not execute replay until readiness gates pass,TRUE,FALSE,TRUE,design-only

@@ -1,0 +1,22 @@
+﻿check_id,check_status,observed,scaffold_dry_run_only,external_data_downloaded,production_table_created,official_backtest_allowed,factor_evidence_created,official_dynamic_weighting_enabled,performance_claim_created,reason
+V19_20_EXISTS,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,R10 scaffold dry-run/blocker review boundary
+V19_20_R1_EXISTS,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,R10 scaffold dry-run/blocker review boundary
+V19_20_R2_EXISTS,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,R10 scaffold dry-run/blocker review boundary
+V19_20_R3_EXISTS,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,R10 scaffold dry-run/blocker review boundary
+V19_20_R4_EXISTS,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,R10 scaffold dry-run/blocker review boundary
+V19_20_R5_EXISTS,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,R10 scaffold dry-run/blocker review boundary
+V19_20_R6_EXISTS,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,R10 scaffold dry-run/blocker review boundary
+V19_20_R7_EXISTS,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,R10 scaffold dry-run/blocker review boundary
+V19_20_R8_EXISTS,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,R10 scaffold dry-run/blocker review boundary
+V19_20_R9_EXISTS,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,R10 scaffold dry-run/blocker review boundary
+R9_SELECTED_R10,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,R10 scaffold dry-run/blocker review boundary
+V20_NOT_STARTED,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,R10 scaffold dry-run/blocker review boundary
+V19_CONTINUES,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,R10 scaffold dry-run/blocker review boundary
+R10_SCAFFOLD_DRY_RUN_OR_BLOCKER_ONLY,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,R10 scaffold dry-run/blocker review boundary
+NO_EXTERNAL_DATA_DOWNLOAD,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,R10 scaffold dry-run/blocker review boundary
+NO_PRODUCTION_TABLE,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,R10 scaffold dry-run/blocker review boundary
+NO_OFFICIAL_BACKTEST,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,R10 scaffold dry-run/blocker review boundary
+NO_FACTOR_EVIDENCE,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,R10 scaffold dry-run/blocker review boundary
+NO_DYNAMIC_WEIGHTING,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,R10 scaffold dry-run/blocker review boundary
+NO_PERFORMANCE_CLAIM,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,R10 scaffold dry-run/blocker review boundary
+INPUT_REFERENCE_SUMMARY,PASS,OK=30;MISSING=0,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,"missing inputs are recorded, not fatal"

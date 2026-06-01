@@ -1,0 +1,16 @@
+﻿blocker_id,blocker,active_in_r5,blocks_official_backtest,blocks_factor_evidence,reason
+BACKTEST_BLOCKER_001,missing PIT lineage,TRUE,TRUE,FALSE,R5 is audit-only and official outputs remain disabled
+BACKTEST_BLOCKER_002,current snapshot leakage risk,TRUE,TRUE,FALSE,R5 is audit-only and official outputs remain disabled
+BACKTEST_BLOCKER_003,missing source hash,TRUE,TRUE,FALSE,R5 is audit-only and official outputs remain disabled
+BACKTEST_BLOCKER_004,missing run_id,TRUE,TRUE,FALSE,R5 is audit-only and official outputs remain disabled
+BACKTEST_BLOCKER_005,missing as_of_date,TRUE,TRUE,FALSE,R5 is audit-only and official outputs remain disabled
+BACKTEST_BLOCKER_006,missing formula/weight version lineage,TRUE,TRUE,FALSE,R5 is audit-only and official outputs remain disabled
+BACKTEST_BLOCKER_007,missing factor source history,TRUE,TRUE,FALSE,R5 is audit-only and official outputs remain disabled
+BACKTEST_BLOCKER_008,missing score component history,TRUE,TRUE,FALSE,R5 is audit-only and official outputs remain disabled
+BACKTEST_BLOCKER_009,missing source quality history,TRUE,TRUE,FALSE,R5 is audit-only and official outputs remain disabled
+BACKTEST_BLOCKER_010,missing exclusion/eligibility lineage,TRUE,TRUE,FALSE,R5 is audit-only and official outputs remain disabled
+BACKTEST_BLOCKER_011,missing outcome data,TRUE,TRUE,FALSE,R5 is audit-only and official outputs remain disabled
+BACKTEST_BLOCKER_012,missing benchmark data,TRUE,TRUE,FALSE,R5 is audit-only and official outputs remain disabled
+BACKTEST_BLOCKER_013,insufficient sample size,TRUE,TRUE,FALSE,R5 is audit-only and official outputs remain disabled
+BACKTEST_BLOCKER_014,no official performance claim allowed,TRUE,TRUE,FALSE,R5 is audit-only and official outputs remain disabled
+BACKTEST_BLOCKER_015,V19.20-R5 audit-only boundary,TRUE,TRUE,FALSE,R5 is audit-only and official outputs remain disabled

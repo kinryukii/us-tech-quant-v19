@@ -1,0 +1,13 @@
+﻿scaffold_type,missing_input,priority,blocks_real_scaffold,reason
+GLOBAL,signal table fields,HIGH,TRUE,required before real scaffold generation or production promotion
+GLOBAL,run_id,HIGH,TRUE,required before real scaffold generation or production promotion
+GLOBAL,as_of_date,HIGH,TRUE,required before real scaffold generation or production promotion
+GLOBAL,source hash,HIGH,TRUE,required before real scaffold generation or production promotion
+GLOBAL,forward price windows,HIGH,TRUE,required before real scaffold generation or production promotion
+GLOBAL,QQQ/SPY benchmark windows,HIGH,TRUE,required before real scaffold generation or production promotion
+GLOBAL,VIX/regime history,HIGH,TRUE,required before real scaffold generation or production promotion
+GLOBAL,sample metadata,HIGH,TRUE,required before real scaffold generation or production promotion
+GLOBAL,stale-data checks,HIGH,TRUE,required before real scaffold generation or production promotion
+GLOBAL,leakage checks,HIGH,TRUE,required before real scaffold generation or production promotion
+GLOBAL,version bindings,HIGH,TRUE,required before real scaffold generation or production promotion
+GLOBAL,human approval/formal gate,HIGH,TRUE,required before real scaffold generation or production promotion

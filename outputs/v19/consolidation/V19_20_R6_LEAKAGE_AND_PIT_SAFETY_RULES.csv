@@ -1,0 +1,13 @@
+﻿rule_id,rule_text,mandatory,reason,blocks_official_use
+PIT_SAFETY_001,no post-as-of price usage in signal formation,TRUE,R6 design guardrail,TRUE
+PIT_SAFETY_002,no current alias as historical fact source,TRUE,R6 design guardrail,TRUE
+PIT_SAFETY_003,no current snapshot field for past signal calculation,TRUE,R6 design guardrail,TRUE
+PIT_SAFETY_004,signal date must precede outcome window,TRUE,R6 design guardrail,TRUE
+PIT_SAFETY_005,benchmark window must align with outcome window,TRUE,R6 design guardrail,TRUE
+PIT_SAFETY_006,factor/strategy signal version must be bound,TRUE,R6 design guardrail,TRUE
+PIT_SAFETY_007,formula/weight version must be bound for ranking/score-derived signals,TRUE,R6 design guardrail,TRUE
+PIT_SAFETY_008,source hash must be bound,TRUE,R6 design guardrail,TRUE
+PIT_SAFETY_009,run_id must be present,TRUE,R6 design guardrail,TRUE
+PIT_SAFETY_010,as_of_date must be present,TRUE,R6 design guardrail,TRUE
+PIT_SAFETY_011,"PIT status must be at least partial for exploratory, certified for official future use",TRUE,R6 design guardrail,TRUE
+PIT_SAFETY_012,any leakage risk blocks official use,TRUE,R6 design guardrail,TRUE

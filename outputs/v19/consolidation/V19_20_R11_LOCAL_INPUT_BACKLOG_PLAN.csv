@@ -1,0 +1,21 @@
+﻿check_id,check_status,observed,local_input_backlog_only,external_data_downloaded,api_calls_executed,real_data_rows_created,official_results_created,official_dynamic_weighting_enabled,reason
+V19_20_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,R11 converts R10 blockers into local input backlog only
+V19_20_R1_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,R11 converts R10 blockers into local input backlog only
+V19_20_R2_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,R11 converts R10 blockers into local input backlog only
+V19_20_R3_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,R11 converts R10 blockers into local input backlog only
+V19_20_R4_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,R11 converts R10 blockers into local input backlog only
+V19_20_R5_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,R11 converts R10 blockers into local input backlog only
+V19_20_R6_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,R11 converts R10 blockers into local input backlog only
+V19_20_R7_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,R11 converts R10 blockers into local input backlog only
+V19_20_R8_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,R11 converts R10 blockers into local input backlog only
+V19_20_R9_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,R11 converts R10 blockers into local input backlog only
+V19_20_R10_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,R11 converts R10 blockers into local input backlog only
+R10_SELECTED_R11,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,R11 converts R10 blockers into local input backlog only
+V20_NOT_STARTED,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,R11 converts R10 blockers into local input backlog only
+V19_CONTINUES,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,R11 converts R10 blockers into local input backlog only
+R11_BACKLOG_PLANNING_ONLY,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,R11 converts R10 blockers into local input backlog only
+NO_EXTERNAL_DATA_DOWNLOAD,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,R11 converts R10 blockers into local input backlog only
+NO_REAL_DATA_ROWS,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,R11 converts R10 blockers into local input backlog only
+NO_OFFICIAL_RESULTS,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,R11 converts R10 blockers into local input backlog only
+NO_DYNAMIC_WEIGHTING,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,R11 converts R10 blockers into local input backlog only
+INPUT_REFERENCE_SUMMARY,PASS,OK=30;MISSING=0,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"missing inputs are recorded, not fatal"

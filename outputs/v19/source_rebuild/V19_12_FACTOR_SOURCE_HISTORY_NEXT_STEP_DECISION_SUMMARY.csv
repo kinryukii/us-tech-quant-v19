@@ -1,0 +1,2 @@
+﻿current_patch,status,factor_source_history_plan_created,factor_source_history_minimal_scaffold_created,factor_source_history_rebuild_executed,factor_source_history_usable_for_recompute_now,recommended_next_patch,rationale,notes
+V19.12,WARN,TRUE,FALSE,FALSE,FALSE,V19.13_SCORE_COMPONENT_HISTORY_REBUILD_PLAN,planning completed; factor-source history not yet execution-ready,

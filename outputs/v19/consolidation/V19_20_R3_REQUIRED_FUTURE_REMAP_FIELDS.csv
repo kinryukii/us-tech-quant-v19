@@ -1,0 +1,27 @@
+﻿field_name,required_before_future_remap_output,default_in_r3,reason
+canonical_artifact_id,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+source_artifact_path,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+source_artifact_hash,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+source_version,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+source_stage_id,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+run_id,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+as_of_date,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+canonical_layer,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+canonical_role,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+schema_version,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+factor_registry_version,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+strategy_registry_version,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+formula_version,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+weight_version,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+source_policy_version,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+eligibility_rule_version,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+current_snapshot_used,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+historical_truth_certification_status,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+point_in_time_certification_status,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+valid_for_current_reference,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+valid_for_historical_truth,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+valid_for_exploratory_analysis,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+valid_for_official_backtest,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+valid_for_factor_evidence,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+valid_for_dynamic_adjustment,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output
+blocker_reason,TRUE,BLOCKED_OR_EMPTY,required to make remap auditable before any future canonical output

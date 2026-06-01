@@ -1,0 +1,19 @@
+missing_input,gate_category,needed_for_scaffold_type,reason
+source artifact ID,LINEAGE,ALL,Still unresolved after R16 planning-only lineage review.
+canonical source path,LINEAGE,ALL,Still unresolved after R16 planning-only lineage review.
+source hash,LINEAGE,ALL,Still unresolved after R16 planning-only lineage review.
+input hash,LINEAGE,ALL,Still unresolved after R16 planning-only lineage review.
+source run_id,LINEAGE,ALL,Still unresolved after R16 planning-only lineage review.
+normalization run_id,LINEAGE,ALL,Still unresolved after R16 planning-only lineage review.
+hash/run_id pairing,LINEAGE,ALL,Still unresolved after R16 planning-only lineage review.
+version binding,VERSION,ALL,Still unresolved after R16 planning-only lineage review.
+stale-data required fields,STALE,ALL,Still unresolved after R16 planning-only lineage review.
+leakage-check required fields,LEAKAGE,ALL,Still unresolved after R16 planning-only lineage review.
+as_of_date,LINEAGE_FIELDS,ALL,Still unresolved after R16 planning-only lineage review.
+signal_date,LINEAGE_FIELDS,ALL,Still unresolved after R16 planning-only lineage review.
+price_date,LINEAGE_FIELDS,ALL,Still unresolved after R16 planning-only lineage review.
+benchmark_id,LINEAGE_FIELDS,ALL,Still unresolved after R16 planning-only lineage review.
+outcome windows,OUTCOME,ALL,Still unresolved after R16 planning-only lineage review.
+benchmark windows,BENCHMARK,ALL,Still unresolved after R16 planning-only lineage review.
+sample metadata,SAMPLE_METADATA,ALL,Still unresolved after R16 planning-only lineage review.
+formal gate approval,GOVERNANCE,ALL,Still unresolved after R16 planning-only lineage review.

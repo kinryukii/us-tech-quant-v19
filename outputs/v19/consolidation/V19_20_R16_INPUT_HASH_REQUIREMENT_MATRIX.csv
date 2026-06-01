@@ -1,0 +1,6 @@
+input_group,source_path_or_family,required_for_scaffold_type,input_hash_required,source_hash_required,hash_present,hash_computed_now,safe_for_future_scaffold_retry,safe_for_real_data_now,safe_for_official_use_now,reason
+signal lineage requirements,outputs/v18/action_plan/V18_49B_SIMULATION_POLICY_DECISION.csv,SIGNAL,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Input hash is required by design, but not computed in this dry-run plan."
+outcome lineage requirements,outputs/v18/action_plan/V18_49B_SIMULATION_POLICY_DECISION.csv,OUTCOME,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Input hash is required by design, but not computed in this dry-run plan."
+benchmark lineage requirements,outputs/v18/action_plan/V18_49B_SIMULATION_POLICY_DECISION.csv,BENCHMARK,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Input hash is required by design, but not computed in this dry-run plan."
+market regime lineage requirements,outputs/v18/action_plan/V18_49B_SIMULATION_POLICY_DECISION.csv,MARKET_REGIME,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Input hash is required by design, but not computed in this dry-run plan."
+sample metadata lineage requirements,outputs/v18/action_plan/V18_49B_SIMULATION_POLICY_DECISION.csv,SAMPLE_METADATA,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Input hash is required by design, but not computed in this dry-run plan."

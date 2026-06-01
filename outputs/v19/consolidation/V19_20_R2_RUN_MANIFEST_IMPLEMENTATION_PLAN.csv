@@ -1,0 +1,14 @@
+﻿plan_id,implementation_area,implementation_rule,required_before_execution_stage,implemented_now,physical_write_allowed_now
+RUN_MANIFEST_PLAN_001,manifest_location,future manifests should be written under outputs/v19/consolidation/run_manifests/ or a later approved canonical governance layer,TRUE,PLAN_ONLY,FALSE
+RUN_MANIFEST_PLAN_002,run_id_generation,generate deterministic stage-prefixed IDs such as V19_20_R2__{utc_timestamp}__{short_hash},TRUE,PLAN_ONLY,FALSE
+RUN_MANIFEST_PLAN_003,stage_recording,store stage_id and stage_name exactly as declared by the running checkpoint,TRUE,PLAN_ONLY,FALSE
+RUN_MANIFEST_PLAN_004,as_of_date_policy,record explicit as_of_date; for planning stages use run date and mark historical_truth_used FALSE,TRUE,PLAN_ONLY,FALSE
+RUN_MANIFEST_PLAN_005,input_artifact_listing,list every referenced input path and future artifact ID where available,TRUE,PLAN_ONLY,FALSE
+RUN_MANIFEST_PLAN_006,output_artifact_listing,list every generated output path and artifact ID immediately after generation,TRUE,PLAN_ONLY,FALSE
+RUN_MANIFEST_PLAN_007,input_hash_calculation,calculate SHA256 before derived output production when execution-capable stages begin,TRUE,PLAN_ONLY,FALSE
+RUN_MANIFEST_PLAN_008,output_hash_calculation,calculate SHA256 immediately after output generation,TRUE,PLAN_ONLY,FALSE
+RUN_MANIFEST_PLAN_009,version_binding,"bind formula, weight, factor, strategy, source, and eligibility versions on every future run",TRUE,PLAN_ONLY,FALSE
+RUN_MANIFEST_PLAN_010,current_snapshot_flag,set current_snapshot_used TRUE whenever a current alias or current snapshot enters the run,TRUE,PLAN_ONLY,FALSE
+RUN_MANIFEST_PLAN_011,historical_truth_certification,"store CERTIFIED, PARTIAL_REVIEW_REQUIRED, or BLOCKED with reason",TRUE,PLAN_ONLY,FALSE
+RUN_MANIFEST_PLAN_012,forbidden_output_flags,persist official ranking/weight/recommendation/backtest/performance/evidence/trading flags,TRUE,PLAN_ONLY,FALSE
+RUN_MANIFEST_PLAN_013,report_manifest_link,reports should include run_id/read_first/report paths and link back to manifest rows,TRUE,PLAN_ONLY,FALSE

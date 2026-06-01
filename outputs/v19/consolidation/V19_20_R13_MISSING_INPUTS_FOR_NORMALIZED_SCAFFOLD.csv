@@ -1,0 +1,16 @@
+﻿scaffold_type,source_category,missing_input,blocks_normalized_scaffold,blocks_official_use,reason
+GLOBAL,ALL,ticker,TRUE,TRUE,required before normalized scaffold can be promoted or used beyond blocker review
+GLOBAL,ALL,as_of_date,TRUE,TRUE,required before normalized scaffold can be promoted or used beyond blocker review
+GLOBAL,ALL,signal_date,TRUE,TRUE,required before normalized scaffold can be promoted or used beyond blocker review
+GLOBAL,ALL,price_date,TRUE,TRUE,required before normalized scaffold can be promoted or used beyond blocker review
+GLOBAL,ALL,benchmark_id,TRUE,TRUE,required before normalized scaffold can be promoted or used beyond blocker review
+GLOBAL,ALL,run_id,TRUE,TRUE,required before normalized scaffold can be promoted or used beyond blocker review
+GLOBAL,ALL,source_hash,TRUE,TRUE,required before normalized scaffold can be promoted or used beyond blocker review
+GLOBAL,ALL,factor/strategy/formula/weight version fields,TRUE,TRUE,required before normalized scaffold can be promoted or used beyond blocker review
+GLOBAL,ALL,source policy version,TRUE,TRUE,required before normalized scaffold can be promoted or used beyond blocker review
+GLOBAL,ALL,eligibility rule version,TRUE,TRUE,required before normalized scaffold can be promoted or used beyond blocker review
+GLOBAL,ALL,stale-data fields,TRUE,TRUE,required before normalized scaffold can be promoted or used beyond blocker review
+GLOBAL,ALL,leakage check fields,TRUE,TRUE,required before normalized scaffold can be promoted or used beyond blocker review
+GLOBAL,ALL,benchmark window fields,TRUE,TRUE,required before normalized scaffold can be promoted or used beyond blocker review
+GLOBAL,ALL,outcome window fields,TRUE,TRUE,required before normalized scaffold can be promoted or used beyond blocker review
+GLOBAL,ALL,sample metadata fields,TRUE,TRUE,required before normalized scaffold can be promoted or used beyond blocker review

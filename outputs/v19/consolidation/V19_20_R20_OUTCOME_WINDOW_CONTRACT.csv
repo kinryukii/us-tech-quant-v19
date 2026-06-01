@@ -1,0 +1,9 @@
+outcome_window_id,outcome_window_name,window_type,required_start_date_field,required_end_date_field,requires_price_history,requires_corporate_action_adjustment,requires_survivorship_policy,forward_return_calculated_now,outcome_table_created_now,ready_for_framework_only,ready_for_execution,reason
+OW01,1D,forward,as_of_date,price_date,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,Outcome window is defined for framework planning only.
+OW05,5D,forward,as_of_date,price_date,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,Outcome window is defined for framework planning only.
+OW10,10D,forward,as_of_date,price_date,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,Outcome window is defined for framework planning only.
+OW20,20D,forward,as_of_date,price_date,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,Outcome window is defined for framework planning only.
+OW60,60D,forward,as_of_date,price_date,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,Outcome window is defined for framework planning only.
+OW90,90D,forward,as_of_date,price_date,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,Outcome window is defined for framework planning only.
+OW120,120D,forward,as_of_date,price_date,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,Outcome window is defined for framework planning only.
+OW252,252D,forward,as_of_date,price_date,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,Outcome window is defined for framework planning only.

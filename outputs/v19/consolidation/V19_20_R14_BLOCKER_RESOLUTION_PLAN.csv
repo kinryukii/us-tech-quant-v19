@@ -1,0 +1,24 @@
+﻿check_id,check_status,observed,blocker_resolution_planning_only,normalized_rows_created,source_files_mutated,official_results_created,official_dynamic_weighting_enabled,reason
+V19_20_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,R14 creates blocker-resolution plans only
+V19_20_R1_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,R14 creates blocker-resolution plans only
+V19_20_R2_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,R14 creates blocker-resolution plans only
+V19_20_R3_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,R14 creates blocker-resolution plans only
+V19_20_R4_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,R14 creates blocker-resolution plans only
+V19_20_R5_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,R14 creates blocker-resolution plans only
+V19_20_R6_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,R14 creates blocker-resolution plans only
+V19_20_R7_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,R14 creates blocker-resolution plans only
+V19_20_R8_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,R14 creates blocker-resolution plans only
+V19_20_R9_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,R14 creates blocker-resolution plans only
+V19_20_R10_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,R14 creates blocker-resolution plans only
+V19_20_R11_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,R14 creates blocker-resolution plans only
+V19_20_R12_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,R14 creates blocker-resolution plans only
+V19_20_R13_FOUND,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,R14 creates blocker-resolution plans only
+R13_SELECTED_R14,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,R14 creates blocker-resolution plans only
+V20_NOT_STARTED,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,R14 creates blocker-resolution plans only
+V19_CONTINUES,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,R14 creates blocker-resolution plans only
+R14_PLANNING_ONLY,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,R14 creates blocker-resolution plans only
+NO_NORMALIZED_ROWS,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,R14 creates blocker-resolution plans only
+NO_SOURCE_MUTATION,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,R14 creates blocker-resolution plans only
+NO_OFFICIAL_RESULTS,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,R14 creates blocker-resolution plans only
+NO_DYNAMIC_WEIGHTING,PASS,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,R14 creates blocker-resolution plans only
+INPUT_REFERENCE_SUMMARY,PASS,OK=37;MISSING=0,TRUE,FALSE,FALSE,FALSE,FALSE,"missing inputs are recorded, not fatal"

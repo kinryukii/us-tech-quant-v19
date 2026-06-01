@@ -1,0 +1,9 @@
+blocker_id,blocker_description,blocks_factor_evidence,reason
+R20-FE-001,no real signal history,TRUE,Factor evidence requires backtest outputs that do not exist.
+R20-FE-002,no outcome table,TRUE,Factor evidence requires backtest outputs that do not exist.
+R20-FE-003,no benchmark-relative outcome,TRUE,Factor evidence requires backtest outputs that do not exist.
+R20-FE-004,no sample quality certification,TRUE,Factor evidence requires backtest outputs that do not exist.
+R20-FE-005,no exploratory or official backtest execution,TRUE,Factor evidence requires backtest outputs that do not exist.
+R20-FE-006,no performance metrics,TRUE,Factor evidence requires backtest outputs that do not exist.
+R20-FE-007,no evidence methodology gate,TRUE,Factor evidence requires backtest outputs that do not exist.
+R20-FE-008,no promotion gate,TRUE,Factor evidence requires backtest outputs that do not exist.

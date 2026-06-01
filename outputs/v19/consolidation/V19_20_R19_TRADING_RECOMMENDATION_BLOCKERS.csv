@@ -1,0 +1,9 @@
+blocker_id,blocker_description,blocks_trading_recommendation,reason
+R19-TRD-001,R19 is registry-only,TRUE,Trading recommendation output is not allowed at this checkpoint.
+R19-TRD-002,no official strategy promotion,TRUE,Trading recommendation output is not allowed at this checkpoint.
+R19-TRD-003,no real signal history,TRUE,Trading recommendation output is not allowed at this checkpoint.
+R19-TRD-004,no portfolio state certification,TRUE,Trading recommendation output is not allowed at this checkpoint.
+R19-TRD-005,no broker/order gate,TRUE,Trading recommendation output is not allowed at this checkpoint.
+R19-TRD-006,no official trading policy gate,TRUE,Trading recommendation output is not allowed at this checkpoint.
+R19-TRD-007,no official buy/sell recommendation allowed,TRUE,Trading recommendation output is not allowed at this checkpoint.
+R19-TRD-008,no trading outputs are permitted,TRUE,Trading recommendation output is not allowed at this checkpoint.

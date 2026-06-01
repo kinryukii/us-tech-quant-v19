@@ -1,0 +1,10 @@
+﻿scaffold_type,required_mapping_rows,direct_mapping_found_rows,missing_mapping_rows,ambiguous_mapping_rows,blocked_current_snapshot_rows,derivation_required_rows,derivation_allowed_now_rows,minimum_mapping_ready,safe_for_scaffold_only_generation,safe_for_real_data_generation,safe_for_official_use,reason
+SIGNAL,3600,101,3364,135,0,0,0,FALSE,FALSE,FALSE,FALSE,"direct mappings are reviewed, but R13 keeps generation blocked until PIT/hash/version/stale/leakage are complete"
+OUTCOME,3400,50,2911,439,0,0,0,FALSE,FALSE,FALSE,FALSE,"direct mappings are reviewed, but R13 keeps generation blocked until PIT/hash/version/stale/leakage are complete"
+BENCHMARK,1449,124,1264,61,0,0,0,FALSE,FALSE,FALSE,FALSE,"direct mappings are reviewed, but R13 keeps generation blocked until PIT/hash/version/stale/leakage are complete"
+MARKET_REGIME,784,6,760,18,0,0,0,FALSE,FALSE,FALSE,FALSE,"direct mappings are reviewed, but R13 keeps generation blocked until PIT/hash/version/stale/leakage are complete"
+SAMPLE_METADATA,1680,0,1556,123,0,1,0,FALSE,FALSE,FALSE,FALSE,"direct mappings are reviewed, but R13 keeps generation blocked until PIT/hash/version/stale/leakage are complete"
+PIT_RUN_HASH,1560,3,1527,30,0,0,0,FALSE,FALSE,FALSE,FALSE,"direct mappings are reviewed, but R13 keeps generation blocked until PIT/hash/version/stale/leakage are complete"
+VERSION_BINDING,1080,0,1080,0,0,0,0,FALSE,FALSE,FALSE,FALSE,"direct mappings are reviewed, but R13 keeps generation blocked until PIT/hash/version/stale/leakage are complete"
+STALE_DATA_CHECK,540,194,346,0,0,0,0,FALSE,FALSE,FALSE,FALSE,"direct mappings are reviewed, but R13 keeps generation blocked until PIT/hash/version/stale/leakage are complete"
+LEAKAGE_CHECK,600,32,568,0,0,0,0,FALSE,FALSE,FALSE,FALSE,"direct mappings are reviewed, but R13 keeps generation blocked until PIT/hash/version/stale/leakage are complete"

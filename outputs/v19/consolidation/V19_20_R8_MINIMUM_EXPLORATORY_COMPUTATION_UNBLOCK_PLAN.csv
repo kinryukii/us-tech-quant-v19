@@ -1,0 +1,11 @@
+﻿step_order,unblock_step,purpose,execution_allowed_now,requires_future_approval,blocks_if_missing,reason
+1,define clean signal table schema,minimum path to safe exploratory computation,FALSE,TRUE,TRUE,R8 is design-only
+2,identify candidate signal source files,minimum path to safe exploratory computation,FALSE,TRUE,TRUE,R8 is design-only
+3,bind ticker/as_of_date/run_id/source_hash,minimum path to safe exploratory computation,FALSE,TRUE,TRUE,R8 is design-only
+4,build or identify forward outcome price windows,minimum path to safe exploratory computation,FALSE,TRUE,TRUE,R8 is design-only
+5,build or identify QQQ/SPY benchmark windows,minimum path to safe exploratory computation,FALSE,TRUE,TRUE,R8 is design-only
+6,add stale-data and leakage checks,minimum path to safe exploratory computation,FALSE,TRUE,TRUE,R8 is design-only
+7,add sample metadata,minimum path to safe exploratory computation,FALSE,TRUE,TRUE,R8 is design-only
+8,label exploratory-only outputs,minimum path to safe exploratory computation,FALSE,TRUE,TRUE,R8 is design-only
+9,rerun blocker review,minimum path to safe exploratory computation,FALSE,TRUE,TRUE,R8 is design-only
+10,attempt R7-style computation only if inputs pass,minimum path to safe exploratory computation,FALSE,TRUE,TRUE,R8 is design-only

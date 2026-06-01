@@ -1,0 +1,11 @@
+﻿blocker_id,blocker,active,official_use_allowed,reason
+FACTOR_EVIDENCE_BLOCKER_001,factor source history insufficient,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+FACTOR_EVIDENCE_BLOCKER_002,score component history insufficient,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+FACTOR_EVIDENCE_BLOCKER_003,clean outcome linkage insufficient,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+FACTOR_EVIDENCE_BLOCKER_004,PIT certification insufficient,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+FACTOR_EVIDENCE_BLOCKER_005,sample size insufficient,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+FACTOR_EVIDENCE_BLOCKER_006,benchmark normalization missing/partial,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+FACTOR_EVIDENCE_BLOCKER_007,market regime missing/partial,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+FACTOR_EVIDENCE_BLOCKER_008,current snapshot only,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+FACTOR_EVIDENCE_BLOCKER_009,factor registry version not historically bound,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+FACTOR_EVIDENCE_BLOCKER_010,R7 boundary disables factor evidence,TRUE,FALSE,R7 boundary and missing certified inputs block official use

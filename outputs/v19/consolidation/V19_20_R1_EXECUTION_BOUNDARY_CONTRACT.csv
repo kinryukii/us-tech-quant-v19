@@ -1,0 +1,18 @@
+﻿boundary_id,boundary,preserved_in_r1,allowed_now,requires_future_approval_to_change,reason
+NO_V20_START,no V20 start,TRUE,FALSE,TRUE,V19.20-R1 is post-gate decision-only and does not authorize execution behavior
+NO_FILE_DELETION,no file deletion,TRUE,FALSE,TRUE,V19.20-R1 is post-gate decision-only and does not authorize execution behavior
+NO_FILE_MOVEMENT,no file movement,TRUE,FALSE,TRUE,V19.20-R1 is post-gate decision-only and does not authorize execution behavior
+NO_OFFICIAL_RANKING_CHANGE,no official ranking change,TRUE,FALSE,TRUE,V19.20-R1 is post-gate decision-only and does not authorize execution behavior
+NO_OFFICIAL_FACTOR_WEIGHT_CHANGE,no official factor weight change,TRUE,FALSE,TRUE,V19.20-R1 is post-gate decision-only and does not authorize execution behavior
+NO_OFFICIAL_DYNAMIC_WEIGHTING,no official dynamic weighting,TRUE,FALSE,TRUE,V19.20-R1 is post-gate decision-only and does not authorize execution behavior
+NO_OFFICIAL_BACKTEST_RESULT,no official backtest result,TRUE,FALSE,TRUE,V19.20-R1 is post-gate decision-only and does not authorize execution behavior
+NO_PERFORMANCE_CLAIM,no performance claim,TRUE,FALSE,TRUE,V19.20-R1 is post-gate decision-only and does not authorize execution behavior
+NO_FACTOR_EVIDENCE,no factor evidence,TRUE,FALSE,TRUE,V19.20-R1 is post-gate decision-only and does not authorize execution behavior
+NO_SIMULATED_BUY_SELL,no simulated buy/sell,TRUE,FALSE,TRUE,V19.20-R1 is post-gate decision-only and does not authorize execution behavior
+NO_OFFICIAL_BUY_SELL_RECOMMENDATION,no official buy/sell recommendation,TRUE,FALSE,TRUE,V19.20-R1 is post-gate decision-only and does not authorize execution behavior
+NO_BROKER_ORDER_TRADING,no broker/order/trading,TRUE,FALSE,TRUE,V19.20-R1 is post-gate decision-only and does not authorize execution behavior
+CURRENT_ALIASES_ARE_VIEWS,"current aliases remain views, not fact sources",TRUE,FALSE,TRUE,V19.20-R1 is post-gate decision-only and does not authorize execution behavior
+CURRENT_SNAPSHOTS_NOT_HISTORICAL_TRUTH,current snapshots cannot become historical truth,TRUE,FALSE,TRUE,V19.20-R1 is post-gate decision-only and does not authorize execution behavior
+CLEANUP_MANIFEST_ONLY,cleanup candidates are manifest-only until later approval,TRUE,FALSE,TRUE,V19.20-R1 is post-gate decision-only and does not authorize execution behavior
+EFFECTIVENESS_EXPLORATORY_ONLY,effectiveness audits must remain exploratory until point-in-time eligibility is proven,TRUE,FALSE,TRUE,V19.20-R1 is post-gate decision-only and does not authorize execution behavior
+SHADOW_DYNAMIC_NO_OFFICIAL_WEIGHT_CHANGE,shadow dynamic adjustment cannot change official weights,TRUE,FALSE,TRUE,V19.20-R1 is post-gate decision-only and does not authorize execution behavior

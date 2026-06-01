@@ -1,0 +1,12 @@
+﻿label_id,required_when,meaning,must_appear_in_reports,blocks_official_promotion,reason
+EXPLORATORY_ONLY,any dry-run analytical row,exploratory only,TRUE,TRUE,labels prevent exploratory results being mistaken for official evidence
+NOT_OFFICIAL_BACKTEST,any output with outcome metrics,not official backtest,TRUE,TRUE,labels prevent exploratory results being mistaken for official evidence
+NOT_FACTOR_EVIDENCE,any factor-level summary,not factor evidence,TRUE,TRUE,labels prevent exploratory results being mistaken for official evidence
+NOT_PERFORMANCE_CLAIM,any return/hit-rate/drawdown metric,not performance claim,TRUE,TRUE,labels prevent exploratory results being mistaken for official evidence
+NOT_TRADING_SIGNAL,any strategy signal summary,not trading signal,TRUE,TRUE,labels prevent exploratory results being mistaken for official evidence
+SHADOW_ONLY,any shadow interpretation row,shadow only,TRUE,TRUE,labels prevent exploratory results being mistaken for official evidence
+INSUFFICIENT_SAMPLE_WARNING,sample thresholds not met,insufficient sample warning,TRUE,TRUE,labels prevent exploratory results being mistaken for official evidence
+PIT_PARTIAL_WARNING,PIT status is partial,pit partial warning,TRUE,TRUE,labels prevent exploratory results being mistaken for official evidence
+BENCHMARK_MISSING_WARNING,benchmark normalization missing,benchmark missing warning,TRUE,TRUE,labels prevent exploratory results being mistaken for official evidence
+MARKET_REGIME_MISSING_WARNING,regime field missing,market regime missing warning,TRUE,TRUE,labels prevent exploratory results being mistaken for official evidence
+CURRENT_SNAPSHOT_BLOCKED,current snapshot involved,current snapshot blocked,TRUE,TRUE,labels prevent exploratory results being mistaken for official evidence

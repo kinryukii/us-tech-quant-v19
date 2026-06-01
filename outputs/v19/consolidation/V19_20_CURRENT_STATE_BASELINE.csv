@@ -1,0 +1,7 @@
+﻿metric,value,notes
+patch_name,ENGINEERING_CONSOLIDATION_FACTOR_STRATEGY_EFFECTIVENESS,single consolidated V19.20 stage
+status,WARN,conservative WARN because dynamic weighting and evidence remain blocked
+artifacts_inventoried_pre_run,4000,files scanned before V19.20 outputs were written
+prior_read_first_ok,19,"missing prior files are recorded, not fatal"
+cleanup_candidates,637,no cleanup executed
+factor_rows,54,"{'UNKNOWN_REVIEW_REQUIRED': 26, 'PARTIAL': 28}"

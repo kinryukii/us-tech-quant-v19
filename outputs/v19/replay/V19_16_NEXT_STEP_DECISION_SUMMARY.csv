@@ -1,0 +1,2 @@
+﻿current_patch,status,planning_only,exclusion_eligibility_lineage_rebuild_executed,exclusion_eligibility_lineage_usable_for_recompute_now,recommended_next_patch,rationale,notes
+V19.16,WARN,TRUE,FALSE,FALSE,V19.17_RECOMPUTE_DRY_RUN_READINESS_REVIEW,planning completed; exclusion/eligibility lineage remains not execution-ready,V19_15_SOURCE_QUALITY_HISTORY_BLOCKED_ONLY

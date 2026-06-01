@@ -1,0 +1,13 @@
+﻿criterion_id,criterion,required_before_r10,met_in_r9,reason
+R10_UNBLOCK_001,R9 scaffold schemas accepted,TRUE,TRUE,required before scaffold dry-run generation attempt
+R10_UNBLOCK_002,candidate local signal sources identified,TRUE,FALSE,required before scaffold dry-run generation attempt
+R10_UNBLOCK_003,local price history candidate identified,TRUE,FALSE,required before scaffold dry-run generation attempt
+R10_UNBLOCK_004,local QQQ/SPY benchmark source identified or explicitly missing,TRUE,FALSE,required before scaffold dry-run generation attempt
+R10_UNBLOCK_005,no external download required,TRUE,FALSE,required before scaffold dry-run generation attempt
+R10_UNBLOCK_006,dry-run row generation scope frozen,TRUE,FALSE,required before scaffold dry-run generation attempt
+R10_UNBLOCK_007,all generated rows labelled scaffold-only,TRUE,FALSE,required before scaffold dry-run generation attempt
+R10_UNBLOCK_008,official-use flags default false,TRUE,FALSE,required before scaffold dry-run generation attempt
+R10_UNBLOCK_009,hash/source/run/as_of fields available or marked missing,TRUE,FALSE,required before scaffold dry-run generation attempt
+R10_UNBLOCK_010,no current alias used as fact source,TRUE,FALSE,required before scaffold dry-run generation attempt
+R10_UNBLOCK_011,no performance metrics calculated,TRUE,FALSE,required before scaffold dry-run generation attempt
+R10_UNBLOCK_012,no official output generated,TRUE,FALSE,required before scaffold dry-run generation attempt

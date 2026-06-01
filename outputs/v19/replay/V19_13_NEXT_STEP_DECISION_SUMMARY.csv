@@ -1,0 +1,2 @@
+﻿current_patch,status,planning_only,score_component_history_rebuild_executed,score_component_history_usable_for_recompute_now,recommended_next_patch,rationale,notes
+V19.13,WARN,TRUE,FALSE,FALSE,V19.14_FORMULA_WEIGHT_VERSION_LINEAGE_REBUILD,planning completed; score component history remains not execution-ready,V19_12_FACTOR_SOURCE_HISTORY_BLOCKED_ONLY

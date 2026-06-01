@@ -1,0 +1,7 @@
+blocker_id,blocker_category,current_status,blocks_trading_recommendation,blocks_official_use,reason
+TRB01,NO_OFFICIAL_STRATEGY_PROMOTION,BLOCKED,TRUE,TRUE,No official strategy promotion exists.
+TRB02,NO_PORTFOLIO_STATE_CERTIFICATION,BLOCKED,TRUE,TRUE,Portfolio state is not certified.
+TRB03,NO_BROKER_ORDER_GATE,BLOCKED,TRUE,TRUE,Broker/order gate is absent.
+TRB04,NO_TRADING_POLICY_GATE,BLOCKED,TRUE,TRUE,Trading policy gate is absent.
+TRB05,NO_OFFICIAL_BUY_SELL_RECOMMENDATION,BLOCKED,TRUE,TRUE,Official buy/sell recommendations are not allowed.
+TRB06,DYNAMIC_WEIGHTING_NOT_ENABLED,BLOCKED,TRUE,TRUE,Dynamic weighting is not enabled.

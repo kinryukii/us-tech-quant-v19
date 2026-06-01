@@ -1,0 +1,7 @@
+﻿target_field,alias_candidate,semantic_review_required,safe_for_scaffold_future,safe_for_official_use,alias_applied_now,reason
+ticker,ticker;Ticker;symbol;Symbol,FALSE,TRUE,FALSE,FALSE,alias plan only; no source files or normalized rows are changed
+date fields,latest_price_date;price_date;date;as_of_date,TRUE,TRUE,FALSE,FALSE,alias plan only; no source files or normalized rows are changed
+price fields,latest_close;close;adj_close;adjusted_close,TRUE,TRUE,FALSE,FALSE,alias plan only; no source files or normalized rows are changed
+rank fields,rank;latest_rank,TRUE,TRUE,FALSE,FALSE,alias plan only; no source files or normalized rows are changed
+score fields,composite_candidate_score;factor_score;technical_score,TRUE,TRUE,FALSE,FALSE,alias plan only; no source files or normalized rows are changed
+risk fields,event_risk;risk_level;options_risk_level,TRUE,TRUE,FALSE,FALSE,alias plan only; no source files or normalized rows are changed

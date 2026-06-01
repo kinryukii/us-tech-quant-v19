@@ -1,0 +1,7 @@
+﻿approval_item,approval_required,who_must_approve,minimum_review_inputs,execution_allowed_in_r4
+delete execution,TRUE,human operator/reviewer,R4 dry-run lists;R3 contracts;protected manifest;rollback plan;git status;exact file list,FALSE
+move execution,TRUE,human operator/reviewer,R4 dry-run lists;R3 contracts;protected manifest;rollback plan;git status;exact file list,FALSE
+archive execution,TRUE,human operator/reviewer,R4 dry-run lists;R3 contracts;protected manifest;rollback plan;git status;exact file list,FALSE
+canonical physical migration,TRUE,human operator/reviewer,R4 dry-run lists;R3 contracts;protected manifest;rollback plan;git status;exact file list,FALSE
+current alias rewrite,TRUE,human operator/reviewer,R4 dry-run lists;R3 contracts;protected manifest;rollback plan;git status;exact file list,FALSE
+cleanup candidate promotion from dry-run to execution,TRUE,human operator/reviewer,R4 dry-run lists;R3 contracts;protected manifest;rollback plan;git status;exact file list,FALSE

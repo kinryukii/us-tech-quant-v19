@@ -1,0 +1,13 @@
+﻿check_id,check_name,required_inputs,blocks_exploratory_if_failed,blocks_official_if_failed,blocks_dynamic_adjustment_if_failed,current_status,future_stage_to_implement
+LEAKAGE_CHECK_001,latest price date alignment,signal table;outcome table;benchmark/regime table;run manifest;source hashes,TRUE,TRUE,TRUE,NOT_IMPLEMENTED_IN_R8,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN
+LEAKAGE_CHECK_002,stale ticker detection,signal table;outcome table;benchmark/regime table;run manifest;source hashes,TRUE,TRUE,TRUE,NOT_IMPLEMENTED_IN_R8,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN
+LEAKAGE_CHECK_003,missing ticker handling,signal table;outcome table;benchmark/regime table;run manifest;source hashes,TRUE,TRUE,TRUE,NOT_IMPLEMENTED_IN_R8,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN
+LEAKAGE_CHECK_004,delisted ticker handling,signal table;outcome table;benchmark/regime table;run manifest;source hashes,TRUE,TRUE,TRUE,NOT_IMPLEMENTED_IN_R8,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN
+LEAKAGE_CHECK_005,mixed-date ranking detection,signal table;outcome table;benchmark/regime table;run manifest;source hashes,TRUE,TRUE,TRUE,NOT_IMPLEMENTED_IN_R8,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN
+LEAKAGE_CHECK_006,current alias used as source detection,signal table;outcome table;benchmark/regime table;run manifest;source hashes,TRUE,TRUE,TRUE,NOT_IMPLEMENTED_IN_R8,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN
+LEAKAGE_CHECK_007,post-as-of price leakage detection,signal table;outcome table;benchmark/regime table;run manifest;source hashes,TRUE,TRUE,TRUE,NOT_IMPLEMENTED_IN_R8,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN
+LEAKAGE_CHECK_008,post-as-of benchmark leakage detection,signal table;outcome table;benchmark/regime table;run manifest;source hashes,TRUE,TRUE,TRUE,NOT_IMPLEMENTED_IN_R8,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN
+LEAKAGE_CHECK_009,post-as-of event/regime leakage detection,signal table;outcome table;benchmark/regime table;run manifest;source hashes,TRUE,TRUE,TRUE,NOT_IMPLEMENTED_IN_R8,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN
+LEAKAGE_CHECK_010,current snapshot field in historical row detection,signal table;outcome table;benchmark/regime table;run manifest;source hashes,TRUE,TRUE,TRUE,NOT_IMPLEMENTED_IN_R8,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN
+LEAKAGE_CHECK_011,future outcome window starts after signal date,signal table;outcome table;benchmark/regime table;run manifest;source hashes,TRUE,TRUE,TRUE,NOT_IMPLEMENTED_IN_R8,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN
+LEAKAGE_CHECK_012,benchmark window aligns with outcome window,signal table;outcome table;benchmark/regime table;run manifest;source hashes,TRUE,TRUE,TRUE,NOT_IMPLEMENTED_IN_R8,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN

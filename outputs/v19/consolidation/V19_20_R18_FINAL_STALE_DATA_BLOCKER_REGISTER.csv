@@ -1,0 +1,10 @@
+rule_name,required_fields,rule_plan_available,required_fields_present,rule_executed_now,blocks_scaffold_retry,blocks_real_data_generation,blocks_official_use,reason
+latest price date alignment,ticker;price_date,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Stale-data rules were reviewed previously but not executed.
+benchmark price date alignment,benchmark_id;price_date,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Stale-data rules were reviewed previously but not executed.
+stale ticker detection,ticker;price_date,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Stale-data rules were reviewed previously but not executed.
+missing ticker handling,ticker,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Stale-data rules were reviewed previously but not executed.
+delisted ticker handling,ticker;price_date,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Stale-data rules were reviewed previously but not executed.
+mixed-date ranking detection,ticker;as_of_date;signal_date,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Stale-data rules were reviewed previously but not executed.
+missing forward window handling,signal_date;price_date,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Stale-data rules were reviewed previously but not executed.
+missing benchmark window handling,benchmark_id;signal_date;price_date,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Stale-data rules were reviewed previously but not executed.
+stale source artifact handling,source_artifact_id;source_hash,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Stale-data rules were reviewed previously but not executed.

@@ -1,0 +1,2 @@
+﻿current_patch,status,next_internal_step,r13_purpose,v20_started,v19_21_created,official_outputs_created,reason
+V19.20-R12_LOCAL_INPUT_FIELD_NORMALIZATION_PLAN,WARN,V19.20-R13_NORMALIZED_SCAFFOLD_DRY_RUN_OR_BLOCKER_REVIEW,Attempt normalized scaffold-only rows from selected local inputs if mappings are sufficient; otherwise produce blocker review.,FALSE,FALSE,FALSE,R12 creates field mapping and derivation policy only

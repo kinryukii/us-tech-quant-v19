@@ -1,0 +1,16 @@
+﻿reason_code,meaning,delete_allowed_now,move_allowed_now,archive_allowed_now
+PROTECTED_V18_BASELINE,V18 protected baseline or related protected artifact must be kept,FALSE,FALSE,FALSE
+ACCEPTED_READ_FIRST,accepted READ_FIRST safety artifact must be kept,FALSE,FALSE,FALSE
+FORMAL_REVIEW_EVIDENCE,formal review/gate/report output must be kept,FALSE,FALSE,FALSE
+GOVERNANCE_EVIDENCE,governance evidence must be kept,FALSE,FALSE,FALSE
+CURRENT_ALIAS_VIEW,current alias is a view requiring source-link validation before replacement,FALSE,FALSE,FALSE
+CURRENT_REFERENCE_REQUIRED,current reference is still needed,FALSE,FALSE,FALSE
+R3_USAGE_CONTRACT_REFERENCED,artifact is referenced by R3 usage contract,FALSE,FALSE,FALSE
+HISTORICAL_LINEAGE_UNCERTAIN,historical or lineage role is uncertain,FALSE,FALSE,FALSE
+DUPLICATE_REPORT_FUTURE_ARCHIVE,possible duplicate report may be archive candidate later,FALSE,FALSE,FALSE
+OLD_DIAGNOSTIC_FUTURE_ARCHIVE,old diagnostic may be archive candidate later,FALSE,FALSE,FALSE
+PYC_CACHE_FUTURE_DELETE,Python bytecode cache may be delete candidate later,FALSE,FALSE,FALSE
+TEMP_RERUN_NOISE_FUTURE_DELETE,temporary rerun/debug noise may be delete candidate later,FALSE,FALSE,FALSE
+LARGE_REDUNDANT_OUTPUT_FUTURE_ARCHIVE,large redundant output may be archive candidate later,FALSE,FALSE,FALSE
+UNKNOWN_REVIEW_REQUIRED,uncertain artifact needs manual review,FALSE,FALSE,FALSE
+EXECUTION_DISABLED_IN_R4,R4 never authorizes delete/move/archive,FALSE,FALSE,FALSE

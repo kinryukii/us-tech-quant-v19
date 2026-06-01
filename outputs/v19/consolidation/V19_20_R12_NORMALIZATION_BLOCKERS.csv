@@ -1,0 +1,16 @@
+﻿blocker_id,blocker,active,blocks_normalized_real_rows,blocks_official_use,reason
+NORMALIZATION_BLOCKER_001,missing ticker mapping,TRUE,TRUE,TRUE,R12 records mapping blockers only
+NORMALIZATION_BLOCKER_002,missing as_of_date mapping,TRUE,TRUE,TRUE,R12 records mapping blockers only
+NORMALIZATION_BLOCKER_003,missing signal_date mapping,TRUE,TRUE,TRUE,R12 records mapping blockers only
+NORMALIZATION_BLOCKER_004,missing price_date mapping,TRUE,TRUE,TRUE,R12 records mapping blockers only
+NORMALIZATION_BLOCKER_005,missing run_id mapping,TRUE,TRUE,TRUE,R12 records mapping blockers only
+NORMALIZATION_BLOCKER_006,missing source_hash mapping,TRUE,TRUE,TRUE,R12 records mapping blockers only
+NORMALIZATION_BLOCKER_007,missing version binding,TRUE,TRUE,TRUE,R12 records mapping blockers only
+NORMALIZATION_BLOCKER_008,ambiguous date semantics,TRUE,TRUE,TRUE,R12 records mapping blockers only
+NORMALIZATION_BLOCKER_009,current snapshot only,TRUE,TRUE,TRUE,R12 records mapping blockers only
+NORMALIZATION_BLOCKER_010,missing outcome window,TRUE,TRUE,TRUE,R12 records mapping blockers only
+NORMALIZATION_BLOCKER_011,missing benchmark window,TRUE,TRUE,TRUE,R12 records mapping blockers only
+NORMALIZATION_BLOCKER_012,missing sample metadata fields,TRUE,TRUE,TRUE,R12 records mapping blockers only
+NORMALIZATION_BLOCKER_013,missing stale/leakage check fields,TRUE,TRUE,TRUE,R12 records mapping blockers only
+NORMALIZATION_BLOCKER_014,derivation would fabricate historical truth,TRUE,TRUE,TRUE,R12 records mapping blockers only
+NORMALIZATION_BLOCKER_015,R12 planning-only boundary,TRUE,TRUE,TRUE,R12 records mapping blockers only

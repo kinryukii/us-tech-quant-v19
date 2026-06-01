@@ -1,0 +1,9 @@
+readme_section,recommended_update,must_include,should_not_claim,reason
+project status,State that V19 is sealed and V20 is not started.,V19 final handoff-ready; V20 not started.,Do not imply official results or execution readiness.,README guidance is planning-only and reflects the sealed V19 state.
+V19 final status,Summarize framework-ready / handoff-ready completion.,"Final checkpoints, blockers, and design-only contracts.",Do not claim real normalized data or official use.,README guidance is planning-only and reflects the sealed V19 state.
+what V19 includes,"List lineage blockers, registries, framework contracts, and gate frameworks.",Final canonical outputs.,Do not describe these as executed backtests or evidence.,README guidance is planning-only and reflects the sealed V19 state.
+what V19 does not include,"Explicitly exclude real rows, backtests, evidence, dynamic weighting, and trading.",No official use or execution.,Do not imply any hidden production tables.,README guidance is planning-only and reflects the sealed V19 state.
+V20 handoff,Explain that V20 may start only after user confirms tag/release.,Handoff requirements and do-not-start boundary.,Do not say V20 has started.,README guidance is planning-only and reflects the sealed V19 state.
+safety boundaries,"Keep the no-execution, no-deletion, no-move, no-archive rule explicit.",Framework-only boundaries.,Do not weaken the safety rules.,README guidance is planning-only and reflects the sealed V19 state.
+repository archive/prune policy,State pruning is planning-only and follows tag/release plus manual review.,Cleanup/prune plan.,Do not say pruning was executed.,README guidance is planning-only and reflects the sealed V19 state.
+daily operation note,Point operators to the final canonical outputs and current aliases.,Current aliases and final reports.,Do not suggest trading or official backtests.,README guidance is planning-only and reflects the sealed V19 state.

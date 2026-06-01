@@ -1,0 +1,7 @@
+output_schema_component,required_for_layer,required_fields,depends_on_forward_returns,depends_on_benchmark_relative_returns,depends_on_performance_metrics,output_created_now,ready_for_framework_only,ready_for_execution,reason
+signal_backtest_output,signal_backtest,signal_series;signal_summary;signal_diagnostics,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Backtest output schema is framework-only.
+strategy_backtest_output,strategy_backtest,strategy_series;strategy_summary;strategy_diagnostics,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Backtest output schema is framework-only.
+portfolio_backtest_output,portfolio_backtest,portfolio_series;portfolio_summary;portfolio_diagnostics,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Backtest output schema is framework-only.
+outcome_output,all,outcome_series;outcome_summary;outcome_diagnostics,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Backtest output schema is framework-only.
+benchmark_relative_output,all,benchmark_relative_series;relative_summary;relative_diagnostics,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Backtest output schema is framework-only.
+performance_metrics_output,all,metric_id;metric_value;metric_summary,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Backtest output schema is framework-only.

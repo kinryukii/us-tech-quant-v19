@@ -1,0 +1,9 @@
+﻿blocker_id,blocker,active,official_use_allowed,reason
+OFFICIAL_RESULT_BLOCKER_001,no certified signal table,TRUE,FALSE,carried forward in R11 planning-only stage
+OFFICIAL_RESULT_BLOCKER_002,no certified outcome table,TRUE,FALSE,carried forward in R11 planning-only stage
+OFFICIAL_RESULT_BLOCKER_003,no official benchmark table,TRUE,FALSE,carried forward in R11 planning-only stage
+OFFICIAL_RESULT_BLOCKER_004,no PIT certification,TRUE,FALSE,carried forward in R11 planning-only stage
+OFFICIAL_RESULT_BLOCKER_005,no sample metadata,TRUE,FALSE,carried forward in R11 planning-only stage
+OFFICIAL_RESULT_BLOCKER_006,no leakage validation,TRUE,FALSE,carried forward in R11 planning-only stage
+OFFICIAL_RESULT_BLOCKER_007,no official gate review,TRUE,FALSE,carried forward in R11 planning-only stage
+OFFICIAL_RESULT_BLOCKER_008,R11 planning-only boundary,TRUE,FALSE,carried forward in R11 planning-only stage

@@ -1,0 +1,8 @@
+﻿blocker_id,blocker_type,affected_target,severity,blocks_historical_ranked_rebuild,blocks_historical_top20_rebuild,blocks_real_replay,recommended_fix,earliest_patch_to_fix,notes
+BLK_001,TRUE_HISTORICAL_RANKED_SEQUENCE_MISSING,HISTORICAL_RANKED_SEQUENCE,HIGH,TRUE,TRUE,TRUE,create dated ranked snapshot sequence with lineage,V19.9+,
+BLK_002,TRUE_HISTORICAL_TOP20_SEQUENCE_MISSING,HISTORICAL_TOP20_SEQUENCE,HIGH,FALSE,TRUE,TRUE,derive top20 from validated historical ranked sequence,V19.9+,
+BLK_003,CURRENT_CAPTURE_ONLY_NOT_HISTORICAL,CURRENT_CAPTURE_BASELINE_REFERENCE,HIGH,TRUE,TRUE,TRUE,keep current captures reference-only,N/A,
+BLK_004,PRICE_ONLY_RECONSTRUCTION_BLOCKED,PRICE_ONLY_RECONSTRUCTION,HIGH,TRUE,TRUE,TRUE,require ranked/top20 dated snapshots or validated recompute pipeline,N/A,
+BLK_005,AS_OF_SOURCE_LINEAGE_MISSING,HISTORICAL_RANKED_SEQUENCE,HIGH,TRUE,TRUE,TRUE,add source lineage and snapshot timestamps,V19.9+,
+BLK_006,POINT_IN_TIME_FEATURE_STORE_NOT_EXECUTABLE_YET,POINT_IN_TIME_RECOMPUTE_LATER,MEDIUM,FALSE,FALSE,TRUE,complete point-in-time recompute execution layer,V19.9+,
+BLK_007,V18_PIPELINE_REPLAY_NOT_VALIDATED_YET,V18_PIPELINE_REPLAY_LATER,MEDIUM,FALSE,FALSE,TRUE,validate as_of pipeline replay with no-future-data gates,V19.9+,

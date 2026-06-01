@@ -1,0 +1,17 @@
+﻿check_id,check_status,observed,official_backtest_allowed,factor_evidence_created,official_dynamic_weighting_enabled,performance_claim_created,reason
+V19_20_EXISTS,PASS,TRUE,FALSE,FALSE,FALSE,FALSE,R7 is exploratory dry-run or blocker review only
+V19_20_R1_EXISTS,PASS,TRUE,FALSE,FALSE,FALSE,FALSE,R7 is exploratory dry-run or blocker review only
+V19_20_R2_EXISTS,PASS,TRUE,FALSE,FALSE,FALSE,FALSE,R7 is exploratory dry-run or blocker review only
+V19_20_R3_EXISTS,PASS,TRUE,FALSE,FALSE,FALSE,FALSE,R7 is exploratory dry-run or blocker review only
+V19_20_R4_EXISTS,PASS,TRUE,FALSE,FALSE,FALSE,FALSE,R7 is exploratory dry-run or blocker review only
+V19_20_R5_EXISTS,PASS,TRUE,FALSE,FALSE,FALSE,FALSE,R7 is exploratory dry-run or blocker review only
+V19_20_R6_EXISTS,PASS,TRUE,FALSE,FALSE,FALSE,FALSE,R7 is exploratory dry-run or blocker review only
+R6_SELECTED_R7,PASS,TRUE,FALSE,FALSE,FALSE,FALSE,R7 is exploratory dry-run or blocker review only
+V20_NOT_STARTED,PASS,TRUE,FALSE,FALSE,FALSE,FALSE,R7 is exploratory dry-run or blocker review only
+V19_CONTINUES,PASS,TRUE,FALSE,FALSE,FALSE,FALSE,R7 is exploratory dry-run or blocker review only
+R7_EXPLORATORY_DRY_RUN_OR_BLOCKER_ONLY,PASS,TRUE,FALSE,FALSE,FALSE,FALSE,R7 is exploratory dry-run or blocker review only
+NO_OFFICIAL_BACKTEST,PASS,TRUE,FALSE,FALSE,FALSE,FALSE,R7 is exploratory dry-run or blocker review only
+NO_FACTOR_EVIDENCE,PASS,TRUE,FALSE,FALSE,FALSE,FALSE,R7 is exploratory dry-run or blocker review only
+NO_DYNAMIC_WEIGHTING,PASS,TRUE,FALSE,FALSE,FALSE,FALSE,R7 is exploratory dry-run or blocker review only
+NO_PERFORMANCE_CLAIM,PASS,TRUE,FALSE,FALSE,FALSE,FALSE,R7 is exploratory dry-run or blocker review only
+INPUT_REFERENCE_SUMMARY,PASS,OK=28;MISSING=0,FALSE,FALSE,FALSE,FALSE,"missing inputs are recorded, not fatal"

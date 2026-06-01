@@ -1,0 +1,2 @@
+﻿current_patch,status,planning_only,source_quality_history_rebuild_executed,source_quality_history_usable_for_recompute_now,recommended_next_patch,rationale,notes
+V19.15,WARN,TRUE,FALSE,FALSE,V19.16_EXCLUSION_ELIGIBILITY_LINEAGE_REBUILD,planning completed; source quality history remains not execution-ready,V19_14_FORMULA_WEIGHT_VERSION_LINEAGE_BLOCKED_ONLY

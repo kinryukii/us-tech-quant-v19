@@ -1,0 +1,10 @@
+rule_name,required_fields,depends_on_artifact_id,depends_on_canonical_source_path,depends_on_source_hash,depends_on_input_hash,depends_on_run_id,depends_on_version_binding,rule_plan_available,required_fields_present,rule_executed_now,stale_gate_ready_for_scaffold_retry,stale_gate_ready_for_real_data,stale_gate_ready_for_official_use,reason
+MISSING,ticker;price_date,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Stale-data logic remains a planned dependency, not an executed check."
+MISSING,benchmark_id;price_date,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Stale-data logic remains a planned dependency, not an executed check."
+MISSING,ticker;price_date,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Stale-data logic remains a planned dependency, not an executed check."
+MISSING,ticker,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Stale-data logic remains a planned dependency, not an executed check."
+MISSING,ticker;delisted_flag,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Stale-data logic remains a planned dependency, not an executed check."
+MISSING,as_of_date;rank,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Stale-data logic remains a planned dependency, not an executed check."
+MISSING,forward_start;forward_end,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Stale-data logic remains a planned dependency, not an executed check."
+MISSING,benchmark_id;window,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Stale-data logic remains a planned dependency, not an executed check."
+MISSING,source_hash;as_of_date,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Stale-data logic remains a planned dependency, not an executed check."

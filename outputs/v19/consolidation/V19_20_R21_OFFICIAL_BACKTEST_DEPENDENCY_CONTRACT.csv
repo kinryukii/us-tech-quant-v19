@@ -1,0 +1,11 @@
+dependency_id,dependency_name,requires_exploratory_backtest_review,requires_official_backtest_promotion_gate,requires_sample_quality_certification,requires_lineage_certification,requires_performance_metrics,official_backtest_executed_now,official_backtest_rows_created,ready_for_dynamic_weighting,reason
+OBD01,TOP_RANKED_CANDIDATE_SELECTION_OFFICIAL_BACKTEST_DEPENDENCY,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,0,FALSE,Official backtest dependency for TOP_RANKED_CANDIDATE_SELECTION remains framework-only.
+OBD02,MOMENTUM_BREAKOUT_OFFICIAL_BACKTEST_DEPENDENCY,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,0,FALSE,Official backtest dependency for MOMENTUM_BREAKOUT remains framework-only.
+OBD03,QUALITY_MOMENTUM_OFFICIAL_BACKTEST_DEPENDENCY,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,0,FALSE,Official backtest dependency for QUALITY_MOMENTUM remains framework-only.
+OBD04,RELATIVE_STRENGTH_BREAKOUT_OFFICIAL_BACKTEST_DEPENDENCY,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,0,FALSE,Official backtest dependency for RELATIVE_STRENGTH_BREAKOUT remains framework-only.
+OBD05,SIMULATION_ENTRY_STRATEGY_OFFICIAL_BACKTEST_DEPENDENCY,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,0,FALSE,Official backtest dependency for SIMULATION_ENTRY_STRATEGY remains framework-only.
+OBD06,EXIT_STRATEGY_OFFICIAL_BACKTEST_DEPENDENCY,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,0,FALSE,Official backtest dependency for EXIT_STRATEGY remains framework-only.
+OBD07,POSITION_SIZING_OFFICIAL_BACKTEST_DEPENDENCY,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,0,FALSE,Official backtest dependency for POSITION_SIZING remains framework-only.
+OBD08,PORTFOLIO_CONSTRUCTION_OFFICIAL_BACKTEST_DEPENDENCY,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,0,FALSE,Official backtest dependency for PORTFOLIO_CONSTRUCTION remains framework-only.
+OBD09,SHADOW_WEIGHT_SIMULATION_OFFICIAL_BACKTEST_DEPENDENCY,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,0,FALSE,Official backtest dependency for SHADOW_WEIGHT_SIMULATION remains framework-only.
+OBD10,MANUAL_REVIEW_WORKFLOW_OFFICIAL_BACKTEST_DEPENDENCY,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,0,FALSE,Official backtest dependency for MANUAL_REVIEW_WORKFLOW remains framework-only.

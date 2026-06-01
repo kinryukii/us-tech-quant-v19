@@ -1,0 +1,7 @@
+﻿calendar_id,sampling_method,intended_use,date_selection_rule,minimum_history_required_before_as_of,forward_window_placeholders,requires_trading_calendar,requires_price_history,requires_market_regime_labels,deterministic_seed_required,enabled_for_v19_4_dry_run,enabled_for_v19_5_evidence,notes
+CAL_001,MONTHLY_FIRST_TRADING_DAY,baseline replay sampling,PLACEHOLDER_DESIGN_ONLY,252d,5d|10d|20d,TRUE,TRUE,FALSE,FALSE,TRUE,TRUE,
+CAL_002,WEEKLY_FRIDAY_OR_PREVIOUS_TRADING_DAY,weekly robustness,PLACEHOLDER_DESIGN_ONLY,126d,5d|10d|20d,TRUE,TRUE,FALSE,FALSE,TRUE,TRUE,
+CAL_003,RANDOM_TRADING_DAYS_SEEDED,randomized stress sample,PLACEHOLDER_DESIGN_ONLY,252d,5d|10d|20d,TRUE,TRUE,FALSE,TRUE,FALSE,TRUE,
+CAL_004,MARKET_REGIME_ANCHORS_LATER,regime-aware slices,PLACEHOLDER_DESIGN_ONLY,504d,20d|60d,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,later module dependency
+CAL_005,EVENT_WINDOW_ANCHORS_LATER,event-window analysis,PLACEHOLDER_DESIGN_ONLY,252d,5d|10d|20d,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,requires event lag modeling
+CAL_006,RECENT_ROLLING_WINDOW_LATER,rolling near-term validation,PLACEHOLDER_DESIGN_ONLY,126d,5d|10d|20d,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,later after replay dry-run

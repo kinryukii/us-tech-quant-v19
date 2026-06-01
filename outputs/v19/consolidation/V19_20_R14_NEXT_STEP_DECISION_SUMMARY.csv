@@ -1,0 +1,2 @@
+﻿current_patch,status,next_internal_step,r15_purpose,v20_started,v19_21_created,official_outputs_created,reason
+V19.20-R14_NORMALIZATION_BLOCKER_RESOLUTION_PLAN,WARN,V19.20-R15_NORMALIZED_SCAFFOLD_DRY_RUN_RETRY_OR_BLOCKER_REVIEW,Retry normalized scaffold-only generation using R14 resolution plans if safe; otherwise continue blocker review.,FALSE,FALSE,FALSE,R14 produces plans only; R15 may retry scaffold-only generation after review

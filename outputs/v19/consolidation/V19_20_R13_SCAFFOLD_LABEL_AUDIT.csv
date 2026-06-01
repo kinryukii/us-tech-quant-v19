@@ -1,0 +1,6 @@
+﻿output_file,rows_checked,missing_scaffold_only_label_count,missing_normalized_scaffold_only_label_count,missing_not_real_data_label_count,missing_not_historical_truth_label_count,missing_not_official_backtest_label_count,missing_not_factor_evidence_label_count,missing_not_dynamic_weighting_label_count,missing_not_trading_signal_label_count,official_use_true_rows,label_audit_status
+V19_20_R13_NORMALIZED_SIGNAL_SCAFFOLD_ROWS.csv,1,0,0,0,0,0,0,0,0,0,PASS
+V19_20_R13_NORMALIZED_OUTCOME_SCAFFOLD_ROWS.csv,1,0,0,0,0,0,0,0,0,0,PASS
+V19_20_R13_NORMALIZED_BENCHMARK_SCAFFOLD_ROWS.csv,1,0,0,0,0,0,0,0,0,0,PASS
+V19_20_R13_NORMALIZED_MARKET_REGIME_SCAFFOLD_ROWS.csv,1,0,0,0,0,0,0,0,0,0,PASS
+V19_20_R13_NORMALIZED_SAMPLE_METADATA_SCAFFOLD_ROWS.csv,1,0,0,0,0,0,0,0,0,0,PASS

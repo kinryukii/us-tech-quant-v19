@@ -1,0 +1,14 @@
+﻿scope_id,scope_area,planned_stage,purpose,v19_19_execution_allowed,risk_if_skipped,dependency
+V20_SCOPE_001,artifact_consolidation,V20_0,consolidate V19 replay/readiness artifacts,FALSE,contract drift and duplicate artifacts,V19.19 freeze manifest
+V20_SCOPE_002,path_name_conventions,V20_0,normalize output path/name conventions,FALSE,contract mismatch risk,V19.19 freeze manifest
+V20_SCOPE_003,read_first_flags,V20_0,normalize READ_FIRST safety flags,FALSE,review ambiguity,V19.12-V19.19 READ_FIRST files
+V20_SCOPE_004,current_historical_separation,V20_0,separate current snapshot artifacts from historical-as-of artifacts,FALSE,as-of leakage,V19.19 separation plan
+V20_SCOPE_005,historical_ingestion_contract,V20_0,design historical source ingestion contract,FALSE,unsafe backfill inputs,V19.18 blockers
+V20_SCOPE_006,factor_source_history_schema,V20_0,design factor source history schema,FALSE,V19.12 blocker remains,V19.12 blocked contract
+V20_SCOPE_007,score_component_history_schema,V20_0,design score component history schema,FALSE,V19.13 blocker remains,V19.13 blocked contract
+V20_SCOPE_008,formula_weight_version_schema,V20_0,design formula/weight/version effective-date schema,FALSE,V19.14 blocker remains,V19.14 blocked contract
+V20_SCOPE_009,source_quality_history_schema,V20_0,design source quality history schema,FALSE,V19.15 blocker remains,V19.15 blocked contract
+V20_SCOPE_010,exclusion_eligibility_schema,V20_0,design exclusion/eligibility lineage schema,FALSE,V19.16 blocker remains,V19.16 blocked contract
+V20_SCOPE_011,no_future_data_validation,V20_0,design no-future-data validation harness,FALSE,future leakage risk,all V19 blockers
+V20_SCOPE_012,promotion_gates,V20_0,define formal promotion gates from planning to execution,FALSE,execution boundary ambiguity,forbidden boundary
+V20_SCOPE_013,execution_disabled,V20_0,keep recompute/replay/evidence/dynamic weights/trading disabled until V20 formal contract review,FALSE,unsafe premature execution,forbidden boundary

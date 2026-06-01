@@ -1,0 +1,2 @@
+recommended_next_step,next_step_type,why,official_backtest_allowed,performance_claim_allowed,factor_evidence_allowed,dynamic_weighting_allowed,trading_allowed
+V19.20-R21_DYNAMIC_WEIGHTING_GATE_FRAMEWORK,framework-only,Backtest/outcome framework contracts are defined; next step can design dynamic weighting gates only.,FALSE,FALSE,FALSE,FALSE,FALSE

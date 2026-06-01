@@ -1,0 +1,15 @@
+﻿derivation_id,derivation_type,allowed_future_with_review,allowed_now,blocks_official_use,reason
+DERIVE_001,standardize ticker capitalization,TRUE,FALSE,TRUE,future display/schema normalization only
+DERIVE_002,parse date from existing date column,TRUE,FALSE,TRUE,requires accepted date semantics first
+DERIVE_003,map equivalent date fields such as latest_price_date,TRUE,FALSE,TRUE,semantic match must be reviewed
+DERIVE_004,map score/rank fields if source artifact is known,TRUE,FALSE,TRUE,requires artifact lineage review
+DERIVE_005,derive forward returns,FALSE,FALSE,TRUE,blocked: would calculate outcome/performance input
+DERIVE_006,derive benchmark-relative returns,FALSE,FALSE,TRUE,blocked: benchmark-relative calculations prohibited
+DERIVE_007,derive performance metrics,FALSE,FALSE,TRUE,blocked: performance metrics prohibited
+DERIVE_008,infer run_id from filename as certified truth,FALSE,FALSE,TRUE,blocked: would fabricate lineage
+DERIVE_009,infer source hash without hash computation plan,FALSE,FALSE,TRUE,blocked: hash plan required
+DERIVE_010,infer PIT certification from current snapshot,FALSE,FALSE,TRUE,blocked: current snapshots are not historical truth
+DERIVE_011,derive historical truth from current alias,FALSE,FALSE,TRUE,blocked: current aliases are views only
+DERIVE_012,fill missing benchmark data,FALSE,FALSE,TRUE,blocked: no downloads or fabrication
+DERIVE_013,fill missing outcome data,FALSE,FALSE,TRUE,blocked: no outcome rows created
+DERIVE_014,fabricate version lineage,FALSE,FALSE,TRUE,blocked: lineage must be explicit

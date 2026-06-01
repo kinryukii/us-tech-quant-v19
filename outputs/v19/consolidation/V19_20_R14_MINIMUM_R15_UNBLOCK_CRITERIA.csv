@@ -1,0 +1,14 @@
+﻿criterion_id,criterion,required_before_r15,current_status,execution_allowed_now,reason
+R15_CRITERION_001,alias resolution plan accepted,TRUE,RECORDED_FOR_REVIEW,FALSE,R15 may retry scaffold-only generation only after review
+R15_CRITERION_002,source path binding plan accepted,TRUE,RECORDED_FOR_REVIEW,FALSE,R15 may retry scaffold-only generation only after review
+R15_CRITERION_003,read-only hash binding plan accepted,TRUE,RECORDED_FOR_REVIEW,FALSE,R15 may retry scaffold-only generation only after review
+R15_CRITERION_004,scaffold run_id design accepted,TRUE,RECORDED_FOR_REVIEW,FALSE,R15 may retry scaffold-only generation only after review
+R15_CRITERION_005,selected P0 local source categories frozen,TRUE,RECORDED_FOR_REVIEW,FALSE,R15 may retry scaffold-only generation only after review
+R15_CRITERION_006,ticker mapping reviewed,TRUE,RECORDED_FOR_REVIEW,FALSE,R15 may retry scaffold-only generation only after review
+R15_CRITERION_007,date mapping reviewed,TRUE,RECORDED_FOR_REVIEW,FALSE,R15 may retry scaffold-only generation only after review
+R15_CRITERION_008,source hash strategy reviewed,TRUE,RECORDED_FOR_REVIEW,FALSE,R15 may retry scaffold-only generation only after review
+R15_CRITERION_009,version binding strategy reviewed or blocked explicitly,TRUE,RECORDED_FOR_REVIEW,FALSE,R15 may retry scaffold-only generation only after review
+R15_CRITERION_010,stale/leakage rule plans accepted,TRUE,RECORDED_FOR_REVIEW,FALSE,R15 may retry scaffold-only generation only after review
+R15_CRITERION_011,unresolved blockers accepted,TRUE,RECORDED_FOR_REVIEW,FALSE,R15 may retry scaffold-only generation only after review
+R15_CRITERION_012,all outputs remain scaffold-only,TRUE,RECORDED_FOR_REVIEW,FALSE,R15 may retry scaffold-only generation only after review
+R15_CRITERION_013,no official-use flags enabled,TRUE,RECORDED_FOR_REVIEW,FALSE,R15 may retry scaffold-only generation only after review

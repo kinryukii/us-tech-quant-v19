@@ -1,0 +1,2 @@
+﻿current_patch,status,next_internal_step,r5_purpose,v20_started,v19_21_created,cleanup_executed,files_deleted,files_moved,files_archived,reason
+V19.20-R4_CLEANUP_EXECUTION_DRY_RUN_PLAN,WARN,V19.20-R5_FACTOR_STRATEGY_EFFECTIVENESS_INPUT_AVAILABILITY_AUDIT,Audit which factor/strategy effectiveness inputs are actually available under the V19.20 canonical/contract rules before exploratory effectiveness calculation or shadow dynamic adjustment dry run.,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,cleanup dry-run plan is defined; effectiveness input availability audit should be next

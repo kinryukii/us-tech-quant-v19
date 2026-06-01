@@ -1,0 +1,2 @@
+entry_condition,r19_condition_status,accepted_for_r20,allows_backtest_framework_design,allows_forward_return_calculation,allows_benchmark_relative_return_calculation,allows_performance_metrics,allows_backtest_execution,allows_official_backtest,allows_factor_evidence,allows_dynamic_weighting,allows_trading,reason
+final lineage blockers registered,SATISFIED,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,Final blockers are frozen and handed off.

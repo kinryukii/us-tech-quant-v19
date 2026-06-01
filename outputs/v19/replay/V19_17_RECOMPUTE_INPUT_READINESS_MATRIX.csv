@@ -1,0 +1,10 @@
+﻿input_group,source_stage,required_for_recompute,prior_stage_status,usable_now,safe_for_future_recompute_input,blocked_reason,dependency_notes,recompute_allowed_now
+PRICE_HISTORY_UP_TO_AS_OF,V19.6/V19.10,TRUE,WARN,PARTIAL_REVIEW_REQUIRED,FALSE,price history alone cannot support ranked recompute,price-only reconstruction blocked by prior guardrails,FALSE
+TICKER_UNIVERSE_AS_OF,V19.6/V19.10,TRUE,WARN,PARTIAL_REVIEW_REQUIRED,FALSE,full as-of eligibility lineage remains unavailable,requires V19.16 exclusion/eligibility lineage,FALSE
+FACTOR_SOURCE_HISTORY,V19.12,TRUE,WARN,FALSE,FALSE,blocked-only prior scaffold; safe as-of lineage not proven,V19.12 blocker count: 8,FALSE
+SCORE_COMPONENT_HISTORY,V19.13,TRUE,WARN,FALSE,FALSE,blocked-only prior scaffold; safe as-of lineage not proven,V19.13 blocker count: 5,FALSE
+FORMULA_WEIGHT_VERSION_LINEAGE,V19.14,TRUE,WARN,FALSE,FALSE,blocked-only prior scaffold; safe as-of lineage not proven,V19.14 blocker count: 8,FALSE
+SOURCE_QUALITY_HISTORY,V19.15,TRUE,WARN,FALSE,FALSE,blocked-only prior scaffold; safe as-of lineage not proven,V19.15 blocker count: 11,FALSE
+EXCLUSION_ELIGIBILITY_LINEAGE,V19.16,TRUE,WARN,FALSE,FALSE,blocked-only prior scaffold; safe as-of lineage not proven,V19.16 blocker count: 14,FALSE
+AS_OF_CALENDAR,V19.3/V19.4/V19.7,TRUE,WARN,DESIGN_ONLY,FALSE,calendar design is not enough without safe lineage inputs,cannot authorize recompute dry run,FALSE
+CURRENT_ALIASES_REFERENCE_ONLY,V18_CURRENT,FALSE,REFERENCE_ONLY,FALSE,FALSE,current aliases cannot be used as historical truth,protected hashes must remain unchanged,FALSE

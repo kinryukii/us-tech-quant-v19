@@ -1,0 +1,12 @@
+blocker_id,blocker_description,blocks_official_result,reason
+R18-OFF-001,R18 is final lineage blocker register only,TRUE,Official results remain blocked under V19.20 final blocker register.
+R18-OFF-002,scaffold retry remains blocked,TRUE,Official results remain blocked under V19.20 final blocker register.
+R18-OFF-003,no real normalized signal history,TRUE,Official results remain blocked under V19.20 final blocker register.
+R18-OFF-004,no real outcome table,TRUE,Official results remain blocked under V19.20 final blocker register.
+R18-OFF-005,no certified historical truth,TRUE,Official results remain blocked under V19.20 final blocker register.
+R18-OFF-006,no forward returns calculated,TRUE,Official results remain blocked under V19.20 final blocker register.
+R18-OFF-007,no benchmark-relative returns calculated,TRUE,Official results remain blocked under V19.20 final blocker register.
+R18-OFF-008,no performance metrics calculated,TRUE,Official results remain blocked under V19.20 final blocker register.
+R18-OFF-009,no sample quality certification,TRUE,Official results remain blocked under V19.20 final blocker register.
+R18-OFF-010,no factor evidence lineage,TRUE,Official results remain blocked under V19.20 final blocker register.
+R18-OFF-011,no formal official-use review,TRUE,Official results remain blocked under V19.20 final blocker register.

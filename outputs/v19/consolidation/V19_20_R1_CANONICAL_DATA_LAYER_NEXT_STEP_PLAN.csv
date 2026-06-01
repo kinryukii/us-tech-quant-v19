@@ -1,0 +1,11 @@
+﻿next_internal_step,scope_order,scope_item,planning_design_only,execution_allowed_now,migration_allowed_now,reason
+V19.20-R2_CANONICAL_DATA_LAYER_AND_RUN_MANIFEST_EXECUTION_PLAN,1,canonical layer folder/table design,TRUE,FALSE,FALSE,R2 should convert V19.20 contracts into an execution plan before any physical migration
+V19.20-R2_CANONICAL_DATA_LAYER_AND_RUN_MANIFEST_EXECUTION_PLAN,2,run manifest implementation plan,TRUE,FALSE,FALSE,R2 should convert V19.20 contracts into an execution plan before any physical migration
+V19.20-R2_CANONICAL_DATA_LAYER_AND_RUN_MANIFEST_EXECUTION_PLAN,3,artifact ID design,TRUE,FALSE,FALSE,R2 should convert V19.20 contracts into an execution plan before any physical migration
+V19.20-R2_CANONICAL_DATA_LAYER_AND_RUN_MANIFEST_EXECUTION_PLAN,4,input/output hash requirement,TRUE,FALSE,FALSE,R2 should convert V19.20 contracts into an execution plan before any physical migration
+V19.20-R2_CANONICAL_DATA_LAYER_AND_RUN_MANIFEST_EXECUTION_PLAN,5,current alias view rules,TRUE,FALSE,FALSE,R2 should convert V19.20 contracts into an execution plan before any physical migration
+V19.20-R2_CANONICAL_DATA_LAYER_AND_RUN_MANIFEST_EXECUTION_PLAN,6,historical truth source rules,TRUE,FALSE,FALSE,R2 should convert V19.20 contracts into an execution plan before any physical migration
+V19.20-R2_CANONICAL_DATA_LAYER_AND_RUN_MANIFEST_EXECUTION_PLAN,7,factor registry version binding,TRUE,FALSE,FALSE,R2 should convert V19.20 contracts into an execution plan before any physical migration
+V19.20-R2_CANONICAL_DATA_LAYER_AND_RUN_MANIFEST_EXECUTION_PLAN,8,strategy registry version binding,TRUE,FALSE,FALSE,R2 should convert V19.20 contracts into an execution plan before any physical migration
+V19.20-R2_CANONICAL_DATA_LAYER_AND_RUN_MANIFEST_EXECUTION_PLAN,9,formula/weight/source/eligibility version binding,TRUE,FALSE,FALSE,R2 should convert V19.20 contracts into an execution plan before any physical migration
+V19.20-R2_CANONICAL_DATA_LAYER_AND_RUN_MANIFEST_EXECUTION_PLAN,10,no physical migration yet unless separately approved,TRUE,FALSE,FALSE,R2 should convert V19.20 contracts into an execution plan before any physical migration

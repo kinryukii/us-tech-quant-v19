@@ -1,0 +1,6 @@
+﻿rule_id,rule_name,rule_text,mandatory,v19_20_enforced_as
+CURRENT_HISTORICAL_001,CURRENT_ALIAS_NOT_HISTORY,Current snapshot outputs and current aliases cannot be used as historical truth,TRUE,CONTRACT_ONLY
+CURRENT_HISTORICAL_002,POINT_IN_TIME_REQUIRED,"Historical replay requires point-in-time source lineage, score lineage, and as-of cutoffs",TRUE,CONTRACT_ONLY
+CURRENT_HISTORICAL_003,NO_LEAKAGE,"No post-as-of source values, modified timestamps, or current-only views may enter historical evidence",TRUE,CONTRACT_ONLY
+CURRENT_HISTORICAL_004,OUTCOME_REQUIRED,Forward outcomes must be verified separately from factor inputs before any effectiveness audit,TRUE,CONTRACT_ONLY
+CURRENT_HISTORICAL_005,OFFICIAL_DISABLED,"V19.20 creates frameworks only; official backtest, evidence, dynamic weighting, ranking, recommendations, and trading remain disabled",TRUE,CONTRACT_ONLY

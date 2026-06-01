@@ -1,0 +1,2 @@
+﻿current_patch,status,next_internal_step,r6_purpose,v20_started,v19_21_created,official_outputs_created,reason
+V19.20-R5_FACTOR_STRATEGY_EFFECTIVENESS_INPUT_AVAILABILITY_AUDIT,WARN,V19.20-R6_EXPLORATORY_FACTOR_STRATEGY_EFFECTIVENESS_DRY_RUN_DESIGN,"Design a dry-run-only exploratory effectiveness analysis using only R5-eligible inputs, without official backtest claims, factor evidence, or dynamic weighting.",FALSE,FALSE,FALSE,input availability is audited; exploratory dry-run design can be planned next

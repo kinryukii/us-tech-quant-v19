@@ -1,0 +1,7 @@
+step_order,git_or_release_step,command_or_action,execute_now,requires_user_confirmation,reason
+1,inspect_changes,git status --short,FALSE,TRUE,Release/tag actions are guidance only and must not be executed by the seal script.
+2,stage_v19_handoff_artifacts,git add scripts/v19 outputs/v19 README.md,FALSE,TRUE,Release/tag actions are guidance only and must not be executed by the seal script.
+3,commit_seal,"git commit -m ""Seal V19 framework handoff baseline""",FALSE,TRUE,Release/tag actions are guidance only and must not be executed by the seal script.
+4,create_tag,git tag v19-final-seal-framework-handoff,FALSE,TRUE,Release/tag actions are guidance only and must not be executed by the seal script.
+5,push_main,git push origin main,FALSE,TRUE,Release/tag actions are guidance only and must not be executed by the seal script.
+6,push_tag,git push origin v19-final-seal-framework-handoff,FALSE,TRUE,Release/tag actions are guidance only and must not be executed by the seal script.

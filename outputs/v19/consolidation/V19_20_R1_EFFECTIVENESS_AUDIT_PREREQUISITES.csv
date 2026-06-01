@@ -1,0 +1,10 @@
+﻿prerequisite_id,prerequisite,complete_now,official_results_allowed_now,official_performance_claim_allowed_now,official_dynamic_weighting_allowed_now,reason
+EFFECTIVENESS_PREREQ_001,point-in-time eligible inputs identified,FALSE,FALSE,FALSE,FALSE,"effectiveness audit cannot create official results until all input, outcome, sample, and no-leakage checks pass"
+EFFECTIVENESS_PREREQ_002,forward outcome data identified,FALSE,FALSE,FALSE,FALSE,"effectiveness audit cannot create official results until all input, outcome, sample, and no-leakage checks pass"
+EFFECTIVENESS_PREREQ_003,sample size thresholds defined,FALSE,FALSE,FALSE,FALSE,"effectiveness audit cannot create official results until all input, outcome, sample, and no-leakage checks pass"
+EFFECTIVENESS_PREREQ_004,benchmark series QQQ/SPY/VIX availability checked,FALSE,FALSE,FALSE,FALSE,"effectiveness audit cannot create official results until all input, outcome, sample, and no-leakage checks pass"
+EFFECTIVENESS_PREREQ_005,market regime fields availability checked,FALSE,FALSE,FALSE,FALSE,"effectiveness audit cannot create official results until all input, outcome, sample, and no-leakage checks pass"
+EFFECTIVENESS_PREREQ_006,current snapshot leakage blocked,FALSE,FALSE,FALSE,FALSE,"effectiveness audit cannot create official results until all input, outcome, sample, and no-leakage checks pass"
+EFFECTIVENESS_PREREQ_007,exploratory vs official result labels defined,FALSE,FALSE,FALSE,FALSE,"effectiveness audit cannot create official results until all input, outcome, sample, and no-leakage checks pass"
+EFFECTIVENESS_PREREQ_008,official performance claims disabled,TRUE,FALSE,FALSE,FALSE,"effectiveness audit cannot create official results until all input, outcome, sample, and no-leakage checks pass"
+EFFECTIVENESS_PREREQ_009,official dynamic weighting disabled,TRUE,FALSE,FALSE,FALSE,"effectiveness audit cannot create official results until all input, outcome, sample, and no-leakage checks pass"

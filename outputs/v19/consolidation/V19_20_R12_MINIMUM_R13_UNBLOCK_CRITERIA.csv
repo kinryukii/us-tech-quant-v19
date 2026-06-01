@@ -1,0 +1,13 @@
+﻿criterion_id,criterion,required_before_r13,current_status,execution_allowed_now,reason
+R13_CRITERION_001,R12 field mapping accepted,TRUE,RECORDED_FOR_REVIEW,FALSE,R13 may only attempt scaffold-only generation if these criteria are accepted
+R13_CRITERION_002,P0 source categories selected,TRUE,RECORDED_FOR_REVIEW,FALSE,R13 may only attempt scaffold-only generation if these criteria are accepted
+R13_CRITERION_003,direct mapping found for ticker,TRUE,RECORDED_FOR_REVIEW,FALSE,R13 may only attempt scaffold-only generation if these criteria are accepted
+R13_CRITERION_004,direct mapping found for as_of_date or accepted date semantics,TRUE,RECORDED_FOR_REVIEW,FALSE,R13 may only attempt scaffold-only generation if these criteria are accepted
+R13_CRITERION_005,local signal fields selected,TRUE,RECORDED_FOR_REVIEW,FALSE,R13 may only attempt scaffold-only generation if these criteria are accepted
+R13_CRITERION_006,local price fields selected,TRUE,RECORDED_FOR_REVIEW,FALSE,R13 may only attempt scaffold-only generation if these criteria are accepted
+R13_CRITERION_007,benchmark availability status recorded,TRUE,RECORDED_FOR_REVIEW,FALSE,R13 may only attempt scaffold-only generation if these criteria are accepted
+R13_CRITERION_008,run_id/hash binding strategy selected,TRUE,RECORDED_FOR_REVIEW,FALSE,R13 may only attempt scaffold-only generation if these criteria are accepted
+R13_CRITERION_009,version binding strategy selected or marked blocked,TRUE,RECORDED_FOR_REVIEW,FALSE,R13 may only attempt scaffold-only generation if these criteria are accepted
+R13_CRITERION_010,stale/leakage check fields mapped or blocker rows accepted,TRUE,RECORDED_FOR_REVIEW,FALSE,R13 may only attempt scaffold-only generation if these criteria are accepted
+R13_CRITERION_011,all generated rows labelled scaffold-only,TRUE,RECORDED_FOR_REVIEW,FALSE,R13 may only attempt scaffold-only generation if these criteria are accepted
+R13_CRITERION_012,no official-use flags enabled,TRUE,RECORDED_FOR_REVIEW,FALSE,R13 may only attempt scaffold-only generation if these criteria are accepted

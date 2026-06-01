@@ -1,0 +1,2 @@
+recommended_next_step,next_step_type,why,official_use_allowed,performance_claim_allowed,factor_evidence_allowed,dynamic_weighting_allowed,trading_allowed
+V19.20-R17_VERSION_STALE_LEAKAGE_AND_SCAFFOLD_RETRY_GATE,planning,Lineage binding is still blocked for real execution; next step should gate version/stale/leakage readiness.,FALSE,FALSE,FALSE,FALSE,FALSE

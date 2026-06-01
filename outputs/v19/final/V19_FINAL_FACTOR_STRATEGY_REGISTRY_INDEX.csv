@@ -1,0 +1,6 @@
+registry_name,source_output,row_count,framework_ready,evidence_ready,backtest_ready,dynamic_ready,trading_ready,reason
+factor family registry,outputs/v19/consolidation/V19_20_R19_FACTOR_FAMILY_REGISTRY.csv,13,TRUE,FALSE,FALSE,FALSE,FALSE,Registry is sealed as framework-only and not evidence/backtest/dynamic/trading ready.
+strategy family registry,outputs/v19/consolidation/V19_20_R19_STRATEGY_FAMILY_REGISTRY.csv,10,TRUE,FALSE,FALSE,FALSE,FALSE,Registry is sealed as framework-only and not evidence/backtest/dynamic/trading ready.
+ranking component registry,outputs/v19/consolidation/V19_20_R19_RANKING_COMPONENT_REGISTRY.csv,12,TRUE,FALSE,FALSE,FALSE,FALSE,Registry is sealed as framework-only and not evidence/backtest/dynamic/trading ready.
+technical/risk/overlay registry,outputs/v19/consolidation/V19_20_R19_RANKING_COMPONENT_REGISTRY.csv,12,TRUE,FALSE,FALSE,FALSE,FALSE,Registry is sealed as framework-only and not evidence/backtest/dynamic/trading ready.
+entry/exit/position/portfolio framework registry,outputs/v19/consolidation/V19_20_R19_ENTRY_EXIT_POSITION_PORTFOLIO_FRAMEWORK_REGISTRY.csv,5,TRUE,FALSE,FALSE,FALSE,FALSE,Registry is sealed as framework-only and not evidence/backtest/dynamic/trading ready.

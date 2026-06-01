@@ -1,0 +1,19 @@
+missing_input,category,needed_for,reason
+source artifact ID,LINEAGE,ALL,Still unresolved after R17; final blocker register freezes the gap.
+canonical source path,LINEAGE,ALL,Still unresolved after R17; final blocker register freezes the gap.
+source hash,LINEAGE,ALL,Still unresolved after R17; final blocker register freezes the gap.
+input hash,LINEAGE,ALL,Still unresolved after R17; final blocker register freezes the gap.
+source run_id,LINEAGE,ALL,Still unresolved after R17; final blocker register freezes the gap.
+normalization run_id,LINEAGE,ALL,Still unresolved after R17; final blocker register freezes the gap.
+hash/run_id pairing,LINEAGE,ALL,Still unresolved after R17; final blocker register freezes the gap.
+version binding,VERSION,ALL,Still unresolved after R17; final blocker register freezes the gap.
+stale-data required fields,STALE,ALL,Still unresolved after R17; final blocker register freezes the gap.
+leakage-check required fields,LEAKAGE,ALL,Still unresolved after R17; final blocker register freezes the gap.
+as_of_date,FIELDS,ALL,Still unresolved after R17; final blocker register freezes the gap.
+signal_date,FIELDS,ALL,Still unresolved after R17; final blocker register freezes the gap.
+price_date,FIELDS,ALL,Still unresolved after R17; final blocker register freezes the gap.
+benchmark_id,FIELDS,ALL,Still unresolved after R17; final blocker register freezes the gap.
+outcome windows,OUTCOME,ALL,Still unresolved after R17; final blocker register freezes the gap.
+benchmark windows,BENCHMARK,ALL,Still unresolved after R17; final blocker register freezes the gap.
+sample metadata,SAMPLE_METADATA,ALL,Still unresolved after R17; final blocker register freezes the gap.
+formal gate approval,GOVERNANCE,ALL,Still unresolved after R17; final blocker register freezes the gap.

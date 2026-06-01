@@ -1,0 +1,9 @@
+﻿current_reference_family,allowed_daily_use,allowed_report_use,historical_truth_allowed,official_backtest_allowed,factor_evidence_allowed,dynamic_adjustment_allowed,must_link_to_source_artifact_future,must_have_source_hash_future,reason
+current ranked candidates,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,"current aliases are views, not fact sources; current aliases cannot become historical truth"
+current Top20,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,"current aliases are views, not fact sources; current aliases cannot become historical truth"
+current action packet,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,"current aliases are views, not fact sources; current aliases cannot become historical truth"
+current operator report,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,"current aliases are views, not fact sources; current aliases cannot become historical truth"
+current technical report,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,"current aliases are views, not fact sources; current aliases cannot become historical truth"
+current risk report,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,"current aliases are views, not fact sources; current aliases cannot become historical truth"
+current options report,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,"current aliases are views, not fact sources; current aliases cannot become historical truth"
+current V19 consolidation/current reports,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,"current aliases are views, not fact sources; current aliases cannot become historical truth"

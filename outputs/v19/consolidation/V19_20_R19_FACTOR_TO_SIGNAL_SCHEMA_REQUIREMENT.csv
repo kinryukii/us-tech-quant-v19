@@ -1,0 +1,14 @@
+factor_family_id,signal_schema_component,required_fields,normalized_signal_scaffold_available,real_signal_history_available,lineage_blocker_present,outcome_dependency,benchmark_dependency,ready_for_framework_only,ready_for_evidence,reason
+FF01,signal_value,ticker;as_of_date;signal_date;score_value;rank_value;source_hash;run_id,TRUE,FALSE,TRUE,TRUE,TRUE,TRUE,FALSE,Signal schema support is framework-only; real signal history is unavailable.
+FF02,rank_value,ticker;as_of_date;signal_date;score_value;rank_value;source_hash;run_id,TRUE,FALSE,TRUE,TRUE,TRUE,TRUE,FALSE,Signal schema support is framework-only; real signal history is unavailable.
+FF03,factor_score,ticker;as_of_date;signal_date;score_value;rank_value;source_hash;run_id,TRUE,FALSE,TRUE,TRUE,TRUE,TRUE,FALSE,Signal schema support is framework-only; real signal history is unavailable.
+FF04,composite_candidate_score,ticker;as_of_date;signal_date;score_value;rank_value;source_hash;run_id,TRUE,FALSE,TRUE,TRUE,TRUE,TRUE,FALSE,Signal schema support is framework-only; real signal history is unavailable.
+FF05,technical_score,ticker;as_of_date;signal_date;score_value;rank_value;source_hash;run_id,TRUE,FALSE,TRUE,TRUE,TRUE,TRUE,FALSE,Signal schema support is framework-only; real signal history is unavailable.
+FF06,risk_status,ticker;as_of_date;signal_date;score_value;rank_value;source_hash;run_id,TRUE,FALSE,TRUE,TRUE,TRUE,TRUE,FALSE,Signal schema support is framework-only; real signal history is unavailable.
+FF07,event_risk_level,ticker;as_of_date;signal_date;score_value;rank_value;source_hash;run_id,TRUE,FALSE,TRUE,TRUE,TRUE,TRUE,FALSE,Signal schema support is framework-only; real signal history is unavailable.
+FF08,options_risk_level,ticker;as_of_date;signal_date;score_value;rank_value;source_hash;run_id,TRUE,FALSE,TRUE,TRUE,TRUE,TRUE,FALSE,Signal schema support is framework-only; real signal history is unavailable.
+FF09,manual_overlay_flag,ticker;as_of_date;signal_date;score_value;rank_value;source_hash;run_id,TRUE,FALSE,TRUE,TRUE,TRUE,TRUE,FALSE,Signal schema support is framework-only; real signal history is unavailable.
+FF10,liquidity_context,ticker;as_of_date;signal_date;score_value;rank_value;source_hash;run_id,TRUE,FALSE,TRUE,TRUE,TRUE,TRUE,FALSE,Signal schema support is framework-only; real signal history is unavailable.
+FF11,volatility_context,ticker;as_of_date;signal_date;score_value;rank_value;source_hash;run_id,TRUE,FALSE,TRUE,TRUE,TRUE,TRUE,FALSE,Signal schema support is framework-only; real signal history is unavailable.
+FF12,fundamental_context,ticker;as_of_date;signal_date;score_value;rank_value;source_hash;run_id,TRUE,FALSE,TRUE,TRUE,TRUE,TRUE,FALSE,Signal schema support is framework-only; real signal history is unavailable.
+FF13,composite_score,ticker;as_of_date;signal_date;score_value;rank_value;source_hash;run_id,TRUE,FALSE,TRUE,TRUE,TRUE,TRUE,FALSE,Signal schema support is framework-only; real signal history is unavailable.

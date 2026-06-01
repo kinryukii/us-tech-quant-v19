@@ -1,0 +1,14 @@
+canonical_output,output_layer,source_checkpoint,recommended_retention_status,used_for_v20_handoff,official_use_allowed,reason
+V19_FINAL_READ_FIRST.txt,ops,V19_FINAL_HANDOFF_AND_SEAL,RETAIN,TRUE,FALSE,Canonical V19 handoff artifact; retain for V20 transition and archival reference.
+V19_FINAL_HANDOFF_AND_SEAL_REPORT.md,read_center,V19_FINAL_HANDOFF_AND_SEAL,RETAIN,TRUE,FALSE,Canonical V19 handoff artifact; retain for V20 transition and archival reference.
+V19_CURRENT_FINAL_HANDOFF_AND_SEAL.md,read_center,V19_FINAL_HANDOFF_AND_SEAL,RETAIN,TRUE,FALSE,Canonical V19 handoff artifact; retain for V20 transition and archival reference.
+V19_FINAL_FRAMEWORK_CAPABILITY_MANIFEST.csv,final,V19_FINAL_HANDOFF_AND_SEAL,RETAIN,TRUE,FALSE,Canonical V19 handoff artifact; retain for V20 transition and archival reference.
+V19_FINAL_LINEAGE_BLOCKER_REGISTER.csv,final,V19_FINAL_HANDOFF_AND_SEAL,RETAIN,TRUE,FALSE,Canonical V19 handoff artifact; retain for V20 transition and archival reference.
+V19_FINAL_NORMALIZED_DATA_BLOCKER_REGISTER.csv,final,V19_FINAL_HANDOFF_AND_SEAL,RETAIN,TRUE,FALSE,Canonical V19 handoff artifact; retain for V20 transition and archival reference.
+V19_FINAL_FACTOR_STRATEGY_REGISTRY_INDEX.csv,final,V19_FINAL_HANDOFF_AND_SEAL,RETAIN,TRUE,FALSE,Canonical V19 handoff artifact; retain for V20 transition and archival reference.
+V19_FINAL_BACKTEST_OUTCOME_FRAMEWORK_INDEX.csv,final,V19_FINAL_HANDOFF_AND_SEAL,RETAIN,TRUE,FALSE,Canonical V19 handoff artifact; retain for V20 transition and archival reference.
+V19_FINAL_DYNAMIC_WEIGHTING_GATE_INDEX.csv,final,V19_FINAL_HANDOFF_AND_SEAL,RETAIN,TRUE,FALSE,Canonical V19 handoff artifact; retain for V20 transition and archival reference.
+V19_FINAL_V20_HANDOFF_REQUIREMENTS.csv,final,V19_FINAL_HANDOFF_AND_SEAL,RETAIN,TRUE,FALSE,Canonical V19 handoff artifact; retain for V20 transition and archival reference.
+V19_FINAL_REPOSITORY_CLEANUP_PRUNE_PLAN.csv,final,V19_FINAL_HANDOFF_AND_SEAL,RETAIN,TRUE,FALSE,Canonical V19 handoff artifact; retain for V20 transition and archival reference.
+V19_FINAL_GITHUB_TAG_AND_RELEASE_PLAN.csv,final,V19_FINAL_HANDOFF_AND_SEAL,RETAIN,TRUE,FALSE,Canonical V19 handoff artifact; retain for V20 transition and archival reference.
+V19_FINAL_README_UPDATE_GUIDE.csv,final,V19_FINAL_HANDOFF_AND_SEAL,RETAIN,TRUE,FALSE,Canonical V19 handoff artifact; retain for V20 transition and archival reference.

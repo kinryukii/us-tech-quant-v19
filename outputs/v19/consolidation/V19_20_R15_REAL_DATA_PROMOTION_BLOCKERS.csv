@@ -1,0 +1,11 @@
+﻿blocker_id,blocker,active,official_use_allowed,reason
+REAL_DATA_PROMOTION_BLOCKER_001,R15 retry dry-run-only boundary,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+REAL_DATA_PROMOTION_BLOCKER_002,no source mutation,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+REAL_DATA_PROMOTION_BLOCKER_003,no certified PIT lineage,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+REAL_DATA_PROMOTION_BLOCKER_004,no source hash computation,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+REAL_DATA_PROMOTION_BLOCKER_005,no certified run_id binding,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+REAL_DATA_PROMOTION_BLOCKER_006,no official version binding,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+REAL_DATA_PROMOTION_BLOCKER_007,no real stale/leakage execution,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+REAL_DATA_PROMOTION_BLOCKER_008,no real outcome table,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+REAL_DATA_PROMOTION_BLOCKER_009,no real benchmark history,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+REAL_DATA_PROMOTION_BLOCKER_010,no formal gate review,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review

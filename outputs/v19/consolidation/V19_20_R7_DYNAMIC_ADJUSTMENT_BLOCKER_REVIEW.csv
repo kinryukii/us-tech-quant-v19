@@ -1,0 +1,11 @@
+﻿blocker_id,blocker,active,official_use_allowed,reason
+DYNAMIC_BLOCKER_001,official dynamic weighting disabled,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+DYNAMIC_BLOCKER_002,no official factor evidence,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+DYNAMIC_BLOCKER_003,no official backtest,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+DYNAMIC_BLOCKER_004,insufficient sample metadata,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+DYNAMIC_BLOCKER_005,insufficient benchmark metadata,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+DYNAMIC_BLOCKER_006,insufficient PIT certification,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+DYNAMIC_BLOCKER_007,insufficient guardrail review,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+DYNAMIC_BLOCKER_008,shadow-only status,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+DYNAMIC_BLOCKER_009,no formal promotion review,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+DYNAMIC_BLOCKER_010,official weight changes disabled,TRUE,FALSE,R7 boundary and missing certified inputs block official use

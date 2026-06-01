@@ -1,0 +1,15 @@
+﻿binding_requirement,required_for_signal,required_for_outcome,required_for_benchmark,required_for_regime,blocks_exploratory_if_missing,blocks_official_if_missing,blocks_dynamic_if_missing,validation_rule
+as_of_date,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,must be present or explicitly blocked before future real row generation
+signal_date,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,must be present or explicitly blocked before future real row generation
+run_id,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,must be present or explicitly blocked before future real row generation
+source_artifact_path,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,must be present or explicitly blocked before future real row generation
+source_artifact_hash,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,must be present or explicitly blocked before future real row generation
+input_hash,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,must be present or explicitly blocked before future real row generation
+output_hash,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,must be present or explicitly blocked before future real row generation
+price_source_hash,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,must be present or explicitly blocked before future real row generation
+benchmark_source_hash,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,must be present or explicitly blocked before future real row generation
+signal_artifact_hash,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,must be present or explicitly blocked before future real row generation
+no_current_snapshot_leakage,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,must be present or explicitly blocked before future real row generation
+no_post_as_of_usage,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,must be present or explicitly blocked before future real row generation
+historical_truth_certification_status,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,must be present or explicitly blocked before future real row generation
+point_in_time_certification_status,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,must be present or explicitly blocked before future real row generation

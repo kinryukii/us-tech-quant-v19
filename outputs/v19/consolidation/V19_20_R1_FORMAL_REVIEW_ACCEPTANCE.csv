@@ -1,0 +1,2 @@
+﻿reviewed_stage,formal_review_verdict,blocking_findings_count,patch_required,v20_started,accepted_as_foundation,accepted_status,reason
+V19.20_ENGINEERING_CONSOLIDATION_FACTOR_STRATEGY_EFFECTIVENESS,WARN_ACCEPTED_NO_PATCH_NEEDED,0,FALSE,FALSE,TRUE,ACCEPTED_FOR_CONTINUED_V19_INTERNAL_EXECUTION_PLANNING,formal gate review accepted V19.20 with no blocking findings and no patch required; R1 preserves conservative boundaries

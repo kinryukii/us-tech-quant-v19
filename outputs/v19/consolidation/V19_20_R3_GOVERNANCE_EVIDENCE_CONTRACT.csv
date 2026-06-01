@@ -1,0 +1,10 @@
+﻿governance_family,governance_use_allowed,supports_safety_boundary,supports_v20_gate,supports_cleanup_review,supports_backtest_blocker,supports_dynamic_weighting_blocker,is_performance_evidence,reason
+READ_FIRST files,TRUE,TRUE,TRUE,FALSE,TRUE,TRUE,FALSE,governance evidence documents controls and blockers; governance evidence is not performance evidence
+formal review reports,TRUE,TRUE,TRUE,FALSE,TRUE,TRUE,FALSE,governance evidence documents controls and blockers; governance evidence is not performance evidence
+protected baseline checks,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,governance evidence documents controls and blockers; governance evidence is not performance evidence
+V19 point-in-time contracts,TRUE,TRUE,TRUE,FALSE,TRUE,TRUE,FALSE,governance evidence documents controls and blockers; governance evidence is not performance evidence
+V19 lineage audits,TRUE,TRUE,TRUE,FALSE,TRUE,TRUE,FALSE,governance evidence documents controls and blockers; governance evidence is not performance evidence
+V19 blocked-readiness outputs,TRUE,TRUE,TRUE,FALSE,TRUE,TRUE,FALSE,governance evidence documents controls and blockers; governance evidence is not performance evidence
+V19 current/historical separation rules,TRUE,TRUE,TRUE,FALSE,TRUE,TRUE,FALSE,governance evidence documents controls and blockers; governance evidence is not performance evidence
+V19 dynamic weighting guardrails,TRUE,TRUE,TRUE,FALSE,TRUE,TRUE,FALSE,governance evidence documents controls and blockers; governance evidence is not performance evidence
+V19 cleanup manifests,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,governance evidence documents controls and blockers; governance evidence is not performance evidence

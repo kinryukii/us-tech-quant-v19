@@ -1,0 +1,14 @@
+﻿interpretation_type,interpretation_rule,allowed,official_use_allowed,reason
+ALLOWED_SHADOW_INTERPRETATION,identify candidate factors for more data collection,TRUE,FALSE,shadow-only planning interpretation
+ALLOWED_SHADOW_INTERPRETATION,identify strategy signals needing more samples,TRUE,FALSE,shadow-only planning interpretation
+ALLOWED_SHADOW_INTERPRETATION,identify possible shadow test candidates,TRUE,FALSE,shadow-only planning interpretation
+ALLOWED_SHADOW_INTERPRETATION,identify blocked factors,TRUE,FALSE,shadow-only planning interpretation
+ALLOWED_SHADOW_INTERPRETATION,identify missing data priorities,TRUE,FALSE,shadow-only planning interpretation
+ALLOWED_SHADOW_INTERPRETATION,compare exploratory directional patterns only when labels are clear,TRUE,FALSE,shadow-only planning interpretation
+BLOCKED_OFFICIAL_INTERPRETATION,official ranking change,FALSE,FALSE,official usage is blocked in R6
+BLOCKED_OFFICIAL_INTERPRETATION,official weight change,FALSE,FALSE,official usage is blocked in R6
+BLOCKED_OFFICIAL_INTERPRETATION,official dynamic weighting,FALSE,FALSE,official usage is blocked in R6
+BLOCKED_OFFICIAL_INTERPRETATION,official buy/sell recommendation,FALSE,FALSE,official usage is blocked in R6
+BLOCKED_OFFICIAL_INTERPRETATION,trading,FALSE,FALSE,official usage is blocked in R6
+BLOCKED_OFFICIAL_INTERPRETATION,performance claim,FALSE,FALSE,official usage is blocked in R6
+BLOCKED_OFFICIAL_INTERPRETATION,production backtest,FALSE,FALSE,official usage is blocked in R6

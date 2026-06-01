@@ -1,0 +1,2 @@
+﻿current_patch,status,next_internal_step,r9_purpose,v20_started,v19_21_created,external_data_downloaded,outcome_table_created,official_outputs_created,reason
+V19.20-R8_EFFECTIVENESS_INPUT_BACKLOG_AND_DATA_COLLECTION_PLAN,WARN,V19.20-R9_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_PLAN,"Design the future signal/outcome/benchmark scaffold needed to unblock exploratory computation, without downloading data, creating official results, or enabling dynamic weighting.",FALSE,FALSE,FALSE,FALSE,FALSE,R8 backlog is defined; scaffold planning should be next

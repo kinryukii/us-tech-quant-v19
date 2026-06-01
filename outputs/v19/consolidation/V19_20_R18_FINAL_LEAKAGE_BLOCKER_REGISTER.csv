@@ -1,0 +1,11 @@
+rule_name,required_fields,rule_plan_available,required_fields_present,rule_executed_now,blocks_scaffold_retry,blocks_real_data_generation,blocks_official_use,reason
+current alias used as source,source_path;current_snapshot_used,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Leakage rules were reviewed previously but not executed.
+current snapshot field used for historical signal,current_snapshot_used;as_of_date,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Leakage rules were reviewed previously but not executed.
+signal date after outcome start,signal_date;outcome_start,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Leakage rules were reviewed previously but not executed.
+signal date after benchmark start,signal_date;benchmark_start,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Leakage rules were reviewed previously but not executed.
+post-as-of price used in signal,as_of_date;price_date,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Leakage rules were reviewed previously but not executed.
+post-as-of benchmark data used in signal,as_of_date;benchmark_date,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Leakage rules were reviewed previously but not executed.
+post-as-of event/regime data used in signal,as_of_date;event_date,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Leakage rules were reviewed previously but not executed.
+formula/weight version after as_of_date,as_of_date;formula_version,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Leakage rules were reviewed previously but not executed.
+source artifact modified after as_of_date without timestamp certification,source_artifact_ts;as_of_date,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Leakage rules were reviewed previously but not executed.
+manual override after as_of_date,as_of_date;manual_override,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,Leakage rules were reviewed previously but not executed.

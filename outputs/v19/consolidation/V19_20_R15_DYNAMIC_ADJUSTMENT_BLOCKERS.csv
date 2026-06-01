@@ -1,0 +1,9 @@
+﻿blocker_id,blocker,active,official_use_allowed,reason
+DYNAMIC_BLOCKER_001,no official backtest,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+DYNAMIC_BLOCKER_002,no factor evidence,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+DYNAMIC_BLOCKER_003,no certified outcome table,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+DYNAMIC_BLOCKER_004,no sample quality,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+DYNAMIC_BLOCKER_005,no shadow review output,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+DYNAMIC_BLOCKER_006,no promotion gate,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+DYNAMIC_BLOCKER_007,official weight change disabled,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review
+DYNAMIC_BLOCKER_008,scaffold rows are not dynamic-weight inputs,TRUE,FALSE,R15 retry remains scaffold-only/blocker-review

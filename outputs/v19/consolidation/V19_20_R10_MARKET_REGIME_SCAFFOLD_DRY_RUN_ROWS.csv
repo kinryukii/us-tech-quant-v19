@@ -1,0 +1,2 @@
+﻿scaffold_row_id,scaffold_type,source_candidate_path,entity_type,entity_id,ticker,as_of_date,run_id,source_hash,scaffold_status,blocker_reason,SCAFFOLD_ONLY,NOT_HISTORICAL_TRUTH,NOT_OFFICIAL_BACKTEST,NOT_FACTOR_EVIDENCE,NOT_DYNAMIC_WEIGHTING_INPUT,NOT_TRADING_SIGNAL,OFFICIAL_USE_ALLOWED
+MARKET_REGIME_SCAFFOLD_BLOCKER,MARKET_REGIME_SCAFFOLD,,,,,,,,BLOCKED_NO_SAFE_LOCAL_INPUT_LINKAGE,safe local regime linkage unavailable,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE

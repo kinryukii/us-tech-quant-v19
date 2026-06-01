@@ -1,0 +1,8 @@
+﻿check_id,check_status,observed,planning_design_only,physical_migration_executed,v20_started,reason
+V19_20_EXISTS,PASS,TRUE,TRUE,FALSE,FALSE,V19.20 baseline READ_FIRST exists
+V19_20_R1_EXISTS,PASS,TRUE,TRUE,FALSE,FALSE,V19.20-R1 READ_FIRST exists
+R1_SELECTED_R2,PASS,TRUE,TRUE,FALSE,FALSE,R1 selected R2 canonical data layer/run manifest plan
+V20_NOT_STARTED,PASS,TRUE,TRUE,FALSE,FALSE,R1 and R2 preserve no V20 start
+V19_CONTINUES,PASS,TRUE,TRUE,FALSE,FALSE,V19 remains active
+R2_PLANNING_DESIGN_ONLY,PASS,TRUE,TRUE,FALSE,FALSE,R2 creates plan artifacts only
+INPUT_REFERENCE_SUMMARY,PASS,OK=14;MISSING=0,TRUE,FALSE,FALSE,missing inputs are recorded but not fatal in R2

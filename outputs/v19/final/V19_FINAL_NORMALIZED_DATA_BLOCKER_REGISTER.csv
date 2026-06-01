@@ -1,0 +1,8 @@
+normalized_layer,current_status,missing_requirements,real_table_created_now,historical_truth_created_now,official_use_allowed,v20_action_required,reason
+signal history,BLOCKED,real signal history; lineage certification; source/input hash certification,FALSE,FALSE,FALSE,resolve_lineage_and_framework_gates,No real normalized data can be created in the final handoff checkpoint.
+outcome table,BLOCKED,real outcome table; forward-return framework; sample quality certification,FALSE,FALSE,FALSE,resolve_lineage_and_framework_gates,No real normalized data can be created in the final handoff checkpoint.
+benchmark history,BLOCKED,benchmark history; benchmark-relative outcomes; price alignment,FALSE,FALSE,FALSE,resolve_lineage_and_framework_gates,No real normalized data can be created in the final handoff checkpoint.
+market-regime history,BLOCKED,market-regime history; regime definitions; regime certification,FALSE,FALSE,FALSE,resolve_lineage_and_framework_gates,No real normalized data can be created in the final handoff checkpoint.
+sample metadata,BLOCKED,sample metadata; universe policy; missing data policy; survivorship policy,FALSE,FALSE,FALSE,resolve_lineage_and_framework_gates,No real normalized data can be created in the final handoff checkpoint.
+lineage certification,BLOCKED,source artifact/path/hash/run_id/version binding,FALSE,FALSE,FALSE,resolve_lineage_and_framework_gates,No real normalized data can be created in the final handoff checkpoint.
+stale/leakage execution,BLOCKED,stale-data checks; leakage checks; date alignment,FALSE,FALSE,FALSE,resolve_lineage_and_framework_gates,No real normalized data can be created in the final handoff checkpoint.

@@ -1,0 +1,2 @@
+﻿current_patch,status,rebuild_plan_ready,rebuild_execution_ready,recompute_execution_ready,recommended_next_patch,rationale,notes
+V19.11,WARN,TRUE,FALSE,FALSE,V19.12_FACTOR_SOURCE_HISTORY_REBUILD_PLAN_OR_MINIMAL_REBUILD,missing historical inputs identified; staged rebuild required before recompute,

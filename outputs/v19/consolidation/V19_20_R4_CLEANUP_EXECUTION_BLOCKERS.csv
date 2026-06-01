@@ -1,0 +1,11 @@
+﻿blocker_id,blocker,blocks_cleanup_execution,active_in_r4,reason
+CLEANUP_BLOCKER_001,protected manifest not reviewed,TRUE,TRUE,cleanup execution is blocked until this condition is resolved in a later approved stage
+CLEANUP_BLOCKER_002,R3 usage contracts not reviewed,TRUE,TRUE,cleanup execution is blocked until this condition is resolved in a later approved stage
+CLEANUP_BLOCKER_003,current aliases not source-linked,TRUE,TRUE,cleanup execution is blocked until this condition is resolved in a later approved stage
+CLEANUP_BLOCKER_004,rollback plan missing,TRUE,TRUE,cleanup execution is blocked until this condition is resolved in a later approved stage
+CLEANUP_BLOCKER_005,human approval missing,TRUE,TRUE,cleanup execution is blocked until this condition is resolved in a later approved stage
+CLEANUP_BLOCKER_006,exact file list not frozen,TRUE,TRUE,cleanup execution is blocked until this condition is resolved in a later approved stage
+CLEANUP_BLOCKER_007,git state not reviewed,TRUE,TRUE,cleanup execution is blocked until this condition is resolved in a later approved stage
+CLEANUP_BLOCKER_008,protected hash check missing,TRUE,TRUE,cleanup execution is blocked until this condition is resolved in a later approved stage
+CLEANUP_BLOCKER_009,accepted review artifacts included,TRUE,TRUE,cleanup execution is blocked until this condition is resolved in a later approved stage
+CLEANUP_BLOCKER_010,delete/move/archive flags not explicitly enabled in a future approved execution stage,TRUE,TRUE,cleanup execution is blocked until this condition is resolved in a later approved stage

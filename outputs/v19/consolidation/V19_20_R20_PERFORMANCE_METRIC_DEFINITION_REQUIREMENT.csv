@@ -1,0 +1,16 @@
+metric_id,metric_name,metric_category,required_inputs,requires_return_series,requires_benchmark_series,requires_position_series,requires_transaction_cost_policy,metric_calculated_now,ready_for_framework_only,ready_for_execution,reason
+M01,CAGR,return,return_series;benchmark_series;position_series;transaction_cost_policy,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Metric definition only; no calculations are performed.
+M02,TOTAL_RETURN,return,return_series;benchmark_series;position_series;transaction_cost_policy,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Metric definition only; no calculations are performed.
+M03,ANNUALIZED_RETURN,return,return_series;benchmark_series;position_series;transaction_cost_policy,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Metric definition only; no calculations are performed.
+M04,VOLATILITY,risk,return_series;benchmark_series;position_series;transaction_cost_policy,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Metric definition only; no calculations are performed.
+M05,SHARPE,risk_adjusted,return_series;benchmark_series;position_series;transaction_cost_policy,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Metric definition only; no calculations are performed.
+M06,SORTINO,risk_adjusted,return_series;benchmark_series;position_series;transaction_cost_policy,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Metric definition only; no calculations are performed.
+M07,MAX_DRAWDOWN,drawdown,return_series;benchmark_series;position_series;transaction_cost_policy,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Metric definition only; no calculations are performed.
+M08,HIT_RATE,hit,return_series;benchmark_series;position_series;transaction_cost_policy,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Metric definition only; no calculations are performed.
+M09,WIN_LOSS_RATIO,hit,return_series;benchmark_series;position_series;transaction_cost_policy,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Metric definition only; no calculations are performed.
+M10,INFORMATION_RATIO,risk_adjusted,return_series;benchmark_series;position_series;transaction_cost_policy,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Metric definition only; no calculations are performed.
+M11,ALPHA,attribution,return_series;benchmark_series;position_series;transaction_cost_policy,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Metric definition only; no calculations are performed.
+M12,BETA,attribution,return_series;benchmark_series;position_series;transaction_cost_policy,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Metric definition only; no calculations are performed.
+M13,TURNOVER,efficiency,return_series;benchmark_series;position_series;transaction_cost_policy,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Metric definition only; no calculations are performed.
+M14,CALMAR,risk_adjusted,return_series;benchmark_series;position_series;transaction_cost_policy,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Metric definition only; no calculations are performed.
+M15,EXPOSURE,exposure,return_series;benchmark_series;position_series;transaction_cost_policy,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Metric definition only; no calculations are performed.

@@ -1,0 +1,11 @@
+﻿blocker_id,blocker,blocks_dynamic_adjustment,official_dynamic_ready,active_in_r8
+DYNAMIC_BLOCKER_001,no official backtest,TRUE,FALSE,TRUE
+DYNAMIC_BLOCKER_002,no official factor evidence,TRUE,FALSE,TRUE
+DYNAMIC_BLOCKER_003,no certified outcome linkage,TRUE,FALSE,TRUE
+DYNAMIC_BLOCKER_004,no sample metadata,TRUE,FALSE,TRUE
+DYNAMIC_BLOCKER_005,no benchmark normalization,TRUE,FALSE,TRUE
+DYNAMIC_BLOCKER_006,no PIT certification,TRUE,FALSE,TRUE
+DYNAMIC_BLOCKER_007,no shadow review results,TRUE,FALSE,TRUE
+DYNAMIC_BLOCKER_008,no promotion criteria applied,TRUE,FALSE,TRUE
+DYNAMIC_BLOCKER_009,official weight changes disabled,TRUE,FALSE,TRUE
+DYNAMIC_BLOCKER_010,no formal gate approval,TRUE,FALSE,TRUE

@@ -1,0 +1,13 @@
+﻿blocker_id,blocker,active,official_use_allowed,reason
+CLAIM_BLOCKER_001,PIT not certified,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+CLAIM_BLOCKER_002,sample size insufficient,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+CLAIM_BLOCKER_003,benchmark missing,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+CLAIM_BLOCKER_004,market regime missing,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+CLAIM_BLOCKER_005,source hash missing,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+CLAIM_BLOCKER_006,run_id missing,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+CLAIM_BLOCKER_007,as_of_date missing,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+CLAIM_BLOCKER_008,formula/weight version missing,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+CLAIM_BLOCKER_009,factor registry version missing,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+CLAIM_BLOCKER_010,current snapshot leakage possible,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+CLAIM_BLOCKER_011,exploratory label required,TRUE,FALSE,R7 boundary and missing certified inputs block official use
+CLAIM_BLOCKER_012,R7 boundary prohibits official claims,TRUE,FALSE,R7 boundary and missing certified inputs block official use

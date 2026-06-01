@@ -1,0 +1,14 @@
+﻿action_id,blocked_action,blocked_now,reason,required_future_approval,earliest_possible_future_stage
+BLOCKED_COLLECTION_001,external downloads,TRUE,R11 is backlog/planning-only,formal V19 gate and explicit execution approval,AFTER_R12_AND_FORMAL_GATE
+BLOCKED_COLLECTION_002,API calls,TRUE,R11 is backlog/planning-only,formal V19 gate and explicit execution approval,AFTER_R12_AND_FORMAL_GATE
+BLOCKED_COLLECTION_003,creating benchmark history,TRUE,R11 is backlog/planning-only,formal V19 gate and explicit execution approval,AFTER_R12_AND_FORMAL_GATE
+BLOCKED_COLLECTION_004,creating outcome tables,TRUE,R11 is backlog/planning-only,formal V19 gate and explicit execution approval,AFTER_R12_AND_FORMAL_GATE
+BLOCKED_COLLECTION_005,calculating forward returns,TRUE,R11 is backlog/planning-only,formal V19 gate and explicit execution approval,AFTER_R12_AND_FORMAL_GATE
+BLOCKED_COLLECTION_006,deriving missing historical fields as truth,TRUE,R11 is backlog/planning-only,formal V19 gate and explicit execution approval,AFTER_R12_AND_FORMAL_GATE
+BLOCKED_COLLECTION_007,mutating source files,TRUE,R11 is backlog/planning-only,formal V19 gate and explicit execution approval,AFTER_R12_AND_FORMAL_GATE
+BLOCKED_COLLECTION_008,moving/deleting files,TRUE,R11 is backlog/planning-only,formal V19 gate and explicit execution approval,AFTER_R12_AND_FORMAL_GATE
+BLOCKED_COLLECTION_009,production migration,TRUE,R11 is backlog/planning-only,formal V19 gate and explicit execution approval,AFTER_R12_AND_FORMAL_GATE
+BLOCKED_COLLECTION_010,official backtest,TRUE,R11 is backlog/planning-only,formal V19 gate and explicit execution approval,AFTER_R12_AND_FORMAL_GATE
+BLOCKED_COLLECTION_011,factor evidence,TRUE,R11 is backlog/planning-only,formal V19 gate and explicit execution approval,AFTER_R12_AND_FORMAL_GATE
+BLOCKED_COLLECTION_012,dynamic weighting,TRUE,R11 is backlog/planning-only,formal V19 gate and explicit execution approval,AFTER_R12_AND_FORMAL_GATE
+BLOCKED_COLLECTION_013,trading,TRUE,R11 is backlog/planning-only,formal V19 gate and explicit execution approval,AFTER_R12_AND_FORMAL_GATE

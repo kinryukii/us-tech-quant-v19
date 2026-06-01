@@ -1,0 +1,12 @@
+﻿guardrail_id,guardrail,mandatory,r5_status
+EFFECTIVENESS_GUARDRAIL_001,R5 does not produce official backtest,TRUE,ACTIVE
+EFFECTIVENESS_GUARDRAIL_002,R5 does not produce performance claims,TRUE,ACTIVE
+EFFECTIVENESS_GUARDRAIL_003,R5 does not produce factor evidence,TRUE,ACTIVE
+EFFECTIVENESS_GUARDRAIL_004,R5 does not enable dynamic weighting,TRUE,ACTIVE
+EFFECTIVENESS_GUARDRAIL_005,exploratory results must be labelled exploratory,TRUE,ACTIVE
+EFFECTIVENESS_GUARDRAIL_006,current snapshot rows cannot be used as historical truth,TRUE,ACTIVE
+EFFECTIVENESS_GUARDRAIL_007,missing benchmark blocks official result,TRUE,ACTIVE
+EFFECTIVENESS_GUARDRAIL_008,missing PIT certification blocks official result,TRUE,ACTIVE
+EFFECTIVENESS_GUARDRAIL_009,insufficient samples block promotion,TRUE,ACTIVE
+EFFECTIVENESS_GUARDRAIL_010,shadow dynamic adjustment requires separate future dry run,TRUE,ACTIVE
+EFFECTIVENESS_GUARDRAIL_011,official weight changes require later formal promotion review,TRUE,ACTIVE

@@ -1,0 +1,14 @@
+factor_family_id,dynamic_weighting_dependency,requires_factor_evidence,requires_official_backtest,requires_sample_quality_gate,requires_shadow_review,requires_promotion_gate,dynamic_weighting_input_created_now,official_dynamic_weighting_allowed_now,reason
+FF01,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked and is not an input to R20.
+FF02,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked and is not an input to R20.
+FF03,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked and is not an input to R20.
+FF04,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked and is not an input to R20.
+FF05,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked and is not an input to R20.
+FF06,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked and is not an input to R20.
+FF07,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked and is not an input to R20.
+FF08,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked and is not an input to R20.
+FF09,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked and is not an input to R20.
+FF10,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked and is not an input to R20.
+FF11,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked and is not an input to R20.
+FF12,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked and is not an input to R20.
+FF13,factor_evidence;official_backtest;sample_quality_gate;shadow_review;promotion_gate,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,Dynamic weighting remains blocked and is not an input to R20.

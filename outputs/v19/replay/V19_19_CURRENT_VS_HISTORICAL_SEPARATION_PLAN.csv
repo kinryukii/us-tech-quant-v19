@@ -1,0 +1,9 @@
+﻿rule_id,separation_rule,current_artifact_treatment,historical_artifact_requirement,reason,execution_allowed_in_v19_19
+SEP_001,current aliases are baseline/reference only,current_snapshot,historical_as_of,current aliases cannot be promoted to history,FALSE
+SEP_002,current ranked/top20 are not historical truth,current_snapshot,ranked_history,ranked/top20 history requires as-of proof,FALSE
+SEP_003,current source registry is not source quality history,current_registry,source_quality_history,registry lacks historical effective dates,FALSE
+SEP_004,current formula/code references are not historical formula lineage,current_code,formula_weight_version_lineage,code-only references lack effective-date proof,FALSE
+SEP_005,price history alone cannot reconstruct ranked/top20/eligibility,price_history,ranked_top20_eligibility,price-only reconstruction is blocked,FALSE
+SEP_006,report-only references require manual review,report_only,validated_source,reports are not promoted without lineage proof,FALSE
+SEP_007,future historical artifacts must include as_of/effective-date proof,future_historical,validated_history,as-of/effective-date proof is mandatory,FALSE
+SEP_008,future V20 ingestion must label current_snapshot vs historical_as_of,future_ingestion,historical_contract,explicit labels prevent leakage,FALSE

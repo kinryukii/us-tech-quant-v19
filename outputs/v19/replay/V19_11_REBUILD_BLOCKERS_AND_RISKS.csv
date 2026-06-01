@@ -1,0 +1,13 @@
+﻿risk_id,risk_or_blocker,severity,blocks_recompute_execution,required_mitigation,notes
+RSK_001,CURRENT_ALIASES_REFERENCE_ONLY,HIGH,TRUE,address in staged rebuild plan before any recompute execution,
+RSK_002,MISSING_HISTORICAL_SCORE_COMPONENT_HISTORY,HIGH,TRUE,address in staged rebuild plan before any recompute execution,
+RSK_003,MISSING_OR_UNSAFE_FACTOR_SOURCE_HISTORY,HIGH,TRUE,address in staged rebuild plan before any recompute execution,
+RSK_004,MISSING_OR_PARTIAL_SOURCE_QUALITY_FRESHNESS_HISTORY,HIGH,TRUE,address in staged rebuild plan before any recompute execution,
+RSK_005,MISSING_FORMULA_WEIGHT_VERSION_LINEAGE,HIGH,TRUE,address in staged rebuild plan before any recompute execution,
+RSK_006,MISSING_EXCLUSION_ELIGIBILITY_LINEAGE,HIGH,TRUE,address in staged rebuild plan before any recompute execution,
+RSK_007,PRICE_ONLY_RECONSTRUCTION_BLOCKED,HIGH,TRUE,address in staged rebuild plan before any recompute execution,
+RSK_008,FACTOR_EVIDENCE_DISABLED,HIGH,TRUE,address in staged rebuild plan before any recompute execution,
+RSK_009,FORWARD_RETURNS_DISABLED,HIGH,TRUE,address in staged rebuild plan before any recompute execution,
+RSK_010,DYNAMIC_WEIGHTS_DISABLED,HIGH,TRUE,address in staged rebuild plan before any recompute execution,
+RSK_011,SIMULATED_BUY_SELL_DISABLED,HIGH,TRUE,address in staged rebuild plan before any recompute execution,
+RSK_012,BROKER_ORDER_TRADING_DISABLED,HIGH,TRUE,address in staged rebuild plan before any recompute execution,

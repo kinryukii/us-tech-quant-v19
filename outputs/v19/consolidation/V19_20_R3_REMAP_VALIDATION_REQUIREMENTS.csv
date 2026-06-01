@@ -1,0 +1,14 @@
+﻿validation_id,validation_check,required,r3_status,blocks_future_remap_if_failed
+REMAP_VALIDATION_001,source file exists,TRUE,CONTRACT_ONLY,TRUE
+REMAP_VALIDATION_002,source hash computed,TRUE,CONTRACT_ONLY,TRUE
+REMAP_VALIDATION_003,protected baseline not mutated,TRUE,CONTRACT_ONLY,TRUE
+REMAP_VALIDATION_004,current alias not treated as fact source,TRUE,CONTRACT_ONLY,TRUE
+REMAP_VALIDATION_005,as_of_date present when historical role requested,TRUE,CONTRACT_ONLY,TRUE
+REMAP_VALIDATION_006,run_id present,TRUE,CONTRACT_ONLY,TRUE
+REMAP_VALIDATION_007,version lineage present when ranking/score role requested,TRUE,CONTRACT_ONLY,TRUE
+REMAP_VALIDATION_008,point-in-time certification present when historical/backtest role requested,TRUE,CONTRACT_ONLY,TRUE
+REMAP_VALIDATION_009,no post-as-of leakage,TRUE,CONTRACT_ONLY,TRUE
+REMAP_VALIDATION_010,output contract row created,TRUE,CONTRACT_ONLY,TRUE
+REMAP_VALIDATION_011,no physical migration in R3,TRUE,CONTRACT_ONLY,TRUE
+REMAP_VALIDATION_012,no recomputation in R3,TRUE,CONTRACT_ONLY,TRUE
+REMAP_VALIDATION_013,no official performance output in R3,TRUE,CONTRACT_ONLY,TRUE

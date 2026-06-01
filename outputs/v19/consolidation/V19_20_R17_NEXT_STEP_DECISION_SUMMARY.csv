@@ -1,0 +1,2 @@
+recommended_next_step,next_step_type,why,official_use_allowed,performance_claim_allowed,factor_evidence_allowed,dynamic_weighting_allowed,trading_allowed
+V19.20-R18_FINAL_LINEAGE_BLOCKER_REGISTER,planning,Version/stale/leakage gates remain blocked; final blocker register is the safe next checkpoint.,FALSE,FALSE,FALSE,FALSE,FALSE

@@ -1,0 +1,10 @@
+﻿input_group,current_status,source_stage,backfill_feasible_in_v19,backfill_execution_allowed_now,needs_manual_review,needs_external_historical_source,needs_schema_contract,needs_effective_date_lineage,priority,recommended_treatment,blocked_reason
+FACTOR_SOURCE_HISTORY,BLOCKED,V19.12,FALSE,FALSE,TRUE,TRUE,TRUE,TRUE,P0,V20 schema/backfill contract redesign,no safe factor source history
+SCORE_COMPONENT_HISTORY,BLOCKED,V19.13,FALSE,FALSE,TRUE,TRUE,TRUE,TRUE,P0,V20 schema/backfill contract redesign,no safe score component history
+FORMULA_WEIGHT_VERSION_LINEAGE,BLOCKED,V19.14,FALSE,FALSE,TRUE,FALSE,TRUE,TRUE,P0,V20 effective-date lineage contract,no safe formula/weight/version lineage
+SOURCE_QUALITY_HISTORY,BLOCKED,V19.15,FALSE,FALSE,TRUE,FALSE,TRUE,TRUE,P1,V20 source quality history contract,no safe source quality history
+EXCLUSION_ELIGIBILITY_LINEAGE,BLOCKED,V19.16,FALSE,FALSE,TRUE,TRUE,TRUE,TRUE,P0,V20 eligibility lineage contract,no safe exclusion/eligibility lineage
+PRICE_HISTORY_UP_TO_AS_OF,PARTIAL_REVIEW_REQUIRED,V19.6/V19.10,PARTIAL,FALSE,TRUE,FALSE,TRUE,TRUE,P1,retain as supporting input only,price alone cannot authorize recompute
+TICKER_UNIVERSE_AS_OF,PARTIAL_REVIEW_REQUIRED,V19.6/V19.10,PARTIAL,FALSE,TRUE,FALSE,TRUE,TRUE,P0,merge into V20 eligibility contract,universe lacks complete eligibility lineage
+AS_OF_CALENDAR,DESIGN_ONLY,V19.3/V19.4/V19.7,PARTIAL,FALSE,TRUE,FALSE,TRUE,FALSE,P1,freeze calendar contract before execution,calendar cannot compensate for missing lineage
+CURRENT_ALIASES_REFERENCE_ONLY,REFERENCE_ONLY,V18_CURRENT,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,P0,preserve protected baseline; do not use as history,current aliases are not historical truth

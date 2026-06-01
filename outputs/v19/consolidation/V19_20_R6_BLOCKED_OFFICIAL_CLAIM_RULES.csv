@@ -1,0 +1,13 @@
+﻿claim_blocker_id,claim_blocker,official_claim_allowed,blocks_performance_claim,blocks_official_backtest,reason
+CLAIM_BLOCKER_001,PIT not certified,FALSE,TRUE,TRUE,official claim blocked
+CLAIM_BLOCKER_002,sample size insufficient,FALSE,TRUE,TRUE,official claim blocked
+CLAIM_BLOCKER_003,benchmark missing,FALSE,TRUE,TRUE,official claim blocked
+CLAIM_BLOCKER_004,market regime missing,FALSE,TRUE,TRUE,official claim blocked
+CLAIM_BLOCKER_005,source hash missing,FALSE,TRUE,TRUE,official claim blocked
+CLAIM_BLOCKER_006,run_id missing,FALSE,TRUE,TRUE,official claim blocked
+CLAIM_BLOCKER_007,as_of_date missing,FALSE,TRUE,TRUE,official claim blocked
+CLAIM_BLOCKER_008,formula/weight version missing,FALSE,TRUE,TRUE,official claim blocked
+CLAIM_BLOCKER_009,factor registry version missing,FALSE,TRUE,TRUE,official claim blocked
+CLAIM_BLOCKER_010,current snapshot leakage possible,FALSE,TRUE,TRUE,official claim blocked
+CLAIM_BLOCKER_011,exploratory label required,FALSE,TRUE,TRUE,official claim blocked
+CLAIM_BLOCKER_012,V19.20-R6 boundary prohibits official claims,FALSE,TRUE,TRUE,official claim blocked

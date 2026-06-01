@@ -1,0 +1,11 @@
+blocker_id,blocker_description,blocks_real_data_promotion,reason
+R20-RDP-001,R20 framework-only boundary,TRUE,Real data promotion remains blocked under R20 framework-only constraints.
+R20-RDP-002,final lineage execution missing,TRUE,Real data promotion remains blocked under R20 framework-only constraints.
+R20-RDP-003,scaffold retry blocked,TRUE,Real data promotion remains blocked under R20 framework-only constraints.
+R20-RDP-004,no real signal history,TRUE,Real data promotion remains blocked under R20 framework-only constraints.
+R20-RDP-005,no real outcome table,TRUE,Real data promotion remains blocked under R20 framework-only constraints.
+R20-RDP-006,no benchmark history,TRUE,Real data promotion remains blocked under R20 framework-only constraints.
+R20-RDP-007,no market-regime history,TRUE,Real data promotion remains blocked under R20 framework-only constraints.
+R20-RDP-008,no sample metadata certification,TRUE,Real data promotion remains blocked under R20 framework-only constraints.
+R20-RDP-009,no stale/leakage execution,TRUE,Real data promotion remains blocked under R20 framework-only constraints.
+R20-RDP-010,no formal promotion gate,TRUE,Real data promotion remains blocked under R20 framework-only constraints.

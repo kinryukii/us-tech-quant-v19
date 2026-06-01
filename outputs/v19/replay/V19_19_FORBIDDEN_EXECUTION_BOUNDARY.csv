@@ -1,0 +1,13 @@
+﻿forbidden_area,forbidden_in_v19_19,allowed_only_after,required_review_before_enablement,reason
+historical input backfill execution,TRUE,V20 formal execution-stage approval,formal backfill contract and review,V19.19 is plan-only
+point-in-time recompute execution,TRUE,all lineage inputs safe and V20 gate approved,formal recompute dry-run review,critical lineage inputs remain blocked
+historical ranked/top20 creation,TRUE,point-in-time recompute approved,ranked/top20 contract review,would create result-bearing artifacts
+replay feature matrix creation,TRUE,safe historical input contract,replay contract review,replay is disabled
+forward return calculation,TRUE,future evidence stage approval,returns/evidence review,performance-related output is forbidden
+factor evidence generation,TRUE,future evidence stage approval,factor evidence review,evidence is disabled
+dynamic weighting,TRUE,future dynamic weight approval,dynamic weighting review,dynamic weights are disabled
+simulated buy/sell,TRUE,future simulation approval,simulation review,simulated decisions are disabled
+official recommendation,TRUE,future recommendation approval,recommendation review,official recommendations are disabled
+broker/order/trading,TRUE,explicit future trading authorization,broker/order/trading review,trading is disabled
+portfolio backtest,TRUE,future backtest approval,backtest review,backtest outputs are disabled
+performance claims,TRUE,future performance review,performance claim review,performance claims are disabled

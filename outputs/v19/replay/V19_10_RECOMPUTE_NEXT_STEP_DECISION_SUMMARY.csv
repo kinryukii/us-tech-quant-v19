@@ -1,0 +1,2 @@
+﻿current_patch,status,audit_completed,recompute_input_audit_ready,recompute_execution_ready,recommended_next_patch,rationale,notes
+V19.10,WARN,TRUE,TRUE,FALSE,V19.11_MISSING_HISTORICAL_INPUT_REBUILD_PLAN,audit complete; required historical inputs remain incomplete for execution,

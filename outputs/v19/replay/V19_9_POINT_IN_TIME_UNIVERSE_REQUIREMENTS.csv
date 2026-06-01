@@ -1,0 +1,5 @@
+﻿requirement_id,requirement_name,required_fields,source_reference,allowed_now,execution_enabled_now,notes
+UNI_001,UNIVERSE_AS_OF_DATE_REQUIRED,"as_of_date,ticker",outputs/v19/historical_sources/V19_6_TICKER_UNIVERSE_HISTORY_CANDIDATE.csv,TRUE,FALSE,"design-only, no execution"
+UNI_002,EXCLUSION_RULES_AS_OF_REQUIRED,"rule_name,rule_value,effective_date",policy and source quality history,TRUE,FALSE,
+UNI_003,CURRENT_ALIASES_REFERENCE_ONLY,"ticker,rank,score",V18 current aliases,TRUE,FALSE,must not be historical truth
+UNI_004,PRICE_ONLY_MEMBERSHIP_INFERENCE_BLOCKED,"ticker,date,close",outputs/v19/historical_sources/V19_6_PRICE_HISTORY_INDEX.csv,TRUE,FALSE,hard block for ranked/top20 reconstruction

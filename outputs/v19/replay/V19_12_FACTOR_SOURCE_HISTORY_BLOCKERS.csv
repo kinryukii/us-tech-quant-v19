@@ -1,0 +1,9 @@
+﻿blocker_id,blocker_name,severity,blocks_recompute_execution,required_fix_or_condition,notes
+B01,CURRENT_ALIAS_RANK_SCORE_TOP20_ACTION_BLOCKED,HIGH,TRUE,address in later rebuild stages with guardrail preservation,
+B02,PRICE_ONLY_RECONSTRUCTION_BLOCKED,HIGH,TRUE,address in later rebuild stages with guardrail preservation,
+B03,NO_SAFE_AS_OF_FACTOR_SOURCE_CANDIDATE,HIGH,TRUE,address in later rebuild stages with guardrail preservation,
+B04,FACTOR_EVIDENCE_DISABLED,HIGH,TRUE,address in later rebuild stages with guardrail preservation,
+B05,FORWARD_RETURNS_DISABLED,HIGH,TRUE,address in later rebuild stages with guardrail preservation,
+B06,DYNAMIC_WEIGHTS_DISABLED,HIGH,TRUE,address in later rebuild stages with guardrail preservation,
+B07,SIMULATED_BUY_SELL_DISABLED,HIGH,TRUE,address in later rebuild stages with guardrail preservation,
+B08,BROKER_ORDER_TRADING_DISABLED,HIGH,TRUE,address in later rebuild stages with guardrail preservation,

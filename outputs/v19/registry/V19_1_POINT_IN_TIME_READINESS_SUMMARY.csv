@@ -1,0 +1,10 @@
+﻿metric,value
+total_features,5271
+point_in_time_ready_now_count,72
+requires_historical_rebuild_count,1052
+requires_as_of_date_count,423
+high_future_leakage_risk_count,770
+can_enter_backtest_now_count,0
+can_enter_dynamic_weighting_now_count,0
+audit_only_count,494
+unknown_review_required_count,2827

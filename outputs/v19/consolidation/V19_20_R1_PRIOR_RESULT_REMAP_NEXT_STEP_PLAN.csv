@@ -1,0 +1,7 @@
+﻿future_internal_step,scope_order,scope_item,planning_design_only,recomputation_allowed_now,performance_claim_allowed_now,reason
+V19.20-R3_PRIOR_RESULT_REMAP_TO_CANONICAL_CONTRACT_PLAN,1,map V18 ranking/Top20/action/risk/options/technical/action outputs into canonical usage contracts,TRUE,FALSE,FALSE,"R3 should remap usage contracts before any recompute, evidence, or official performance work"
+V19.20-R3_PRIOR_RESULT_REMAP_TO_CANONICAL_CONTRACT_PLAN,2,map V19 audit/replay/lineage/consolidation outputs into governance contracts,TRUE,FALSE,FALSE,"R3 should remap usage contracts before any recompute, evidence, or official performance work"
+V19.20-R3_PRIOR_RESULT_REMAP_TO_CANONICAL_CONTRACT_PLAN,3,classify current-reference-only vs historical-truth-eligible,TRUE,FALSE,FALSE,"R3 should remap usage contracts before any recompute, evidence, or official performance work"
+V19.20-R3_PRIOR_RESULT_REMAP_TO_CANONICAL_CONTRACT_PLAN,4,block unsafe historical truth promotion,TRUE,FALSE,FALSE,"R3 should remap usage contracts before any recompute, evidence, or official performance work"
+V19.20-R3_PRIOR_RESULT_REMAP_TO_CANONICAL_CONTRACT_PLAN,5,no recomputation yet,TRUE,FALSE,FALSE,"R3 should remap usage contracts before any recompute, evidence, or official performance work"
+V19.20-R3_PRIOR_RESULT_REMAP_TO_CANONICAL_CONTRACT_PLAN,6,no performance claim,TRUE,FALSE,FALSE,"R3 should remap usage contracts before any recompute, evidence, or official performance work"

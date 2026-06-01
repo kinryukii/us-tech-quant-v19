@@ -1,0 +1,13 @@
+﻿blocker_id,blocker,active,official_use_allowed,reason
+REAL_DATA_PROMOTION_BLOCKER_001,R13 scaffold-only boundary,TRUE,FALSE,R13 scaffold-only/blocker-review boundary
+REAL_DATA_PROMOTION_BLOCKER_002,missing certified PIT lineage,TRUE,FALSE,R13 scaffold-only/blocker-review boundary
+REAL_DATA_PROMOTION_BLOCKER_003,missing full source hash binding,TRUE,FALSE,R13 scaffold-only/blocker-review boundary
+REAL_DATA_PROMOTION_BLOCKER_004,missing run_id binding,TRUE,FALSE,R13 scaffold-only/blocker-review boundary
+REAL_DATA_PROMOTION_BLOCKER_005,missing version binding,TRUE,FALSE,R13 scaffold-only/blocker-review boundary
+REAL_DATA_PROMOTION_BLOCKER_006,missing official stale-data validation,TRUE,FALSE,R13 scaffold-only/blocker-review boundary
+REAL_DATA_PROMOTION_BLOCKER_007,missing official leakage validation,TRUE,FALSE,R13 scaffold-only/blocker-review boundary
+REAL_DATA_PROMOTION_BLOCKER_008,missing real outcome table,TRUE,FALSE,R13 scaffold-only/blocker-review boundary
+REAL_DATA_PROMOTION_BLOCKER_009,missing real benchmark history,TRUE,FALSE,R13 scaffold-only/blocker-review boundary
+REAL_DATA_PROMOTION_BLOCKER_010,missing sample metadata,TRUE,FALSE,R13 scaffold-only/blocker-review boundary
+REAL_DATA_PROMOTION_BLOCKER_011,no human approval,TRUE,FALSE,R13 scaffold-only/blocker-review boundary
+REAL_DATA_PROMOTION_BLOCKER_012,no formal gate review,TRUE,FALSE,R13 scaffold-only/blocker-review boundary

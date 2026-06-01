@@ -1,0 +1,14 @@
+handoff_requirement_id,handoff_requirement_name,required_before_v20_dynamic_weighting,source_checkpoint,current_status,v20_action_required,blocks_v20_dynamic_weighting_until_resolved,reason
+VH01,resolve_final_lineage_blockers,final lineage blockers,V19.20-R21,BLOCKED,resolve_or_certify,TRUE,Future V20 dynamic weighting must wait for this prerequisite.
+VH02,create_real_normalized_signal_history,real signal history,V19.20-R21,BLOCKED,resolve_or_certify,TRUE,Future V20 dynamic weighting must wait for this prerequisite.
+VH03,create_real_outcome_table,real outcome table,V19.20-R21,BLOCKED,resolve_or_certify,TRUE,Future V20 dynamic weighting must wait for this prerequisite.
+VH04,create_benchmark_and_market_regime_history,benchmark and market-regime history,V19.20-R21,BLOCKED,resolve_or_certify,TRUE,Future V20 dynamic weighting must wait for this prerequisite.
+VH05,certify_sample_metadata_and_quality,sample metadata and quality,V19.20-R21,BLOCKED,resolve_or_certify,TRUE,Future V20 dynamic weighting must wait for this prerequisite.
+VH06,execute_exploratory_backtest,exploratory backtest review,V19.20-R21,BLOCKED,resolve_or_certify,TRUE,Future V20 dynamic weighting must wait for this prerequisite.
+VH07,define_and_execute_performance_metrics,performance metric definitions,V19.20-R21,BLOCKED,resolve_or_certify,TRUE,Future V20 dynamic weighting must wait for this prerequisite.
+VH08,create_factor_evidence_methodology,factor evidence methodology,V19.20-R21,BLOCKED,resolve_or_certify,TRUE,Future V20 dynamic weighting must wait for this prerequisite.
+VH09,create_shadow_weight_review_output,shadow review output,V19.20-R21,BLOCKED,resolve_or_certify,TRUE,Future V20 dynamic weighting must wait for this prerequisite.
+VH10,create_dynamic_weight_promotion_gate,promotion gate,V19.20-R21,BLOCKED,resolve_or_certify,TRUE,Future V20 dynamic weighting must wait for this prerequisite.
+VH11,create_rollback_freeze_audit_policy,rollback/freeze/audit policy,V19.20-R21,BLOCKED,resolve_or_certify,TRUE,Future V20 dynamic weighting must wait for this prerequisite.
+VH12,obtain_formal_approval,formal approval,V19.20-R21,BLOCKED,resolve_or_certify,TRUE,Future V20 dynamic weighting must wait for this prerequisite.
+VH13,keep_trading_isolated_until_all_gates_resolve,trading isolation,V19.20-R21,BLOCKED,resolve_or_certify,TRUE,Future V20 dynamic weighting must wait for this prerequisite.

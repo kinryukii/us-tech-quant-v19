@@ -1,0 +1,2 @@
+﻿current_patch,status,readiness_review_only,recompute_dry_run_ready,critical_lineage_inputs_ready,recommended_next_patch,rationale,notes
+V19.17,WARN,TRUE,FALSE,FALSE,V19.18_HISTORICAL_INPUT_BACKFILL_DECISION_OR_V20_CLEANUP_PLAN,V19.12-V19.16 critical historical lineage inputs remain blocked-only,real recompute is not recommended

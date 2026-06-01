@@ -1,0 +1,10 @@
+﻿validation_id,validation_name,required_in_v19_13,pass_condition,notes
+SCH_VLD_001,AS_OF_DATE_COMPLETENESS,TRUE,must be TRUE before any future execution stage,
+SCH_VLD_002,TICKER_LEVEL_LINEAGE,TRUE,must be TRUE before any future execution stage,
+SCH_VLD_003,SCORE_COMPONENT_SCHEMA_COMPLETENESS,TRUE,must be TRUE before any future execution stage,
+SCH_VLD_004,NO_CURRENT_ALIAS_LEAKAGE,TRUE,must be TRUE before any future execution stage,
+SCH_VLD_005,NO_POST_AS_OF_SOURCE_USAGE,TRUE,must be TRUE before any future execution stage,
+SCH_VLD_006,NO_PRICE_ONLY_RECONSTRUCTION,TRUE,must be TRUE before any future execution stage,
+SCH_VLD_007,CONSISTENT_WITH_V19_9_V19_10_V19_11_GUARDRAILS,TRUE,must be TRUE before any future execution stage,
+SCH_VLD_008,PROTECTED_HASHES_UNCHANGED,TRUE,must be TRUE before any future execution stage,
+SCH_VLD_009,FORBIDDEN_OUTPUT_SCAN_CLEAR,TRUE,must be TRUE before any future execution stage,

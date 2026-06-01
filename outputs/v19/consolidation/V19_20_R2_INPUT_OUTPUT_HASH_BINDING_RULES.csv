@@ -1,0 +1,10 @@
+﻿rule_id,rule_text,mandatory,r2_execution_status,blocks_official_outputs_if_failed
+HASH_BINDING_001,SHA256 is recommended for all canonical artifacts,TRUE,PLAN_ONLY,TRUE
+HASH_BINDING_002,hash is required before an artifact can be promoted to canonical fact layer,TRUE,PLAN_ONLY,TRUE
+HASH_BINDING_003,input hashes must be stored before producing derived outputs,TRUE,PLAN_ONLY,TRUE
+HASH_BINDING_004,output hashes must be stored immediately after generation,TRUE,PLAN_ONLY,TRUE
+HASH_BINDING_005,current aliases must point to hashed canonical artifacts and must not replace them,TRUE,PLAN_ONLY,TRUE
+HASH_BINDING_006,protected baseline hashes must be rechecked before any cleanup or migration,TRUE,PLAN_ONLY,TRUE
+HASH_BINDING_007,"missing hash blocks official backtest, factor evidence, and dynamic weighting",TRUE,PLAN_ONLY,TRUE
+HASH_BINDING_008,hash mismatch blocks promotion,TRUE,PLAN_ONLY,TRUE
+HASH_BINDING_009,R2 does not compute or backfill all hashes beyond its own planning artifacts unless trivially available without mutation,TRUE,PLAN_ONLY,TRUE

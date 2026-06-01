@@ -1,0 +1,2 @@
+﻿decision_id,v19_17_status,recompute_dry_run_ready,critical_lineage_inputs_ready,historical_backfill_executable_now,should_execute_backfill_now,should_prepare_backfill_plan,should_enter_v20_cleanup_plan,should_freeze_v19_contracts,final_decision,decision_reason,next_recommended_step
+HIB_DECISION_001,WARN,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,V20_CLEANUP_AND_CONTRACT_FREEZE_RECOMMENDED,V19.12-V19.16 critical lineage gaps are too broad for safe V19 backfill execution,V19.19_V20_CLEANUP_AND_CONTRACT_FREEZE_PLAN

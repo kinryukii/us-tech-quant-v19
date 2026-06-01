@@ -1,0 +1,9 @@
+entry_condition,condition_status,allows_factor_strategy_registry,allows_real_normalized_data,allows_official_backtest,allows_factor_evidence,allows_dynamic_weighting,allows_trading,reason
+final lineage blockers registered,SATISFIED,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Final blockers are frozen and handed off.
+real data remains blocked,SATISFIED,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,Real data remains blocked by design.
+official use remains blocked,SATISFIED,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,Official use is not authorized.
+factor evidence remains blocked,SATISFIED,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,Factor evidence is still unavailable.
+dynamic weighting remains blocked,SATISFIED,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,Dynamic weighting stays blocked.
+trading remains blocked,SATISFIED,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,Trading remains blocked.
+registry can proceed as framework-only,ALLOWED,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Framework-only registry work may proceed.
+registry must not consume scaffold retry as real data,SATISFIED,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,Scaffold retry is not real data.

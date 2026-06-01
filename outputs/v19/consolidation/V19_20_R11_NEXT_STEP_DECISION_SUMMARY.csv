@@ -1,0 +1,2 @@
+﻿current_patch,status,next_internal_step,r12_purpose,v20_started,v19_21_created,official_outputs_created,reason
+V19.20-R11_LOCAL_INPUT_COLLECTION_AND_SIGNAL_OUTCOME_SCAFFOLD_BACKLOG,WARN,V19.20-R12_LOCAL_INPUT_FIELD_NORMALIZATION_PLAN,"Design local input field normalization and mapping without creating real rows, calculating returns, or enabling official use.",FALSE,FALSE,FALSE,R11 identified candidate source categories and field/binding gaps; R12 should plan normalization.

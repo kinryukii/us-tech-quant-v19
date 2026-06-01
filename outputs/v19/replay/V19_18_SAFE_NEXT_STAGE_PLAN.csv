@@ -1,0 +1,2 @@
+﻿plan_id,recommended_stage,actual_recompute_allowed,replay_execution_allowed,factor_evidence_allowed,dynamic_weighting_allowed,simulated_buy_sell_allowed,trading_allowed,performance_backtest_outputs_allowed,rationale
+SAFE_NEXT_001,V19.19_V20_CLEANUP_AND_CONTRACT_FREEZE_PLAN,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,V19 reached stable blocked-readiness boundary; move to cleanup and contract freeze planning

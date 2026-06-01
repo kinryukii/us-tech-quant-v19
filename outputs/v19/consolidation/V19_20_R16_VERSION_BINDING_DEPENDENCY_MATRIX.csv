@@ -1,0 +1,10 @@
+source_path_or_family,version_field,version_plan_available,version_binding_depends_on_source_artifact_id,version_binding_depends_on_canonical_source_path,version_binding_depends_on_source_hash,version_binding_depends_on_input_hash,version_binding_depends_on_run_id,version_inferred_now,version_binding_ready_after_r16,version_ready_for_official_use,reason
+R16_LINEAGE_PLAN,factor_registry_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,Version lineage cannot be inferred without lineage execution.
+R16_LINEAGE_PLAN,strategy_registry_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,Version lineage cannot be inferred without lineage execution.
+R16_LINEAGE_PLAN,formula_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,Version lineage cannot be inferred without lineage execution.
+R16_LINEAGE_PLAN,weight_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,Version lineage cannot be inferred without lineage execution.
+R16_LINEAGE_PLAN,source_policy_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,Version lineage cannot be inferred without lineage execution.
+R16_LINEAGE_PLAN,eligibility_rule_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,Version lineage cannot be inferred without lineage execution.
+R16_LINEAGE_PLAN,risk_policy_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,Version lineage cannot be inferred without lineage execution.
+R16_LINEAGE_PLAN,market_regime_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,Version lineage cannot be inferred without lineage execution.
+R16_LINEAGE_PLAN,data_trustworthiness_policy_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,Version lineage cannot be inferred without lineage execution.

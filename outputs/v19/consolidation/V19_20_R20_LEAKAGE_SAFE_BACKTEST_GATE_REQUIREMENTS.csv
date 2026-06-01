@@ -1,0 +1,6 @@
+gate_requirement_id,gate_requirement_name,required_fields,requires_lineage_certification,requires_version_binding,requires_stale_data_check,requires_leakage_check,requires_date_alignment,gate_executed_now,ready_for_framework_only,ready_for_execution,reason
+LG01,lineage_certification,source_hash;run_id;as_of_date;signal_date;price_date,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Leakage-safe backtest gate is defined but not executed.
+LG02,version_binding,source_hash;run_id;as_of_date;signal_date;price_date,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Leakage-safe backtest gate is defined but not executed.
+LG03,stale_data_check,source_hash;run_id;as_of_date;signal_date;price_date,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Leakage-safe backtest gate is defined but not executed.
+LG04,leakage_check,source_hash;run_id;as_of_date;signal_date;price_date,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Leakage-safe backtest gate is defined but not executed.
+LG05,date_alignment,source_hash;run_id;as_of_date;signal_date;price_date,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,Leakage-safe backtest gate is defined but not executed.

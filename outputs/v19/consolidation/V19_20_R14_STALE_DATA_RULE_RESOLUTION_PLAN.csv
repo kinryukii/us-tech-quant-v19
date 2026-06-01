@@ -1,0 +1,10 @@
+﻿stale_rule,required_fields,resolution_method_candidate,can_resolve_from_existing_fields,requires_future_price_window,check_allowed_future,check_executed_now,blocks_scaffold_if_unresolved,blocks_official_if_unresolved,reason
+latest price date alignment,ticker;price_date,map fields then execute future check in scaffold-only stage,PARTIAL_REVIEW_REQUIRED,TRUE,TRUE,FALSE,TRUE,TRUE,R14 does not execute stale-data checks
+benchmark price date alignment,benchmark_id;price_date,map fields then execute future check in scaffold-only stage,PARTIAL_REVIEW_REQUIRED,TRUE,TRUE,FALSE,TRUE,TRUE,R14 does not execute stale-data checks
+stale ticker detection,ticker;price_date,map fields then execute future check in scaffold-only stage,PARTIAL_REVIEW_REQUIRED,TRUE,TRUE,FALSE,TRUE,TRUE,R14 does not execute stale-data checks
+missing ticker handling,ticker,map fields then execute future check in scaffold-only stage,PARTIAL_REVIEW_REQUIRED,FALSE,TRUE,FALSE,TRUE,TRUE,R14 does not execute stale-data checks
+delisted ticker handling,ticker;delisted_flag,map fields then execute future check in scaffold-only stage,PARTIAL_REVIEW_REQUIRED,FALSE,TRUE,FALSE,TRUE,TRUE,R14 does not execute stale-data checks
+mixed-date ranking detection,as_of_date;rank,map fields then execute future check in scaffold-only stage,PARTIAL_REVIEW_REQUIRED,FALSE,TRUE,FALSE,TRUE,TRUE,R14 does not execute stale-data checks
+missing forward window handling,forward_start;forward_end,map fields then execute future check in scaffold-only stage,PARTIAL_REVIEW_REQUIRED,FALSE,TRUE,FALSE,TRUE,TRUE,R14 does not execute stale-data checks
+missing benchmark window handling,benchmark_id;window,map fields then execute future check in scaffold-only stage,PARTIAL_REVIEW_REQUIRED,TRUE,TRUE,FALSE,TRUE,TRUE,R14 does not execute stale-data checks
+stale source artifact handling,source_hash;as_of_date,map fields then execute future check in scaffold-only stage,PARTIAL_REVIEW_REQUIRED,FALSE,TRUE,FALSE,TRUE,TRUE,R14 does not execute stale-data checks

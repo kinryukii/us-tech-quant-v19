@@ -1,0 +1,10 @@
+﻿unresolved_blocker,affected_scaffold_type,why_unresolved,required_future_stage,blocks_normalized_scaffold,blocks_official_result,blocks_dynamic_adjustment
+missing forward outcome window,OUTCOME,requires future outcome window design,R15_OR_LATER,TRUE,TRUE,TRUE
+missing benchmark window,BENCHMARK,requires future benchmark window design,R15_OR_LATER,TRUE,TRUE,TRUE
+missing real sample metadata,SAMPLE_METADATA,requires future sample computation,R15_OR_LATER,TRUE,TRUE,TRUE
+missing certified PIT lineage,ALL,requires formal lineage certification,FUTURE_GATE,TRUE,TRUE,TRUE
+missing source run_id in older artifacts,ALL,cannot be certified by filename,FUTURE_GATE,TRUE,TRUE,TRUE
+missing official version binding,ALL,requires explicit registry lineage,FUTURE_GATE,TRUE,TRUE,TRUE
+current snapshot only,ALL,cannot become historical truth,REMAIN_BLOCKED,TRUE,TRUE,TRUE
+no official gate review,ALL,promotion not approved,FUTURE_GATE,FALSE,TRUE,TRUE
+no real data promotion approval,ALL,R14 cannot promote real data,FUTURE_GATE,FALSE,TRUE,TRUE

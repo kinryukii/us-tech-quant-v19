@@ -1,0 +1,21 @@
+capability_id,capability_name,capability_layer,created_by_checkpoint,current_status,safe_for_framework_use,safe_for_real_data_use,safe_for_official_backtest,safe_for_factor_evidence,safe_for_dynamic_weighting,safe_for_trading,reason
+CAP01,lineage blocker register,governance,V19.20-R18,SEALED,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Framework-only or handoff-only capability; no execution or official use is enabled.
+CAP02,normalized scaffold contract/blocker layer,governance,V19.20-R13..R21,SEALED,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Framework-only or handoff-only capability; no execution or official use is enabled.
+CAP03,factor family registry,registry,V19.20-R19,FRAMEWORK_ONLY,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Framework-only or handoff-only capability; no execution or official use is enabled.
+CAP04,strategy family registry,registry,V19.20-R19,FRAMEWORK_ONLY,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Framework-only or handoff-only capability; no execution or official use is enabled.
+CAP05,ranking component registry,registry,V19.20-R19,FRAMEWORK_ONLY,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Framework-only or handoff-only capability; no execution or official use is enabled.
+CAP06,technical/risk/overlay registry,registry,V19.20-R19,FRAMEWORK_ONLY,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Framework-only or handoff-only capability; no execution or official use is enabled.
+CAP07,signal-level backtest contract,framework,V19.20-R20,FRAMEWORK_ONLY,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Framework-only or handoff-only capability; no execution or official use is enabled.
+CAP08,strategy-level backtest contract,framework,V19.20-R20,FRAMEWORK_ONLY,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Framework-only or handoff-only capability; no execution or official use is enabled.
+CAP09,portfolio-level backtest contract,framework,V19.20-R20,FRAMEWORK_ONLY,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Framework-only or handoff-only capability; no execution or official use is enabled.
+CAP10,outcome window contract,framework,V19.20-R20,FRAMEWORK_ONLY,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Framework-only or handoff-only capability; no execution or official use is enabled.
+CAP11,benchmark-relative outcome contract,framework,V19.20-R20,FRAMEWORK_ONLY,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Framework-only or handoff-only capability; no execution or official use is enabled.
+CAP12,market-regime dependency contract,framework,V19.20-R20,FRAMEWORK_ONLY,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Framework-only or handoff-only capability; no execution or official use is enabled.
+CAP13,sample quality contract,framework,V19.20-R20,FRAMEWORK_ONLY,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Framework-only or handoff-only capability; no execution or official use is enabled.
+CAP14,leakage-safe backtest gate,framework,V19.20-R20,FRAMEWORK_ONLY,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Framework-only or handoff-only capability; no execution or official use is enabled.
+CAP15,dynamic weighting input contract,framework,V19.20-R21,FRAMEWORK_ONLY,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Framework-only or handoff-only capability; no execution or official use is enabled.
+CAP16,factor evidence gate,framework,V19.20-R21,FRAMEWORK_ONLY,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Framework-only or handoff-only capability; no execution or official use is enabled.
+CAP17,shadow weight review framework,framework,V19.20-R21,FRAMEWORK_ONLY,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Framework-only or handoff-only capability; no execution or official use is enabled.
+CAP18,dynamic promotion gate,framework,V19.20-R21,FRAMEWORK_ONLY,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Framework-only or handoff-only capability; no execution or official use is enabled.
+CAP19,rollback/freeze/audit requirements,framework,V19.20-R21,FRAMEWORK_ONLY,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Framework-only or handoff-only capability; no execution or official use is enabled.
+CAP20,V20 handoff requirements,handoff,V19_FINAL,SEALED,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,Framework-only or handoff-only capability; no execution or official use is enabled.

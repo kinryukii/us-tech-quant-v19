@@ -1,0 +1,22 @@
+﻿field_name,field_type,required_for_exploratory,required_for_official,validation_rule,notes
+sample_id,STRING_OR_BOOLEAN,TRUE,TRUE,must be computed from scaffold-only rows in future dry run,sample metadata scaffold only; no real sample summary created
+entity_id,STRING_OR_BOOLEAN,TRUE,TRUE,must be computed from scaffold-only rows in future dry run,sample metadata scaffold only; no real sample summary created
+entity_type,STRING_OR_BOOLEAN,TRUE,TRUE,must be computed from scaffold-only rows in future dry run,sample metadata scaffold only; no real sample summary created
+horizon,STRING_OR_BOOLEAN,TRUE,TRUE,must be computed from scaffold-only rows in future dry run,sample metadata scaffold only; no real sample summary created
+sample_count,DECIMAL_OR_INTEGER,TRUE,TRUE,must be computed from scaffold-only rows in future dry run,sample metadata scaffold only; no real sample summary created
+unique_ticker_count,DECIMAL_OR_INTEGER,TRUE,TRUE,must be computed from scaffold-only rows in future dry run,sample metadata scaffold only; no real sample summary created
+distinct_as_of_date_count,DECIMAL_OR_INTEGER,TRUE,TRUE,must be computed from scaffold-only rows in future dry run,sample metadata scaffold only; no real sample summary created
+benchmark_coverage_ratio,DECIMAL_OR_INTEGER,TRUE,TRUE,must be computed from scaffold-only rows in future dry run,sample metadata scaffold only; no real sample summary created
+outcome_coverage_ratio,DECIMAL_OR_INTEGER,TRUE,TRUE,must be computed from scaffold-only rows in future dry run,sample metadata scaffold only; no real sample summary created
+market_regime_coverage_ratio,DECIMAL_OR_INTEGER,TRUE,TRUE,must be computed from scaffold-only rows in future dry run,sample metadata scaffold only; no real sample summary created
+missing_data_rate,DECIMAL_OR_INTEGER,TRUE,TRUE,must be computed from scaffold-only rows in future dry run,sample metadata scaffold only; no real sample summary created
+stale_data_rate,DECIMAL_OR_INTEGER,TRUE,TRUE,must be computed from scaffold-only rows in future dry run,sample metadata scaffold only; no real sample summary created
+current_snapshot_leakage_count,DECIMAL_OR_INTEGER,TRUE,TRUE,must be computed from scaffold-only rows in future dry run,sample metadata scaffold only; no real sample summary created
+single_ticker_concentration,DECIMAL_OR_INTEGER,TRUE,TRUE,must be computed from scaffold-only rows in future dry run,sample metadata scaffold only; no real sample summary created
+single_period_concentration,DECIMAL_OR_INTEGER,TRUE,TRUE,must be computed from scaffold-only rows in future dry run,sample metadata scaffold only; no real sample summary created
+sample_quality_bucket,STRING_OR_BOOLEAN,TRUE,TRUE,must be computed from scaffold-only rows in future dry run,sample metadata scaffold only; no real sample summary created
+overfitting_warning_flag,STRING_OR_BOOLEAN,TRUE,TRUE,must be computed from scaffold-only rows in future dry run,sample metadata scaffold only; no real sample summary created
+valid_for_exploratory,STRING_OR_BOOLEAN,TRUE,TRUE,must be computed from scaffold-only rows in future dry run,sample metadata scaffold only; no real sample summary created
+valid_for_official_backtest,STRING_OR_BOOLEAN,TRUE,TRUE,must be computed from scaffold-only rows in future dry run,sample metadata scaffold only; no real sample summary created
+valid_for_shadow_review,STRING_OR_BOOLEAN,TRUE,TRUE,must be computed from scaffold-only rows in future dry run,sample metadata scaffold only; no real sample summary created
+blocker_reason,STRING_OR_BOOLEAN,TRUE,TRUE,must be computed from scaffold-only rows in future dry run,sample metadata scaffold only; no real sample summary created

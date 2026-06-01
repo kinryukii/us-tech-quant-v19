@@ -1,0 +1,12 @@
+﻿check_id,check_item,r4_readiness_status,execution_ready,reason
+CLEANUP_SAFETY_001,protected manifest reviewed,NOT_READY,FALSE,R4 is dry-run-only
+CLEANUP_SAFETY_002,R3 usage contracts reviewed,NOT_READY,FALSE,R4 is dry-run-only
+CLEANUP_SAFETY_003,current alias source-link validation completed,NOT_READY,FALSE,R4 is dry-run-only
+CLEANUP_SAFETY_004,READ_FIRST/formal review artifacts excluded,NOT_READY,FALSE,R4 is dry-run-only
+CLEANUP_SAFETY_005,git status clean or intentionally documented,NOT_READY,FALSE,R4 is dry-run-only
+CLEANUP_SAFETY_006,rollback plan created,NOT_READY,FALSE,R4 is dry-run-only
+CLEANUP_SAFETY_007,exact file list frozen,NOT_READY,FALSE,R4 is dry-run-only
+CLEANUP_SAFETY_008,human approval recorded,NOT_READY,FALSE,R4 is dry-run-only
+CLEANUP_SAFETY_009,hash snapshot taken before cleanup,NOT_READY,FALSE,R4 is dry-run-only
+CLEANUP_SAFETY_010,dry-run report reviewed,NOT_READY,FALSE,R4 is dry-run-only
+CLEANUP_SAFETY_011,deletion/move/archive flags explicitly enabled only in a later approved execution stage,NOT_READY,FALSE,R4 is dry-run-only

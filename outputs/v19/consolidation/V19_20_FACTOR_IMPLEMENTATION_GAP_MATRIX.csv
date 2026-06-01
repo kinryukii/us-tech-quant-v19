@@ -1,0 +1,55 @@
+﻿factor_family,factor_name,implemented_status,gap_type,gap_description,next_engineering_action
+FUNDAMENTAL,GROWTH,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+FUNDAMENTAL,PROFITABILITY,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+FUNDAMENTAL,QUALITY,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,current/reference usage found but historical scoring lineage is incomplete,extract source/score history and version lineage
+FUNDAMENTAL,MARGIN,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+FUNDAMENTAL,CASH_FLOW,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+FUNDAMENTAL,CAPEX,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+FUNDAMENTAL,VALUATION,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,current/reference usage found but historical scoring lineage is incomplete,extract source/score history and version lineage
+FUNDAMENTAL,LIQUIDITY_FUNDAMENTAL,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+TECHNICAL,TREND,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,current/reference usage found but historical scoring lineage is incomplete,extract source/score history and version lineage
+TECHNICAL,MOMENTUM,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,current/reference usage found but historical scoring lineage is incomplete,extract source/score history and version lineage
+TECHNICAL,RELATIVE_STRENGTH,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+TECHNICAL,PULLBACK_QUALITY,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+TECHNICAL,BREAKOUT,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+TECHNICAL,MA,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,current/reference usage found but historical scoring lineage is incomplete,extract source/score history and version lineage
+TECHNICAL,EMA,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,not fully supported by verified existing artifacts,define exact signal formula and point-in-time inputs
+TECHNICAL,BOLLINGER_BANDS,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,not fully supported by verified existing artifacts,define exact signal formula and point-in-time inputs
+TECHNICAL,RSI,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,not fully supported by verified existing artifacts,define exact signal formula and point-in-time inputs
+TECHNICAL,KDJ,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,technical confirmation artifacts require lineage and outcome validation,remap technical signal artifacts to feature factor layer
+TECHNICAL,MACD,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,technical confirmation artifacts require lineage and outcome validation,remap technical signal artifacts to feature factor layer
+TECHNICAL,VOLUME,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,current/reference usage found but historical scoring lineage is incomplete,extract source/score history and version lineage
+TECHNICAL,VOLATILITY,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+STRATEGY,MA10_PULLBACK,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+STRATEGY,MA20_PULLBACK,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+STRATEGY,MOMENTUM_BREAKOUT,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+STRATEGY,QUALITY_MOMENTUM,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+STRATEGY,RS_BREAKOUT,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+STRATEGY,BUY_TIMING,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+STRATEGY,EXIT_STOP_LOSS,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+RISK,OVERHEAT_RISK,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+RISK,VOLATILITY_RISK,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,risk artifacts may exist but are not official trading signals,standardize risk history and as-of lineage
+RISK,EVENT_RISK,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,risk artifacts may exist but are not official trading signals,standardize risk history and as-of lineage
+RISK,EARNINGS_RISK,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,risk artifacts may exist but are not official trading signals,standardize risk history and as-of lineage
+RISK,MACRO_RISK,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+RISK,REGULATORY_RISK,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+RISK,SUPPLY_CHAIN_RISK,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+RISK,VALUATION_RISK,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+RISK,CAPEX_RISK,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+RISK,CASH_FLOW_RISK,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+RISK,PORTFOLIO_DRAWDOWN_RISK,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+RISK,POSITION_LIMIT_RISK,UNKNOWN_REVIEW_REQUIRED,LINEAGE_OR_IMPLEMENTATION_GAP,no verified point-in-time source and score history,map to canonical layer and locate safe historical inputs
+MARKET_REGIME,VIX,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,market regime history and no-leakage calendar are not validated,create regime source history and event calendar lineage
+MARKET_REGIME,QQQ_TREND,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,market regime history and no-leakage calendar are not validated,create regime source history and event calendar lineage
+MARKET_REGIME,SPY_TREND,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,market regime history and no-leakage calendar are not validated,create regime source history and event calendar lineage
+MARKET_REGIME,RISK_ON_OFF,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,market regime history and no-leakage calendar are not validated,create regime source history and event calendar lineage
+MARKET_REGIME,CPI_EVENT,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,market regime history and no-leakage calendar are not validated,create regime source history and event calendar lineage
+MARKET_REGIME,FOMC_EVENT,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,market regime history and no-leakage calendar are not validated,create regime source history and event calendar lineage
+MARKET_REGIME,NFP_EVENT,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,market regime history and no-leakage calendar are not validated,create regime source history and event calendar lineage
+MARKET_REGIME,EARNINGS_SEASON,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,market regime history and no-leakage calendar are not validated,create regime source history and event calendar lineage
+MARKET_REGIME,QUARTER_END_REBALANCE,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,market regime history and no-leakage calendar are not validated,create regime source history and event calendar lineage
+DATA_TRUSTWORTHINESS,DATA_FRESHNESS,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,"governance/audit artifacts exist, but replay blockers still prevent evidence use",bind audit checks to run manifest and eligibility gates
+DATA_TRUSTWORTHINESS,SOURCE_QUALITY,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,"governance/audit artifacts exist, but replay blockers still prevent evidence use",bind audit checks to run manifest and eligibility gates
+DATA_TRUSTWORTHINESS,POINT_IN_TIME_VALIDITY,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,"governance/audit artifacts exist, but replay blockers still prevent evidence use",bind audit checks to run manifest and eligibility gates
+DATA_TRUSTWORTHINESS,SAFE_BACKTEST_ELIGIBILITY,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,"governance/audit artifacts exist, but replay blockers still prevent evidence use",bind audit checks to run manifest and eligibility gates
+DATA_TRUSTWORTHINESS,CURRENT_SNAPSHOT_BLOCKER,PARTIAL,LINEAGE_OR_IMPLEMENTATION_GAP,"governance/audit artifacts exist, but replay blockers still prevent evidence use",bind audit checks to run manifest and eligibility gates

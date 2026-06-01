@@ -1,0 +1,2 @@
+﻿current_patch,status,scaffold_only_rows_created,next_internal_step,r11_purpose,v20_started,v19_21_created,official_outputs_created,reason
+V19.20-R10_SIGNAL_OUTCOME_BENCHMARK_SCAFFOLD_DRY_RUN_OR_BLOCKER_REVIEW,WARN,0,V19.20-R11_LOCAL_INPUT_COLLECTION_AND_SIGNAL_OUTCOME_SCAFFOLD_BACKLOG,"R11 remains non-official; retry exploratory scaffold use only if safe scaffold rows exist, otherwise plan local input collection.",FALSE,FALSE,FALSE,no complete safe local input linkage for scaffold row generation

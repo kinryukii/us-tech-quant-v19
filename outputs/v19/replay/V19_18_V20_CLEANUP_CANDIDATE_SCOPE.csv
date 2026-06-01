@@ -1,0 +1,15 @@
+﻿scope_id,scope_area,description,reason,priority,execution_allowed_in_v19_18,recommended_stage
+V20_SCOPE_001,artifact_consolidation,consolidate V19 replay/readiness artifacts,reduce contract drift,P1,FALSE,V19.19_V20_CLEANUP_AND_CONTRACT_FREEZE_PLAN
+V20_SCOPE_002,protected_baseline,freeze V18 protected baselines,preserve current aliases,P0,FALSE,V19.19_V20_CLEANUP_AND_CONTRACT_FREEZE_PLAN
+V20_SCOPE_003,blocked_readiness,freeze V19 blocked-readiness contracts,make blocked state auditable,P0,FALSE,V19.19_V20_CLEANUP_AND_CONTRACT_FREEZE_PLAN
+V20_SCOPE_004,paths,normalize output path conventions,avoid contract mismatch,P1,FALSE,V19.19_V20_CLEANUP_AND_CONTRACT_FREEZE_PLAN
+V20_SCOPE_005,read_first,normalize READ_FIRST safety flags,standardize gate review,P0,FALSE,V19.19_V20_CLEANUP_AND_CONTRACT_FREEZE_PLAN
+V20_SCOPE_006,snapshot_separation,separate current-snapshot artifacts from historical-as-of artifacts,prevent leakage,P0,FALSE,V19.19_V20_CLEANUP_AND_CONTRACT_FREEZE_PLAN
+V20_SCOPE_007,ingestion_contract,define future historical source ingestion contract,safe backfill prerequisite,P0,FALSE,V19.19_V20_CLEANUP_AND_CONTRACT_FREEZE_PLAN
+V20_SCOPE_008,factor_source_schema,define future factor source history schema,blocked V19.12 prerequisite,P0,FALSE,V19.19_V20_CLEANUP_AND_CONTRACT_FREEZE_PLAN
+V20_SCOPE_009,score_component_schema,define future score component history schema,blocked V19.13 prerequisite,P0,FALSE,V19.19_V20_CLEANUP_AND_CONTRACT_FREEZE_PLAN
+V20_SCOPE_010,formula_weight_schema,define formula/weight/version effective-date schema,blocked V19.14 prerequisite,P0,FALSE,V19.19_V20_CLEANUP_AND_CONTRACT_FREEZE_PLAN
+V20_SCOPE_011,source_quality_schema,define source quality history schema,blocked V19.15 prerequisite,P1,FALSE,V19.19_V20_CLEANUP_AND_CONTRACT_FREEZE_PLAN
+V20_SCOPE_012,eligibility_schema,define exclusion/eligibility lineage schema,blocked V19.16 prerequisite,P0,FALSE,V19.19_V20_CLEANUP_AND_CONTRACT_FREEZE_PLAN
+V20_SCOPE_013,validation_harness,define no-future-data validation harness,execution gate prerequisite,P0,FALSE,V19.19_V20_CLEANUP_AND_CONTRACT_FREEZE_PLAN
+V20_SCOPE_014,execution_disabled,keep recompute/replay/evidence/dynamic weights disabled until V20 contract review,preserve safety boundary,P0,FALSE,V19.19_V20_CLEANUP_AND_CONTRACT_FREEZE_PLAN

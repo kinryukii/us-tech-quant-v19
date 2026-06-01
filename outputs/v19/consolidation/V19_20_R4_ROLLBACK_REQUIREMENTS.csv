@@ -1,0 +1,10 @@
+﻿rollback_requirement_id,rollback_requirement,required_before_future_cleanup,complete_in_r4,reason
+ROLLBACK_001,git branch/commit backup,TRUE,FALSE,future cleanup cannot execute without rollback controls
+ROLLBACK_002,file hash snapshot,TRUE,FALSE,future cleanup cannot execute without rollback controls
+ROLLBACK_003,exact path list,TRUE,FALSE,future cleanup cannot execute without rollback controls
+ROLLBACK_004,archive location,TRUE,FALSE,future cleanup cannot execute without rollback controls
+ROLLBACK_005,restore command plan,TRUE,FALSE,future cleanup cannot execute without rollback controls
+ROLLBACK_006,post-cleanup validation command list,TRUE,FALSE,future cleanup cannot execute without rollback controls
+ROLLBACK_007,protected baseline hash recheck,TRUE,FALSE,future cleanup cannot execute without rollback controls
+ROLLBACK_008,current alias revalidation,TRUE,FALSE,future cleanup cannot execute without rollback controls
+ROLLBACK_009,READ_FIRST regeneration/review,TRUE,FALSE,future cleanup cannot execute without rollback controls

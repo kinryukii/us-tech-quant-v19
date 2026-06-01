@@ -1,0 +1,9 @@
+﻿rule_id,rule_text,mandatory,r2_execution_status,blocks_official_outputs_if_failed,addresses_prior_non_blocking_note
+CURRENT_ALIAS_VIEW_001,current aliases are views only,TRUE,PLAN_ONLY,TRUE,TRUE
+CURRENT_ALIAS_VIEW_002,current aliases are not fact sources,TRUE,PLAN_ONLY,TRUE,TRUE
+CURRENT_ALIAS_VIEW_003,current aliases cannot become historical truth,TRUE,PLAN_ONLY,TRUE,TRUE
+CURRENT_ALIAS_VIEW_004,current aliases cannot be used for official backtest evidence,TRUE,PLAN_ONLY,TRUE,TRUE
+CURRENT_ALIAS_VIEW_005,current aliases can be used for daily operator convenience only,TRUE,PLAN_ONLY,TRUE,TRUE
+CURRENT_ALIAS_VIEW_006,current aliases must point back to canonical hashed source artifacts in future design,TRUE,PLAN_ONLY,TRUE,TRUE
+CURRENT_ALIAS_VIEW_007,current aliases require source artifact ID and source hash when implemented,TRUE,PLAN_ONLY,TRUE,TRUE
+CURRENT_ALIAS_VIEW_008,current aliases must not overwrite canonical historical artifacts,TRUE,PLAN_ONLY,TRUE,TRUE

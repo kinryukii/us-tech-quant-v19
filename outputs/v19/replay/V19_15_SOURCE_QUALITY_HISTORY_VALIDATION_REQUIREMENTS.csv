@@ -1,0 +1,13 @@
+﻿validation_id,validation_name,required_in_v19_15,pass_condition,notes
+SQH_VLD_001,SOURCE_QUALITY_FIELDS_COMPLETE,TRUE,must be TRUE before any future execution stage,
+SQH_VLD_002,SOURCE_POLICY_FIELDS_COMPLETE,TRUE,must be TRUE before any future execution stage,
+SQH_VLD_003,FRESHNESS_AVAILABILITY_FIELDS_COMPLETE,TRUE,must be TRUE before any future execution stage,
+SQH_VLD_004,AS_OF_OR_EFFECTIVE_DATES_AVAILABLE,TRUE,must be TRUE before any future execution stage,
+SQH_VLD_005,TICKER_OR_SOURCE_LEVEL_LINEAGE_AVAILABLE_WHERE_NEEDED,TRUE,must be TRUE before any future execution stage,
+SQH_VLD_006,NO_CURRENT_ALIAS_LEAKAGE,TRUE,must be TRUE before any future execution stage,
+SQH_VLD_007,NO_POST_AS_OF_SOURCE_QUALITY_USAGE,TRUE,must be TRUE before any future execution stage,
+SQH_VLD_008,NO_SOURCE_QUALITY_SCORE_USED_FOR_FACTOR_EVIDENCE,TRUE,must be TRUE before any future execution stage,
+SQH_VLD_009,NO_DYNAMIC_WEIGHTING_BASED_ON_SOURCE_QUALITY,TRUE,must be TRUE before any future execution stage,
+SQH_VLD_010,CONSISTENT_WITH_V19_9_V19_10_V19_11_V19_12_V19_13_V19_14_GUARDRAILS,TRUE,must be TRUE before any future execution stage,
+SQH_VLD_011,PROTECTED_HASHES_UNCHANGED,TRUE,must be TRUE before any future execution stage,
+SQH_VLD_012,FORBIDDEN_OUTPUT_SCAN_CLEAR,TRUE,must be TRUE before any future execution stage,

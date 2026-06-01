@@ -1,0 +1,15 @@
+blocker_id,blocker_description,blocks_real_data_promotion,reason
+R17-RDP-001,R17 gate-only boundary,TRUE,Lineage and gate evidence remain planning-only.
+R17-RDP-002,lineage binding dry-run not executed,TRUE,Lineage and gate evidence remain planning-only.
+R17-RDP-003,source artifact binding not executed,TRUE,Lineage and gate evidence remain planning-only.
+R17-RDP-004,source path binding not executed,TRUE,Lineage and gate evidence remain planning-only.
+R17-RDP-005,certified source hash not computed,TRUE,Lineage and gate evidence remain planning-only.
+R17-RDP-006,input hash not computed,TRUE,Lineage and gate evidence remain planning-only.
+R17-RDP-007,certified run_id not created,TRUE,Lineage and gate evidence remain planning-only.
+R17-RDP-008,version lineage not inferred,TRUE,Lineage and gate evidence remain planning-only.
+R17-RDP-009,stale-data rule not executed,TRUE,Lineage and gate evidence remain planning-only.
+R17-RDP-010,leakage rule not executed,TRUE,Lineage and gate evidence remain planning-only.
+R17-RDP-011,no real signal history,TRUE,Lineage and gate evidence remain planning-only.
+R17-RDP-012,no real outcome table,TRUE,Lineage and gate evidence remain planning-only.
+R17-RDP-013,no real benchmark/regime history,TRUE,Lineage and gate evidence remain planning-only.
+R17-RDP-014,no formal promotion gate,TRUE,Lineage and gate evidence remain planning-only.

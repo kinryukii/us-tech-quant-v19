@@ -1,0 +1,6 @@
+﻿schema_id,primary_keys,required_dates,required_hashes,blocked_usage
+CANONICAL_FACT,entity_id;field_name;as_of_date;source_id,as_of_date;source_effective_date;ingested_at,input_hash;output_hash,current snapshot as historical fact
+FACTOR_SCORE_HISTORY,ticker;factor_id;as_of_date;formula_version,as_of_date;computed_at,input_hash;output_hash,score evidence without formula and source lineage
+STRATEGY_SIGNAL_HISTORY,ticker;strategy_id;as_of_date;signal_version,as_of_date;computed_at,input_hash;output_hash,official trading signal
+OUTCOME_HISTORY,ticker;as_of_date;horizon;benchmark_id,as_of_date;outcome_end_date,price_input_hash;output_hash,performance claim before review
+RUN_MANIFEST,run_id,run_timestamp;as_of_date,input_hashes;output_hashes,execution without manifest

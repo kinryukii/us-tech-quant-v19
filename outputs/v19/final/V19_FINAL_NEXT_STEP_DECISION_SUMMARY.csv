@@ -1,0 +1,7 @@
+decision_item,decision,allowed_now,requires_user_action,next_recommended_action,reason
+V19 sealed as framework-ready / handoff-ready,APPROVED,TRUE,FALSE,CREATE_GIT_TAG_AND_OPTIONAL_GITHUB_RELEASE_BEFORE_V20,V19 framework scope is complete and sealed; no execution path is opened.
+V20 not started,APPROVED,TRUE,FALSE,KEEP_V20_BLOCKED_UNTIL_USER_CONFIRMS_TAG_RELEASE,No V20 artifacts or execution have been started.
+Git tag recommended,APPROVED,TRUE,TRUE,git tag v19-final-seal-framework-handoff,Tagging is the correct handoff boundary before any future V20 work.
+GitHub release recommended,APPROVED,TRUE,TRUE,publish a GitHub release for the final V19 tag,A release packages the sealed V19 handoff artifacts for archival reference.
+Optional prune plan available but not executed,APPROVED,TRUE,TRUE,review the cleanup/prune plan after tag/release,Pruning remains a plan only and must not be executed now.
+V20 may start only after user confirms tag/release,APPROVED_WITH_BLOCK,FALSE,TRUE,wait for user confirmation before any V20 work,The seal preserves the final V19 boundary and keeps V20 blocked.

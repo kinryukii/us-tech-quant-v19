@@ -1,0 +1,9 @@
+﻿gate_id,gate_item,required_before_v20,v19_20_status,reason
+V20_GATE_001,all required V19.20 artifacts generated,TRUE,FRAMEWORK_CREATED,V19.20 is foundation/consolidation only
+V20_GATE_002,protected V18 hashes verified or missing recorded,TRUE,NOT_READY,V19.20 is foundation/consolidation only
+V20_GATE_003,cleanup reviewed without deletion/move,TRUE,NOT_READY,V19.20 is foundation/consolidation only
+V20_GATE_004,canonical schema approved,TRUE,NOT_READY,V19.20 is foundation/consolidation only
+V20_GATE_005,run manifest contract approved,TRUE,NOT_READY,V19.20 is foundation/consolidation only
+V20_GATE_006,factor registry reviewed,TRUE,NOT_READY,V19.20 is foundation/consolidation only
+V20_GATE_007,official dynamic weighting still disabled,TRUE,NOT_READY,V19.20 is foundation/consolidation only
+V20_GATE_008,official trading/recommendation still disabled,TRUE,NOT_READY,V19.20 is foundation/consolidation only

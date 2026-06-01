@@ -1,0 +1,10 @@
+﻿blocker_id,blocker_type,affected_as_of_dates,affected_tickers,affected_rows,blocks_price_layer,blocks_universe_layer,blocks_top20_layer,blocks_ranked_layer,blocks_replay_feature_matrix,blocks_factor_evidence,recommended_fix,priority,notes
+BLK_001,TOP20_HISTORICAL_SNAPSHOT_SEQUENCE_MISSING,8,20,8,FALSE,FALSE,TRUE,FALSE,TRUE,TRUE,V19.8_HISTORICAL_TOP20_RANKED_SNAPSHOT_REBUILD_DESIGN,P0,
+BLK_002,RANKED_HISTORICAL_SNAPSHOT_SEQUENCE_MISSING,8,317,8,FALSE,FALSE,FALSE,TRUE,TRUE,TRUE,V19.8_HISTORICAL_TOP20_RANKED_SNAPSHOT_REBUILD_DESIGN,P0,
+BLK_003,OFFICIAL_TRADING_CALENDAR_MISSING_OR_NOT_USED,8,0,8,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,add official exchange calendar source later if needed,P2,currently inferred calendar is acceptable for dry-run diagnostics
+BLK_004,SOURCE_GROUPS_DEFERRED,8,0,8,FALSE,FALSE,TRUE,TRUE,TRUE,TRUE,rebuild deferred source groups in staged patches,P1,
+BLK_005,CURRENT_CAPTURE_BLOCKED,8,337,337,FALSE,FALSE,TRUE,TRUE,TRUE,TRUE,do not treat current captures as historical truth,P0,
+BLK_006,FORWARD_RETURN_DISABLED,8,0,8,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,later patch after replay feature matrix readiness,P1,
+BLK_007,FACTOR_EVIDENCE_DISABLED,8,0,8,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,keep disabled until replay layer is valid,P1,
+BLK_008,DYNAMIC_WEIGHT_DISABLED,8,0,8,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,keep disabled,P1,
+BLK_009,SIMULATED_BUY_SELL_DISABLED,8,0,8,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,keep disabled,P1,

@@ -1,0 +1,2 @@
+﻿current_patch,status,planning_only,formula_weight_version_lineage_rebuild_executed,formula_weight_version_lineage_usable_for_recompute_now,recommended_next_patch,rationale,notes
+V19.14,WARN,TRUE,FALSE,FALSE,V19.15_SOURCE_QUALITY_HISTORY_REBUILD,planning completed; formula/weight/version lineage remains not execution-ready,V19_13_SCORE_COMPONENT_HISTORY_BLOCKED_ONLY

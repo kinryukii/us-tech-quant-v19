@@ -1,0 +1,9 @@
+﻿resolution_category,r14_rows,documentation_ready,execution_required,execution_allowed_now,can_support_scaffold_only_retry,can_support_real_data_generation,can_support_official_use,blocking_reason
+FIELD_ALIAS,6,TRUE,TRUE,FALSE,TRUE,FALSE,FALSE,documentation exists but execution remains prohibited in R15
+SOURCE_PATH_BINDING,9,TRUE,TRUE,FALSE,TRUE,FALSE,FALSE,documentation exists but execution remains prohibited in R15
+READ_ONLY_HASH_BINDING,7,TRUE,TRUE,FALSE,TRUE,FALSE,FALSE,documentation exists but execution remains prohibited in R15
+RUN_ID_DESIGN,7,TRUE,TRUE,FALSE,TRUE,FALSE,FALSE,documentation exists but execution remains prohibited in R15
+VERSION_BINDING,9,TRUE,TRUE,FALSE,TRUE,FALSE,FALSE,documentation exists but execution remains prohibited in R15
+STALE_DATA_RULE,9,TRUE,TRUE,FALSE,TRUE,FALSE,FALSE,documentation exists but execution remains prohibited in R15
+LEAKAGE_RULE,10,TRUE,TRUE,FALSE,TRUE,FALSE,FALSE,documentation exists but execution remains prohibited in R15
+UNRESOLVED_BLOCKERS,9,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,unresolved blockers remain

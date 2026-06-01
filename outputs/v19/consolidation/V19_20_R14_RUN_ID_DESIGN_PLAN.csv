@@ -1,0 +1,8 @@
+﻿run_id_rule,applies_to,allowed_for_scaffold_future,allowed_for_official_use,run_id_created_now,reason
+deterministic run_id from stage_id + timestamp + mode,scaffold generation,TRUE,FALSE,FALSE,run_id design only; no certified run IDs created in R14
+separate source run_id vs normalization run_id,all scaffold rows,TRUE,FALSE,FALSE,run_id design only; no certified run IDs created in R14
+preserve original run_id if present,legacy inputs,TRUE,FALSE,FALSE,run_id design only; no certified run IDs created in R14
+mark missing source run_id as MISSING_SOURCE_RUN_ID,legacy inputs,TRUE,FALSE,FALSE,run_id design only; no certified run IDs created in R14
+do not infer certified historical run_id from filename,all inputs,TRUE,FALSE,FALSE,run_id design only; no certified run IDs created in R14
+allow scaffold-generation run_id for scaffold outputs only,future scaffold outputs,TRUE,FALSE,FALSE,run_id design only; no certified run IDs created in R14
+block official use if source run_id missing,official gates,TRUE,FALSE,FALSE,run_id design only; no certified run IDs created in R14

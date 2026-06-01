@@ -1,0 +1,7 @@
+﻿target_field,alias_candidate,semantic_review_required,alias_available_for_retry,alias_applied_now,safe_for_scaffold_only,safe_for_official_use,reason
+ticker,ticker;Ticker;symbol;Symbol,FALSE,TRUE,FALSE,TRUE,FALSE,alias reviewed but not applied in R15
+date fields,latest_price_date;price_date;date;as_of_date,TRUE,TRUE,FALSE,TRUE,FALSE,alias reviewed but not applied in R15
+price fields,latest_close;close;adj_close;adjusted_close,TRUE,TRUE,FALSE,TRUE,FALSE,alias reviewed but not applied in R15
+rank fields,rank;latest_rank,TRUE,TRUE,FALSE,TRUE,FALSE,alias reviewed but not applied in R15
+score fields,composite_candidate_score;factor_score;technical_score,TRUE,TRUE,FALSE,TRUE,FALSE,alias reviewed but not applied in R15
+risk fields,event_risk;risk_level;options_risk_level,TRUE,TRUE,FALSE,TRUE,FALSE,alias reviewed but not applied in R15

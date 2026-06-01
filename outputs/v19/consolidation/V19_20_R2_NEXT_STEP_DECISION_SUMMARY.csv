@@ -1,0 +1,2 @@
+﻿current_patch,status,next_internal_step,r3_purpose,v20_started,v19_21_created,physical_migration_executed,official_outputs_created,reason
+V19.20-R2_CANONICAL_DATA_LAYER_AND_RUN_MANIFEST_EXECUTION_PLAN,WARN,V19.20-R3_PRIOR_RESULT_REMAP_TO_CANONICAL_CONTRACT_PLAN,"Map V18/V19 prior results into the canonical usage contract without physical migration, recomputation, performance claims, or official dynamic weighting.",FALSE,FALSE,FALSE,FALSE,canonical data layer and run manifest plan is now defined; prior result remap contract should be next

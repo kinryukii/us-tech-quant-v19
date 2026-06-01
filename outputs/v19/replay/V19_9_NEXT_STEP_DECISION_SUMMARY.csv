@@ -1,0 +1,2 @@
+﻿current_patch,status,historical_ranked_ready,historical_top20_ready,point_in_time_recompute_execution_allowed_now,recommended_next_patch,rationale,notes
+V19.9,WARN,FALSE,FALSE,FALSE,V19.10_RECOMPUTE_INPUT_AVAILABILITY_AUDIT,"conservative design complete, execution remains blocked",

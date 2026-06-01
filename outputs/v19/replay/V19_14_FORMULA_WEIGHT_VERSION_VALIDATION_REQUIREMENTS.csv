@@ -1,0 +1,11 @@
+﻿validation_id,validation_name,required_in_v19_14,pass_condition,notes
+FWV_VLD_001,FORMULA_FIELDS_COMPLETE,TRUE,must be TRUE before any future execution stage,
+FWV_VLD_002,WEIGHTS_SUM_OR_NORMALIZATION_RULES_DOCUMENTED,TRUE,must be TRUE before any future execution stage,
+FWV_VLD_003,VERSION_IDS_STABLE,TRUE,must be TRUE before any future execution stage,
+FWV_VLD_004,EFFECTIVE_OR_AS_OF_DATES_AVAILABLE,TRUE,must be TRUE before any future execution stage,
+FWV_VLD_005,NO_CURRENT_ALIAS_LEAKAGE,TRUE,must be TRUE before any future execution stage,
+FWV_VLD_006,NO_POST_AS_OF_FORMULA_WEIGHT_USAGE,TRUE,must be TRUE before any future execution stage,
+FWV_VLD_007,NO_DYNAMIC_WEIGHTS_UNLESS_FUTURE_STAGE_ALLOWS,TRUE,must be TRUE before any future execution stage,
+FWV_VLD_008,CONSISTENT_WITH_V19_9_V19_10_V19_11_V19_12_V19_13_GUARDRAILS,TRUE,must be TRUE before any future execution stage,
+FWV_VLD_009,PROTECTED_HASHES_UNCHANGED,TRUE,must be TRUE before any future execution stage,
+FWV_VLD_010,FORBIDDEN_OUTPUT_SCAN_CLEAR,TRUE,must be TRUE before any future execution stage,

@@ -1,0 +1,9 @@
+﻿blocker_id,blocker_name,severity,blocks_recompute_execution,required_fix_or_condition,notes
+FWV_B01,NO_SAFE_AS_OF_FORMULA_WEIGHT_VERSION_LINEAGE_CANDIDATE,HIGH,TRUE,address in later rebuild stages with guardrails preserved,V19_13_SCORE_COMPONENT_HISTORY_BLOCKED_ONLY
+FWV_B02,MISSING_HISTORICAL_FORMULA_EFFECTIVE_DATES,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+FWV_B03,MISSING_WEIGHT_VERSION_HISTORY,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+FWV_B04,CODE_ONLY_CURRENT_FORMULA_REFERENCE,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+FWV_B05,SCORE_COMPONENT_HISTORY_UNAVAILABLE,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+FWV_B06,FACTOR_SOURCE_HISTORY_UNAVAILABLE,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+FWV_B07,DYNAMIC_WEIGHTS_DISABLED,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+FWV_B08,RECOMPUTE_RANKING_TOP20_REPLAY_DISABLED_IN_V19_14,HIGH,TRUE,address in later rebuild stages with guardrails preserved,

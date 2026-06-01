@@ -1,0 +1,12 @@
+﻿output_name,purpose,created_in_v19_3,allowed_in_v19_3,earliest_allowed_patch,primary_key,required_columns,forbidden_columns_in_v19_3,no_future_data_rule,notes
+replay_as_of_snapshot_later,as-of replay snapshot,FALSE,FALSE,V19.4,ticker|as_of_date,"ticker,as_of_date,source_state","forward_return,evidence_metric,dynamic_weight,simulated_decision",strict_as_of_filter,
+replay_feature_matrix_later,feature matrix for replay,FALSE,FALSE,V19.4,ticker|as_of_date|feature_name,"ticker,as_of_date,feature_name,feature_value","forward_return,equity_curve",strict_as_of_filter,
+replay_universe_snapshot_later,point-in-time universe snapshot,FALSE,FALSE,V19.4,ticker|as_of_date,"ticker,as_of_date,rank_snapshot",future_rank,snapshot_archive_required,
+replay_signal_snapshot_later,point-in-time signal snapshot,FALSE,FALSE,V19.4,ticker|as_of_date|signal_name,"ticker,as_of_date,signal_name,signal_state",future_signal,signal_date<=as_of,
+replay_source_availability_later,source availability log,FALSE,FALSE,V19.4,source_module|as_of_date,"source_module,as_of_date,status",future_source_state,as_of_source_guard,
+replay_exclusion_log_later,exclusion reasons,FALSE,FALSE,V19.4,ticker|as_of_date|feature_name,"ticker,as_of_date,reason_code",none,block_if_missing_history,
+replay_validation_log_later,validation checks,FALSE,FALSE,V19.4,check_id|as_of_date,"check_id,as_of_date,status",none,strict_preflight,
+replay_forward_return_later,future forward-return calc,FALSE,FALSE,V19.5,ticker|as_of_date|horizon,"ticker,as_of_date,horizon,forward_return",none,must_separate_from_v19_3,
+replay_factor_evidence_later,factor evidence outputs,FALSE,FALSE,V19.5,feature_name|window|as_of_date,"feature_name,window,as_of_date,evidence",none,needs_replay_results,
+replay_dynamic_weight_later,dynamic weighting research,FALSE,FALSE,V19.6+,as_of_date|feature_name,"as_of_date,feature_name,weight_shadow",official_weight,blocked_in_v19_3,
+replay_simulated_decision_later,simulated buy/sell decision,FALSE,FALSE,V19.6+,ticker|as_of_date|simulation_id,"ticker,as_of_date,simulation_id,decision_state",official_recommendation,blocked_in_v19_3,

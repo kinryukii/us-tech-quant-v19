@@ -1,0 +1,2 @@
+﻿current_patch,status,normalized_scaffold_only_retry_rows_created,next_internal_step,r16_purpose,v20_started,v19_21_created,official_outputs_created,reason
+V19.20-R15_NORMALIZED_SCAFFOLD_DRY_RUN_RETRY_OR_BLOCKER_REVIEW,WARN,0,V19.20-R16_SOURCE_HASH_RUN_ID_BINDING_DRY_RUN_PLAN,"Design source hash/run_id binding dry run before another scaffold retry, with no official outputs.",FALSE,FALSE,FALSE,no safe retry rows generated because documentation-level plans were not executed

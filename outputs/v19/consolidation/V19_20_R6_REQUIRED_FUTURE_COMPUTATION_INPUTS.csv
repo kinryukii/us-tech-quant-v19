@@ -1,0 +1,15 @@
+﻿input_id,required_future_input,required_before_r7_computation,available_in_r6,reason
+FUTURE_INPUT_001,R5-eligible entity scope,TRUE,FALSE,R6 designs requirements and does not compute outputs
+FUTURE_INPUT_002,clean ticker/as_of signal table,TRUE,FALSE,R6 designs requirements and does not compute outputs
+FUTURE_INPUT_003,forward price windows,TRUE,FALSE,R6 designs requirements and does not compute outputs
+FUTURE_INPUT_004,benchmark price windows QQQ/SPY,TRUE,FALSE,R6 designs requirements and does not compute outputs
+FUTURE_INPUT_005,VIX or regime data if available,TRUE,FALSE,R6 designs requirements and does not compute outputs
+FUTURE_INPUT_006,event calendar if available,TRUE,FALSE,R6 designs requirements and does not compute outputs
+FUTURE_INPUT_007,source artifact hashes,TRUE,FALSE,R6 designs requirements and does not compute outputs
+FUTURE_INPUT_008,run IDs,TRUE,FALSE,R6 designs requirements and does not compute outputs
+FUTURE_INPUT_009,formula/weight/factor/strategy version bindings,TRUE,FALSE,R6 designs requirements and does not compute outputs
+FUTURE_INPUT_010,data freshness flags,TRUE,FALSE,R6 designs requirements and does not compute outputs
+FUTURE_INPUT_011,stale data flags,TRUE,FALSE,R6 designs requirements and does not compute outputs
+FUTURE_INPUT_012,sample quality metadata,TRUE,FALSE,R6 designs requirements and does not compute outputs
+FUTURE_INPUT_013,leakage check fields,TRUE,FALSE,R6 designs requirements and does not compute outputs
+FUTURE_INPUT_014,exploratory label fields,TRUE,FALSE,R6 designs requirements and does not compute outputs

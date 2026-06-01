@@ -1,0 +1,11 @@
+﻿check_id,check_name,required_inputs,blocks_exploratory,blocks_official,blocks_dynamic_adjustment,required_resolution_before_computation
+LEAKAGE_CHECK_001,current alias used as source,as_of_date;signal_date;source timestamps;version effective dates;outcome/benchmark windows,TRUE,TRUE,TRUE,must pass or row remains blocked
+LEAKAGE_CHECK_002,current snapshot field used for historical signal,as_of_date;signal_date;source timestamps;version effective dates;outcome/benchmark windows,TRUE,TRUE,TRUE,must pass or row remains blocked
+LEAKAGE_CHECK_003,signal date after outcome start,as_of_date;signal_date;source timestamps;version effective dates;outcome/benchmark windows,TRUE,TRUE,TRUE,must pass or row remains blocked
+LEAKAGE_CHECK_004,signal date after benchmark start,as_of_date;signal_date;source timestamps;version effective dates;outcome/benchmark windows,TRUE,TRUE,TRUE,must pass or row remains blocked
+LEAKAGE_CHECK_005,post-as-of price used in signal,as_of_date;signal_date;source timestamps;version effective dates;outcome/benchmark windows,TRUE,TRUE,TRUE,must pass or row remains blocked
+LEAKAGE_CHECK_006,post-as-of benchmark data used in signal,as_of_date;signal_date;source timestamps;version effective dates;outcome/benchmark windows,TRUE,TRUE,TRUE,must pass or row remains blocked
+LEAKAGE_CHECK_007,post-as-of event/regime data used in signal,as_of_date;signal_date;source timestamps;version effective dates;outcome/benchmark windows,TRUE,TRUE,TRUE,must pass or row remains blocked
+LEAKAGE_CHECK_008,formula/weight version after as_of_date,as_of_date;signal_date;source timestamps;version effective dates;outcome/benchmark windows,TRUE,TRUE,TRUE,must pass or row remains blocked
+LEAKAGE_CHECK_009,source artifact modified after as_of_date without timestamp certification,as_of_date;signal_date;source timestamps;version effective dates;outcome/benchmark windows,TRUE,TRUE,TRUE,must pass or row remains blocked
+LEAKAGE_CHECK_010,manual override after as_of_date,as_of_date;signal_date;source timestamps;version effective dates;outcome/benchmark windows,TRUE,TRUE,TRUE,must pass or row remains blocked

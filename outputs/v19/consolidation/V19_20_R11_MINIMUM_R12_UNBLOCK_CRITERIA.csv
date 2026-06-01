@@ -1,0 +1,11 @@
+﻿criterion_id,criterion,required_before_r12,current_status,execution_allowed_now,reason
+R12_CRITERION_001,R11 candidate source lists accepted,TRUE,RECORDED_FOR_REVIEW,FALSE,R12 should design normalization only
+R12_CRITERION_002,P0 candidate source families identified,TRUE,RECORDED_FOR_REVIEW,FALSE,R12 should design normalization only
+R12_CRITERION_003,required field gap matrix complete,TRUE,RECORDED_FOR_REVIEW,FALSE,R12 should design normalization only
+R12_CRITERION_004,run_id/hash binding gaps identified,TRUE,RECORDED_FOR_REVIEW,FALSE,R12 should design normalization only
+R12_CRITERION_005,version binding gaps identified,TRUE,RECORDED_FOR_REVIEW,FALSE,R12 should design normalization only
+R12_CRITERION_006,benchmark availability status recorded,TRUE,RECORDED_FOR_REVIEW,FALSE,R12 should design normalization only
+R12_CRITERION_007,no external download required,TRUE,RECORDED_FOR_REVIEW,FALSE,R12 should design normalization only
+R12_CRITERION_008,no real data row generation required,TRUE,RECORDED_FOR_REVIEW,FALSE,R12 should design normalization only
+R12_CRITERION_009,normalization plan remains design-only,TRUE,RECORDED_FOR_REVIEW,FALSE,R12 should design normalization only
+R12_CRITERION_010,official-use flags remain false,TRUE,RECORDED_FOR_REVIEW,FALSE,R12 should design normalization only

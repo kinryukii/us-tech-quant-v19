@@ -1,0 +1,6 @@
+﻿scaffold_type,local_inputs_found,minimum_required_fields_present,safe_to_generate_scaffold_rows,rows_to_generate_now,real_data_rows_created,production_table_created,official_use_allowed,reason
+SIGNAL_SCAFFOLD,0,FALSE,FALSE,0,FALSE,FALSE,FALSE,local candidates discovered but complete cross-layer safe linkage is not proven; blocker review only
+OUTCOME_SCAFFOLD,0,FALSE,FALSE,0,FALSE,FALSE,FALSE,local candidates discovered but complete cross-layer safe linkage is not proven; blocker review only
+BENCHMARK_SCAFFOLD,0,FALSE,FALSE,0,FALSE,FALSE,FALSE,local candidates discovered but complete cross-layer safe linkage is not proven; blocker review only
+MARKET_REGIME_SCAFFOLD,0,FALSE,FALSE,0,FALSE,FALSE,FALSE,local candidates discovered but complete cross-layer safe linkage is not proven; blocker review only
+SAMPLE_METADATA_SCAFFOLD,0,FALSE,FALSE,0,FALSE,FALSE,FALSE,local candidates discovered but complete cross-layer safe linkage is not proven; blocker review only

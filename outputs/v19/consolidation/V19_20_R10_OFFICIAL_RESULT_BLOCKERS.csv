@@ -1,0 +1,11 @@
+﻿blocker_id,blocker,active,official_use_allowed,reason
+OFFICIAL_BLOCKER_001,R10 is scaffold-only,TRUE,FALSE,R10 blocker review; no production or official use
+OFFICIAL_BLOCKER_002,no official outcome table,TRUE,FALSE,R10 blocker review; no production or official use
+OFFICIAL_BLOCKER_003,no official signal table,TRUE,FALSE,R10 blocker review; no production or official use
+OFFICIAL_BLOCKER_004,no official benchmark table,TRUE,FALSE,R10 blocker review; no production or official use
+OFFICIAL_BLOCKER_005,no certified historical truth,TRUE,FALSE,R10 blocker review; no production or official use
+OFFICIAL_BLOCKER_006,no official performance metrics,TRUE,FALSE,R10 blocker review; no production or official use
+OFFICIAL_BLOCKER_007,no sample quality certification,TRUE,FALSE,R10 blocker review; no production or official use
+OFFICIAL_BLOCKER_008,no factor evidence lineage,TRUE,FALSE,R10 blocker review; no production or official use
+OFFICIAL_BLOCKER_009,no formal promotion review,TRUE,FALSE,R10 blocker review; no production or official use
+OFFICIAL_BLOCKER_010,V19.20 boundary prohibits official claims,TRUE,FALSE,R10 blocker review; no production or official use

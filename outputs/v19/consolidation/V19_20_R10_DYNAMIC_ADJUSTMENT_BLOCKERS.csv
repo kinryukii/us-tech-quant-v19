@@ -1,0 +1,9 @@
+﻿blocker_id,blocker,active,official_use_allowed,reason
+DYNAMIC_BLOCKER_001,no official backtest,TRUE,FALSE,R10 blocker review; no production or official use
+DYNAMIC_BLOCKER_002,no factor evidence,TRUE,FALSE,R10 blocker review; no production or official use
+DYNAMIC_BLOCKER_003,no certified outcome table,TRUE,FALSE,R10 blocker review; no production or official use
+DYNAMIC_BLOCKER_004,no sample quality,TRUE,FALSE,R10 blocker review; no production or official use
+DYNAMIC_BLOCKER_005,no shadow review result,TRUE,FALSE,R10 blocker review; no production or official use
+DYNAMIC_BLOCKER_006,no formal promotion gate,TRUE,FALSE,R10 blocker review; no production or official use
+DYNAMIC_BLOCKER_007,official weight change disabled,TRUE,FALSE,R10 blocker review; no production or official use
+DYNAMIC_BLOCKER_008,scaffold rows are not dynamic-weight inputs,TRUE,FALSE,R10 blocker review; no production or official use

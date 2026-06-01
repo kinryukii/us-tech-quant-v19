@@ -1,0 +1,8 @@
+﻿hash_binding_item,hash_algorithm,required_for_scaffold,required_for_official,hash_computation_allowed_future,hash_computed_now,requires_source_mutation,blocks_official_if_missing,reason
+compute source artifact hash read-only,SHA256,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,future read-only hash plan; no source hashes computed in R14
+compute input hash from source artifacts,SHA256,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,future read-only hash plan; no source hashes computed in R14
+compute output hash after generated scaffold output,SHA256,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,future read-only hash plan; no source hashes computed in R14
+carry protected baseline hash,SHA256,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,future read-only hash plan; no source hashes computed in R14
+recheck V18 protected hashes before cleanup/migration,SHA256,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,future read-only hash plan; no source hashes computed in R14
+block promotion on hash mismatch,SHA256,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,future read-only hash plan; no source hashes computed in R14
+store hash in run manifest,SHA256,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,future read-only hash plan; no source hashes computed in R14

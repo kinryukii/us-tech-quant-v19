@@ -1,0 +1,14 @@
+framework_component,source_output,row_count,design_ready,execution_ready,official_use_ready,requires_v20_resolution,reason
+signal-level backtest contract,outputs/v19/consolidation/V19_20_R20_SIGNAL_LEVEL_BACKTEST_FRAMEWORK_CONTRACT.csv,5,TRUE,FALSE,FALSE,TRUE,Backtest/outcome framework is design-only and not executable in V19.
+strategy-level backtest contract,outputs/v19/consolidation/V19_20_R20_STRATEGY_LEVEL_BACKTEST_FRAMEWORK_CONTRACT.csv,10,TRUE,FALSE,FALSE,TRUE,Backtest/outcome framework is design-only and not executable in V19.
+portfolio-level backtest contract,outputs/v19/consolidation/V19_20_R20_PORTFOLIO_LEVEL_BACKTEST_FRAMEWORK_CONTRACT.csv,5,TRUE,FALSE,FALSE,TRUE,Backtest/outcome framework is design-only and not executable in V19.
+outcome window contract,outputs/v19/consolidation/V19_20_R20_OUTCOME_WINDOW_CONTRACT.csv,8,TRUE,FALSE,FALSE,TRUE,Backtest/outcome framework is design-only and not executable in V19.
+benchmark-relative outcome contract,outputs/v19/consolidation/V19_20_R20_BENCHMARK_RELATIVE_OUTCOME_CONTRACT.csv,6,TRUE,FALSE,FALSE,TRUE,Backtest/outcome framework is design-only and not executable in V19.
+market-regime dependency contract,outputs/v19/consolidation/V19_20_R20_MARKET_REGIME_DEPENDENCY_CONTRACT.csv,9,TRUE,FALSE,FALSE,TRUE,Backtest/outcome framework is design-only and not executable in V19.
+sample quality contract,outputs/v19/consolidation/V19_20_R20_SAMPLE_METADATA_AND_QUALITY_CONTRACT.csv,6,TRUE,FALSE,FALSE,TRUE,Backtest/outcome framework is design-only and not executable in V19.
+leakage-safe backtest gate,outputs/v19/consolidation/V19_20_R20_LEAKAGE_SAFE_BACKTEST_GATE_REQUIREMENTS.csv,5,TRUE,FALSE,FALSE,TRUE,Backtest/outcome framework is design-only and not executable in V19.
+exploratory backtest boundary,outputs/v19/consolidation/V19_20_R20_EXPLORATORY_BACKTEST_BOUNDARY.csv,1,TRUE,FALSE,FALSE,TRUE,Backtest/outcome framework is design-only and not executable in V19.
+official backtest promotion gate,outputs/v19/consolidation/V19_20_R20_OFFICIAL_BACKTEST_PROMOTION_GATE.csv,1,TRUE,FALSE,FALSE,TRUE,Backtest/outcome framework is design-only and not executable in V19.
+backtest input schema requirement,outputs/v19/consolidation/V19_20_R20_BACKTEST_INPUT_SCHEMA_REQUIREMENT.csv,12,TRUE,FALSE,FALSE,TRUE,Backtest/outcome framework is design-only and not executable in V19.
+backtest output schema requirement,outputs/v19/consolidation/V19_20_R20_BACKTEST_OUTPUT_SCHEMA_REQUIREMENT.csv,6,TRUE,FALSE,FALSE,TRUE,Backtest/outcome framework is design-only and not executable in V19.
+performance metric definition requirement,outputs/v19/consolidation/V19_20_R20_PERFORMANCE_METRIC_DEFINITION_REQUIREMENT.csv,15,TRUE,FALSE,FALSE,TRUE,Backtest/outcome framework is design-only and not executable in V19.

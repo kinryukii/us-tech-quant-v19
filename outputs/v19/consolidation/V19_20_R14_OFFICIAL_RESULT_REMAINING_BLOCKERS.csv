@@ -1,0 +1,11 @@
+﻿blocker_id,blocker,active,official_use_allowed,reason
+OFFICIAL_REMAINING_001,R14 planning-only boundary,TRUE,FALSE,carried forward by R14 planning-only boundary
+OFFICIAL_REMAINING_002,no real normalized signal history,TRUE,FALSE,carried forward by R14 planning-only boundary
+OFFICIAL_REMAINING_003,no real outcome table,TRUE,FALSE,carried forward by R14 planning-only boundary
+OFFICIAL_REMAINING_004,no real benchmark table,TRUE,FALSE,carried forward by R14 planning-only boundary
+OFFICIAL_REMAINING_005,no forward return calculation,TRUE,FALSE,carried forward by R14 planning-only boundary
+OFFICIAL_REMAINING_006,no performance metrics,TRUE,FALSE,carried forward by R14 planning-only boundary
+OFFICIAL_REMAINING_007,no certified historical truth,TRUE,FALSE,carried forward by R14 planning-only boundary
+OFFICIAL_REMAINING_008,no official factor evidence lineage,TRUE,FALSE,carried forward by R14 planning-only boundary
+OFFICIAL_REMAINING_009,no sample quality certification,TRUE,FALSE,carried forward by R14 planning-only boundary
+OFFICIAL_REMAINING_010,no formal promotion review,TRUE,FALSE,carried forward by R14 planning-only boundary

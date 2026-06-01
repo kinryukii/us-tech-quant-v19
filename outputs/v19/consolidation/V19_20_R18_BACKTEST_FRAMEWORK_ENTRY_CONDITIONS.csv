@@ -1,0 +1,6 @@
+entry_condition,condition_status,allows_backtest_framework_design,allows_forward_return_calculation,allows_benchmark_relative_return_calculation,allows_performance_metrics,allows_official_backtest,reason
+final lineage blockers registered,SATISFIED,TRUE,FALSE,FALSE,FALSE,FALSE,Design-only backtest framework work may proceed.
+real data remains blocked,SATISFIED,FALSE,FALSE,FALSE,FALSE,FALSE,Real backtests remain blocked.
+forward-return calculations remain blocked,SATISFIED,FALSE,FALSE,FALSE,FALSE,FALSE,No return calculations are allowed.
+benchmark-relative calculations remain blocked,SATISFIED,FALSE,FALSE,FALSE,FALSE,FALSE,No benchmark-relative calculations are allowed.
+official backtest remains blocked,SATISFIED,FALSE,FALSE,FALSE,FALSE,FALSE,Official backtests are not allowed.

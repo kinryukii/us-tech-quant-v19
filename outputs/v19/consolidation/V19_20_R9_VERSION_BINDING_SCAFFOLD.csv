@@ -1,0 +1,10 @@
+﻿version_field,required_for_factor_signal,required_for_strategy_signal,required_for_ranking_score_signal,required_for_risk_signal,required_for_market_regime,blocks_exploratory_if_missing,blocks_official_if_missing,blocks_dynamic_if_missing,notes
+factor_registry_version,TRUE,FALSE,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,version binding scaffold only
+strategy_registry_version,FALSE,TRUE,FALSE,FALSE,FALSE,TRUE,TRUE,TRUE,version binding scaffold only
+formula_version,TRUE,FALSE,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,version binding scaffold only
+weight_version,TRUE,FALSE,TRUE,FALSE,FALSE,TRUE,TRUE,TRUE,version binding scaffold only
+source_policy_version,TRUE,TRUE,FALSE,TRUE,TRUE,TRUE,TRUE,TRUE,version binding scaffold only
+eligibility_rule_version,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,TRUE,TRUE,version binding scaffold only
+risk_policy_version,FALSE,FALSE,FALSE,TRUE,FALSE,TRUE,TRUE,TRUE,version binding scaffold only
+market_regime_version,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,TRUE,TRUE,version binding scaffold only
+data_trustworthiness_policy_version,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,TRUE,version binding scaffold only

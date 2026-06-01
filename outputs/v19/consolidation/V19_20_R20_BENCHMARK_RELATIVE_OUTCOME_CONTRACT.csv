@@ -1,0 +1,7 @@
+benchmark_contract_id,benchmark_id,benchmark_role,required_benchmark_price_history,required_benchmark_date_alignment,requires_benchmark_return_calculation,requires_relative_return_calculation,benchmark_return_calculated_now,benchmark_relative_return_calculated_now,ready_for_framework_only,ready_for_execution,reason
+BC01,SPY,core,benchmark_price_history;benchmark_date,benchmark_date_alignment,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,Benchmark-relative outcome requirement is framework-only.
+BC02,QQQ,core,benchmark_price_history;benchmark_date,benchmark_date_alignment,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,Benchmark-relative outcome requirement is framework-only.
+BC03,XLK,sector,benchmark_price_history;benchmark_date,benchmark_date_alignment,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,Benchmark-relative outcome requirement is framework-only.
+BC04,SOXX,sector,benchmark_price_history;benchmark_date,benchmark_date_alignment,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,Benchmark-relative outcome requirement is framework-only.
+BC05,IWM,broad,benchmark_price_history;benchmark_date,benchmark_date_alignment,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,Benchmark-relative outcome requirement is framework-only.
+BC06,CUSTOM_TECH_BENCHMARK_PLACEHOLDER,placeholder,benchmark_price_history;benchmark_date,benchmark_date_alignment,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,Benchmark-relative outcome requirement is framework-only.

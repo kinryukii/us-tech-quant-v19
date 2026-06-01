@@ -1,0 +1,13 @@
+﻿blocker_id,blocker,active,official_use_allowed,reason
+PROMOTION_BLOCKER_001,missing certified PIT lineage,TRUE,FALSE,R10 blocker review; no production or official use
+PROMOTION_BLOCKER_002,missing source hash,TRUE,FALSE,R10 blocker review; no production or official use
+PROMOTION_BLOCKER_003,missing run_id,TRUE,FALSE,R10 blocker review; no production or official use
+PROMOTION_BLOCKER_004,missing as_of_date,TRUE,FALSE,R10 blocker review; no production or official use
+PROMOTION_BLOCKER_005,missing benchmark history,TRUE,FALSE,R10 blocker review; no production or official use
+PROMOTION_BLOCKER_006,missing outcome windows,TRUE,FALSE,R10 blocker review; no production or official use
+PROMOTION_BLOCKER_007,missing forward price windows,TRUE,FALSE,R10 blocker review; no production or official use
+PROMOTION_BLOCKER_008,missing stale-data checks,TRUE,FALSE,R10 blocker review; no production or official use
+PROMOTION_BLOCKER_009,missing leakage checks,TRUE,FALSE,R10 blocker review; no production or official use
+PROMOTION_BLOCKER_010,scaffold-only status,TRUE,FALSE,R10 blocker review; no production or official use
+PROMOTION_BLOCKER_011,no human approval,TRUE,FALSE,R10 blocker review; no production or official use
+PROMOTION_BLOCKER_012,no formal gate review,TRUE,FALSE,R10 blocker review; no production or official use

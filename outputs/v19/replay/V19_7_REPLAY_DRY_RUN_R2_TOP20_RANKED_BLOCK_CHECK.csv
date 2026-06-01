@@ -1,0 +1,3 @@
+﻿check_id,source_archive,row_count,current_capture_only_count,historical_as_of_valid_count,valid_for_current_baseline_reference_count,block_status,blocks_real_replay,blocking_issue,notes
+BLOCK_001,V19_6_CURRENT_TOP20_CAPTURE_ARCHIVE.csv,20,20,0,20,BLOCKED_CURRENT_CAPTURE_ONLY,TRUE,CURRENT_CAPTURE_ONLY_NOT_HISTORICAL,must remain blocked until real historical snapshot sequence exists
+BLOCK_002,V19_6_CURRENT_RANKED_CAPTURE_ARCHIVE.csv,317,317,0,317,BLOCKED_CURRENT_CAPTURE_ONLY,TRUE,CURRENT_CAPTURE_ONLY_NOT_HISTORICAL,must remain blocked until real historical snapshot sequence exists

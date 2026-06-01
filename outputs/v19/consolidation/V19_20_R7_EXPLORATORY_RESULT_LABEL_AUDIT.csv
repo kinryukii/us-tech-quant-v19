@@ -1,0 +1,5 @@
+﻿output_file,rows_checked,missing_exploratory_only_label_count,missing_not_official_backtest_label_count,missing_not_factor_evidence_label_count,missing_not_performance_claim_label_count,missing_not_trading_signal_label_count,unsafe_label_rows,label_audit_status
+V19_20_R7_FACTOR_EXPLORATORY_DRY_RUN_RESULTS.csv,0,0,0,0,0,0,0,PASS
+V19_20_R7_STRATEGY_EXPLORATORY_DRY_RUN_RESULTS.csv,0,0,0,0,0,0,0,PASS
+V19_20_R7_ENTITY_HORIZON_OUTCOME_DRY_RUN.csv,0,0,0,0,0,0,0,PASS
+V19_20_R7_BENCHMARK_NORMALIZATION_DRY_RUN.csv,0,0,0,0,0,0,0,PASS

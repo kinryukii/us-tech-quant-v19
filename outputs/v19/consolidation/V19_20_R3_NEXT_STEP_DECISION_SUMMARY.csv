@@ -1,0 +1,2 @@
+﻿current_patch,status,next_internal_step,r4_purpose,v20_started,v19_21_created,physical_remap_executed,recompute_executed,historical_truth_created,official_outputs_created,reason
+V19.20-R3_PRIOR_RESULT_REMAP_TO_CANONICAL_CONTRACT_PLAN,WARN,V19.20-R4_CLEANUP_EXECUTION_DRY_RUN_PLAN,Prepare a dry-run-only cleanup execution plan using V19.20 cleanup candidate manifests and R3 canonical usage contracts; R4 must not delete/move files.,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,prior result canonical usage contracts are defined; cleanup dry-run planning can now use them

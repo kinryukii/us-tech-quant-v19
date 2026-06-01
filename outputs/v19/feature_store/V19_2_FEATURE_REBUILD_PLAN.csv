@@ -1,0 +1,12 @@
+﻿rebuild_group,source_categories,feature_count,rebuild_required,priority,proposed_method,leakage_risk,dependency,expected_output_table,notes
+CURRENT_TOP20_HISTORY,CURRENT_TOP20,28,TRUE,P0,archive_daily_current_top20,MEDIUM,ticker+as_of snapshot,feature_values_daily,
+CURRENT_RANKED_HISTORY,CURRENT_RANKED,31,TRUE,P0,archive_daily_current_ranked,MEDIUM,ticker+as_of snapshot,feature_values_daily,
+TECHNICAL_TIMING_HISTORY,TECHNICAL_TIMING,520,TRUE,P1,recompute_from_price_history,MEDIUM,price cache + as_of,feature_values_daily,
+STRATEGY_SIGNAL_HISTORY,SIGNAL_BACKTEST|STRATEGY_RESEARCH,241,TRUE,P0,persist_signal_matrix_daily,MEDIUM,strategy run logs,feature_values_daily,
+RISK_EVENT_HISTORY,EVENT_RISK,285,TRUE,P1,event timestamp normalization,HIGH,event_time + publish_lag,feature_values_daily,
+OPTIONS_RISK_HISTORY,OPTIONS_RISK,87,TRUE,P1,options snapshot archive,MEDIUM,vendor timestamp,feature_values_daily,
+ACTION_STATE_HISTORY,ACTION_PACKET|OPS_READ_FIRST,12,TRUE,P1,read-only action state snapshots,MEDIUM,daily artifact capture,feature_values_daily,
+SOURCE_QUALITY_HISTORY,BACKTEST_READINESS|OPS_READ_FIRST|READ_CENTER_REPORT|SEALED_BASELINE,90,TRUE,P1,source gate history rollup,MEDIUM,read_first log lineage,feature_values_daily,
+DECISION_MATRIX_HISTORY,DECISION_MATRIX,29,TRUE,P1,decision state archive,MEDIUM,ticker+as_of decision snapshots,feature_values_daily,
+POSITION_PORTFOLIO_HISTORY,EXIT_MATRIX|POSITION_PORTFOLIO_MATRIX,70,TRUE,P1,position-context simulation ledger,MEDIUM,sim/real position feed,feature_values_daily,
+UNKNOWN_REVIEW_REQUIRED_BUCKET,UNKNOWN,3878,TRUE,P1,manual triage then map role,HIGH,feature owner review,feature_values_event,

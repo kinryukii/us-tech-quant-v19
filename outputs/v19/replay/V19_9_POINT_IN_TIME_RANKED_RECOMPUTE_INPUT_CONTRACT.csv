@@ -1,0 +1,10 @@
+﻿input_group,required_for_future_recompute,required_fields,source_reference,point_in_time_rule,availability_status_now,allowed_for_future_recompute,notes
+AS_OF_CALENDAR,TRUE,"as_of_date,is_observed_trading_date",outputs/v19/historical_sources/V19_6_TICKER_UNIVERSE_HISTORY_CANDIDATE.csv,as_of_date <= source_timestamp,PARTIAL,TRUE,calendar set must be explicit and deterministic
+TICKER_UNIVERSE_AS_OF,TRUE,"as_of_date,ticker,eligibility_flags",outputs/v19/historical_sources/V19_6_TICKER_UNIVERSE_HISTORY_CANDIDATE.csv,universe row date must be <= as_of_date,PARTIAL,TRUE,current top20/ranked cannot define historical universe
+PRICE_HISTORY_UP_TO_AS_OF,TRUE,"ticker,date,close,source_file",outputs/v19/historical_sources/V19_6_PRICE_HISTORY_INDEX.csv,use only dates <= as_of_date,AVAILABLE,TRUE,price-only cannot reconstruct ranked/top20 by itself
+FACTOR_SOURCE_HISTORY,TRUE,"factor_inputs,effective_timestamp",V19_2_POINT_IN_TIME_FEATURE_CONTRACT,effective timestamp <= as_of_date,NOT_EXECUTABLE_YET,FALSE,needs future point-in-time recompute execution layer
+SCORE_COMPONENT_HISTORY,TRUE,"component_name,component_value,effective_timestamp",V19_2_POINT_IN_TIME_FEATURE_CONTRACT,component timestamp <= as_of_date,PARTIAL,FALSE,requires validated component lineage
+SOURCE_QUALITY_HISTORY,TRUE,"source_name,as_of_date,quality_status",V19_6_SOURCE_AVAILABILITY_HISTORY,quality status must be as_of-scoped,PARTIAL,TRUE,
+RANKING_FORMULA_AND_WEIGHT_VERSION,TRUE,"formula_version,weight_version,effective_date",ops/read_first + code lineage,version effective_date <= as_of_date,PARTIAL,TRUE,must freeze version per as_of
+EXCLUSION_AND_ELIGIBILITY_RULES,TRUE,"rule_name,rule_value,effective_date",ops/read_first + universe policy outputs,rules must be as_of-effective only,PARTIAL,TRUE,
+CURRENT_ALIASES_REFERENCE_ONLY,TRUE,"ticker,rank,score,current_snapshot_date",V18 current top/ranked aliases,"reference-only, never historical truth",AVAILABLE,FALSE,for validation/diff only

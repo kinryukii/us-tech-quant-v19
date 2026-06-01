@@ -1,0 +1,10 @@
+market_regime_component_id,regime_name,required_fields,required_market_inputs,requires_regime_definition,requires_regime_history,regime_history_created_now,ready_for_framework_only,ready_for_execution,reason
+MR01,BULL_MARKET,regime_date;regime_state;source_hash;run_id,benchmark_returns;volatility;event_calendar;policy_state,TRUE,TRUE,FALSE,TRUE,FALSE,Market-regime dependency is defined but not created now.
+MR02,BEAR_MARKET,regime_date;regime_state;source_hash;run_id,benchmark_returns;volatility;event_calendar;policy_state,TRUE,TRUE,FALSE,TRUE,FALSE,Market-regime dependency is defined but not created now.
+MR03,SIDEWAYS_MARKET,regime_date;regime_state;source_hash;run_id,benchmark_returns;volatility;event_calendar;policy_state,TRUE,TRUE,FALSE,TRUE,FALSE,Market-regime dependency is defined but not created now.
+MR04,HIGH_VOLATILITY,regime_date;regime_state;source_hash;run_id,benchmark_returns;volatility;event_calendar;policy_state,TRUE,TRUE,FALSE,TRUE,FALSE,Market-regime dependency is defined but not created now.
+MR05,LOW_VOLATILITY,regime_date;regime_state;source_hash;run_id,benchmark_returns;volatility;event_calendar;policy_state,TRUE,TRUE,FALSE,TRUE,FALSE,Market-regime dependency is defined but not created now.
+MR06,RISK_ON,regime_date;regime_state;source_hash;run_id,benchmark_returns;volatility;event_calendar;policy_state,TRUE,TRUE,FALSE,TRUE,FALSE,Market-regime dependency is defined but not created now.
+MR07,RISK_OFF,regime_date;regime_state;source_hash;run_id,benchmark_returns;volatility;event_calendar;policy_state,TRUE,TRUE,FALSE,TRUE,FALSE,Market-regime dependency is defined but not created now.
+MR08,RATE_SENSITIVE,regime_date;regime_state;source_hash;run_id,benchmark_returns;volatility;event_calendar;policy_state,TRUE,TRUE,FALSE,TRUE,FALSE,Market-regime dependency is defined but not created now.
+MR09,AI_SEMICONDUCTOR_CYCLE,regime_date;regime_state;source_hash;run_id,benchmark_returns;volatility;event_calendar;policy_state,TRUE,TRUE,FALSE,TRUE,FALSE,Market-regime dependency is defined but not created now.

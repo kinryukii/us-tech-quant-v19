@@ -1,0 +1,13 @@
+﻿quality_rule_id,quality_rule_name,required_threshold_future,warning_threshold_future,blocks_official_claim,blocks_shadow_promotion,reason
+QUALITY_001,minimum total observations,>=100 factor rows or >=50 strategy rows,< threshold,TRUE,TRUE,quality rule is required before any future promotion beyond exploratory labels
+QUALITY_002,minimum unique tickers,>=20,<10,TRUE,TRUE,quality rule is required before any future promotion beyond exploratory labels
+QUALITY_003,minimum distinct as_of_dates,>=20,<10,TRUE,TRUE,quality rule is required before any future promotion beyond exploratory labels
+QUALITY_004,minimum forward horizon coverage,1d/5d/10d/20d present,missing any required horizon,TRUE,TRUE,quality rule is required before any future promotion beyond exploratory labels
+QUALITY_005,minimum benchmark coverage,>=95% benchmark-aligned rows,<90%,TRUE,TRUE,quality rule is required before any future promotion beyond exploratory labels
+QUALITY_006,minimum market regime diversity,>=2 regime buckets,single regime only,TRUE,TRUE,quality rule is required before any future promotion beyond exploratory labels
+QUALITY_007,maximum single-ticker concentration,<20%,>30%,TRUE,TRUE,quality rule is required before any future promotion beyond exploratory labels
+QUALITY_008,maximum single-period concentration,<25%,>40%,TRUE,TRUE,quality rule is required before any future promotion beyond exploratory labels
+QUALITY_009,missing data thresholds,<5% key fields missing,>10%,TRUE,TRUE,quality rule is required before any future promotion beyond exploratory labels
+QUALITY_010,stale price thresholds,0 stale rows for official promotion,any stale row warning,TRUE,TRUE,quality rule is required before any future promotion beyond exploratory labels
+QUALITY_011,current snapshot leakage zero tolerance,0 leakage rows,any leakage,TRUE,TRUE,quality rule is required before any future promotion beyond exploratory labels
+QUALITY_012,post-as-of leakage zero tolerance,0 leakage rows,any leakage,TRUE,TRUE,quality rule is required before any future promotion beyond exploratory labels

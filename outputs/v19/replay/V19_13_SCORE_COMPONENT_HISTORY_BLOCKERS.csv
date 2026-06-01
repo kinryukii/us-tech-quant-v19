@@ -1,0 +1,6 @@
+﻿blocker_id,blocker_name,severity,blocks_recompute_execution,required_fix_or_condition,notes
+SCH_B01,NO_SAFE_AS_OF_SCORE_COMPONENT_CANDIDATE,HIGH,TRUE,address in later rebuild stages with guardrails preserved,V19_12_FACTOR_SOURCE_HISTORY_BLOCKED_ONLY
+SCH_B02,CURRENT_SNAPSHOT_LEAKAGE_BLOCKED,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+SCH_B03,PARTIAL_TIMESTAMP_OR_NO_HISTORY,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+SCH_B04,RECOMPUTE_RANKING_TOP20_REPLAY_DISABLED_IN_V19_13,HIGH,TRUE,address in later rebuild stages with guardrails preserved,
+SCH_B05,FACTOR_EVIDENCE_AND_TRADING_OUTPUTS_DISABLED,HIGH,TRUE,address in later rebuild stages with guardrails preserved,

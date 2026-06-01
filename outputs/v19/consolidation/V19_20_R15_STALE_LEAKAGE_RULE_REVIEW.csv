@@ -1,0 +1,20 @@
+﻿rule_type,rule_name,required_fields_present,rule_plan_available,rule_executed_now,rule_ready_for_retry,rule_ready_for_official_use,reason
+STALE,latest price date alignment,PARTIAL_REVIEW_REQUIRED,TRUE,FALSE,FALSE,FALSE,rule plan reviewed; check execution prohibited in R15
+STALE,benchmark price date alignment,PARTIAL_REVIEW_REQUIRED,TRUE,FALSE,FALSE,FALSE,rule plan reviewed; check execution prohibited in R15
+STALE,stale ticker detection,PARTIAL_REVIEW_REQUIRED,TRUE,FALSE,FALSE,FALSE,rule plan reviewed; check execution prohibited in R15
+STALE,missing ticker handling,PARTIAL_REVIEW_REQUIRED,TRUE,FALSE,FALSE,FALSE,rule plan reviewed; check execution prohibited in R15
+STALE,delisted ticker handling,PARTIAL_REVIEW_REQUIRED,TRUE,FALSE,FALSE,FALSE,rule plan reviewed; check execution prohibited in R15
+STALE,mixed-date ranking detection,PARTIAL_REVIEW_REQUIRED,TRUE,FALSE,FALSE,FALSE,rule plan reviewed; check execution prohibited in R15
+STALE,missing forward window handling,PARTIAL_REVIEW_REQUIRED,TRUE,FALSE,FALSE,FALSE,rule plan reviewed; check execution prohibited in R15
+STALE,missing benchmark window handling,PARTIAL_REVIEW_REQUIRED,TRUE,FALSE,FALSE,FALSE,rule plan reviewed; check execution prohibited in R15
+STALE,stale source artifact handling,PARTIAL_REVIEW_REQUIRED,TRUE,FALSE,FALSE,FALSE,rule plan reviewed; check execution prohibited in R15
+LEAKAGE,current alias used as source,PARTIAL_REVIEW_REQUIRED,TRUE,FALSE,FALSE,FALSE,rule plan reviewed; check execution prohibited in R15
+LEAKAGE,current snapshot field used for historical signal,PARTIAL_REVIEW_REQUIRED,TRUE,FALSE,FALSE,FALSE,rule plan reviewed; check execution prohibited in R15
+LEAKAGE,signal date after outcome start,PARTIAL_REVIEW_REQUIRED,TRUE,FALSE,FALSE,FALSE,rule plan reviewed; check execution prohibited in R15
+LEAKAGE,signal date after benchmark start,PARTIAL_REVIEW_REQUIRED,TRUE,FALSE,FALSE,FALSE,rule plan reviewed; check execution prohibited in R15
+LEAKAGE,post-as-of price used in signal,PARTIAL_REVIEW_REQUIRED,TRUE,FALSE,FALSE,FALSE,rule plan reviewed; check execution prohibited in R15
+LEAKAGE,post-as-of benchmark data used in signal,PARTIAL_REVIEW_REQUIRED,TRUE,FALSE,FALSE,FALSE,rule plan reviewed; check execution prohibited in R15
+LEAKAGE,post-as-of event/regime data used in signal,PARTIAL_REVIEW_REQUIRED,TRUE,FALSE,FALSE,FALSE,rule plan reviewed; check execution prohibited in R15
+LEAKAGE,formula/weight version after as_of_date,PARTIAL_REVIEW_REQUIRED,TRUE,FALSE,FALSE,FALSE,rule plan reviewed; check execution prohibited in R15
+LEAKAGE,source artifact modified after as_of_date without timestamp certification,PARTIAL_REVIEW_REQUIRED,TRUE,FALSE,FALSE,FALSE,rule plan reviewed; check execution prohibited in R15
+LEAKAGE,manual override after as_of_date,PARTIAL_REVIEW_REQUIRED,TRUE,FALSE,FALSE,FALSE,rule plan reviewed; check execution prohibited in R15

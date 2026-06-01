@@ -1,0 +1,15 @@
+﻿source_group,source_path_or_pattern,source_exists,file_count,row_count_total,earliest_observed_date,latest_observed_date,ticker_count,required_for_minimal_replay,valid_for_v19_7_dry_run_r2,blocking_issue,notes
+TRADING_CALENDAR_HISTORY,outputs/v19/historical_sources/V19_6_TRADING_CALENDAR_HISTORY.csv,TRUE,1,16144,1962-04-02,2026-05-29,320,TRUE,TRUE,,inferred observed-date calendar only
+PRICE_HISTORY,data/prices;outputs/v18/price;outputs/v18/data;state/v18,TRUE,2369,2018527,1962-04-02,2026-05-29,320,TRUE,TRUE,,local read-only index
+TICKER_UNIVERSE_HISTORY,outputs/v19/historical_sources/V19_6_TICKER_UNIVERSE_HISTORY_CANDIDATE.csv,TRUE,1,733926,1962-04-02,2026-05-29,320,TRUE,TRUE,,candidate based on price-history coverage
+CURRENT_TOP20_CAPTURE_ARCHIVE,outputs/v19/historical_sources/V19_6_CURRENT_TOP20_CAPTURE_ARCHIVE.csv,TRUE,1,20,2026-05-31,2026-05-31,20,TRUE,FALSE,CURRENT_CAPTURE_ONLY_NOT_HISTORICAL,valid only for current baseline reference
+CURRENT_RANKED_CAPTURE_ARCHIVE,outputs/v19/historical_sources/V19_6_CURRENT_RANKED_CAPTURE_ARCHIVE.csv,TRUE,1,317,2026-05-31,2026-05-31,317,TRUE,FALSE,CURRENT_CAPTURE_ONLY_NOT_HISTORICAL,valid only for current baseline reference
+SOURCE_AVAILABILITY_HISTORY,outputs/v19/historical_sources/V19_6_SOURCE_AVAILABILITY_HISTORY.csv,TRUE,1,14,2026-05-31,2026-05-31,0,TRUE,TRUE,,this output
+STRATEGY_SIGNAL_HISTORY,outputs/v18/strategy_research,TRUE,6,0,,,0,FALSE,FALSE,NOT_REBUILT_IN_V19_6,deferred
+TECHNICAL_TIMING_HISTORY,outputs/v18/technical_timing,TRUE,21,0,,,0,FALSE,FALSE,NOT_REBUILT_IN_V19_6,deferred
+RISK_EVENT_HISTORY,outputs/v18/event_risk;state/v18,TRUE,22,0,,,0,FALSE,FALSE,NOT_REBUILT_IN_V19_6,deferred
+OPTIONS_RISK_HISTORY,outputs/v18/options,TRUE,7,0,,,0,FALSE,FALSE,NOT_REBUILT_IN_V19_6,deferred
+ACTION_STATE_HISTORY,outputs/v18/action_plan,TRUE,11,0,,,0,FALSE,FALSE,NOT_REBUILT_IN_V19_6,deferred; not an official recommendation source
+DECISION_MATRIX_HISTORY,outputs/v18/decision_research,TRUE,19,0,,,0,FALSE,FALSE,NOT_REBUILT_IN_V19_6,deferred; research-only
+POSITION_PORTFOLIO_HISTORY,outputs/v18/decision_research/V18_53D_POSITION_PORTFOLIO_MATRIX.csv,TRUE,1,0,,,0,FALSE,FALSE,DEFERRED_POSITION_CONTEXT_NOT_BUILT,deferred
+UNKNOWN_REVIEW_REQUIRED_BUCKET,outputs/v19/feature_store/V19_2_POINT_IN_TIME_FEATURE_CONTRACT.csv,TRUE,1,0,,,0,FALSE,FALSE,UNKNOWN_FEATURES_REMAIN_BLOCKED,manual review required

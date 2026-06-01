@@ -1,0 +1,14 @@
+run_id_component,component_required,candidate_source_field,derived_now,created_now,semantic_review_required,future_binding_required,safe_for_scaffold_only_future,safe_for_official_use_now,reason
+normalization_run_id,TRUE,normalization_run_id,FALSE,FALSE,TRUE,TRUE,TRUE,FALSE,Design-only run_id schema component for future scaffold binding.
+source_run_id,TRUE,source_run_id,FALSE,FALSE,TRUE,TRUE,TRUE,FALSE,Design-only run_id schema component for future scaffold binding.
+source_artifact_id,TRUE,source_artifact_id,FALSE,FALSE,TRUE,TRUE,TRUE,FALSE,Design-only run_id schema component for future scaffold binding.
+canonical_source_path,TRUE,canonical_source_path,FALSE,FALSE,TRUE,TRUE,TRUE,FALSE,Design-only run_id schema component for future scaffold binding.
+source_path_or_family,TRUE,source_path_or_family,FALSE,FALSE,TRUE,TRUE,TRUE,FALSE,Design-only run_id schema component for future scaffold binding.
+as_of_date,TRUE,as_of_date,FALSE,FALSE,TRUE,TRUE,TRUE,FALSE,Design-only run_id schema component for future scaffold binding.
+signal_date,TRUE,signal_date,FALSE,FALSE,TRUE,TRUE,TRUE,FALSE,Design-only run_id schema component for future scaffold binding.
+price_date,TRUE,price_date,FALSE,FALSE,TRUE,TRUE,TRUE,FALSE,Design-only run_id schema component for future scaffold binding.
+source_hash,TRUE,source_hash,FALSE,FALSE,TRUE,TRUE,TRUE,FALSE,Design-only run_id schema component for future scaffold binding.
+input_hash,TRUE,input_hash,FALSE,FALSE,TRUE,TRUE,TRUE,FALSE,Design-only run_id schema component for future scaffold binding.
+version_id,TRUE,version_id,FALSE,FALSE,TRUE,TRUE,TRUE,FALSE,Design-only run_id schema component for future scaffold binding.
+execution_context,TRUE,execution_context,FALSE,FALSE,TRUE,TRUE,TRUE,FALSE,Design-only run_id schema component for future scaffold binding.
+scaffold_type,TRUE,scaffold_type,FALSE,FALSE,TRUE,TRUE,TRUE,FALSE,Design-only run_id schema component for future scaffold binding.

@@ -1,0 +1,13 @@
+scope_area,completion_status,final_checkpoint,framework_ready,execution_ready,official_use_allowed,v20_handoff_required,reason
+V18/V19 cleanup and governance boundary,COMPLETE,V19_FINAL_HANDOFF_AND_SEAL,TRUE,FALSE,FALSE,TRUE,Final seal is reporting/handoff only; no execution or official use is opened.
+current/historical separation,COMPLETE,V19_FINAL_HANDOFF_AND_SEAL,TRUE,FALSE,FALSE,TRUE,Final seal is reporting/handoff only; no execution or official use is opened.
+normalized scaffold planning,COMPLETE,V19_FINAL_HANDOFF_AND_SEAL,TRUE,FALSE,FALSE,TRUE,Final seal is reporting/handoff only; no execution or official use is opened.
+lineage blocker finalization,COMPLETE,V19_FINAL_HANDOFF_AND_SEAL,TRUE,FALSE,FALSE,TRUE,Final seal is reporting/handoff only; no execution or official use is opened.
+factor registry,COMPLETE,V19_FINAL_HANDOFF_AND_SEAL,TRUE,FALSE,FALSE,TRUE,Final seal is reporting/handoff only; no execution or official use is opened.
+strategy registry,COMPLETE,V19_FINAL_HANDOFF_AND_SEAL,TRUE,FALSE,FALSE,TRUE,Final seal is reporting/handoff only; no execution or official use is opened.
+backtest/outcome framework,COMPLETE,V19_FINAL_HANDOFF_AND_SEAL,TRUE,FALSE,FALSE,TRUE,Final seal is reporting/handoff only; no execution or official use is opened.
+sample quality framework,COMPLETE,V19_FINAL_HANDOFF_AND_SEAL,TRUE,FALSE,FALSE,TRUE,Final seal is reporting/handoff only; no execution or official use is opened.
+dynamic weighting gate framework,COMPLETE,V19_FINAL_HANDOFF_AND_SEAL,TRUE,FALSE,FALSE,TRUE,Final seal is reporting/handoff only; no execution or official use is opened.
+official-use blocker framework,COMPLETE,V19_FINAL_HANDOFF_AND_SEAL,TRUE,FALSE,FALSE,TRUE,Final seal is reporting/handoff only; no execution or official use is opened.
+V20 handoff,COMPLETE,V19_FINAL_HANDOFF_AND_SEAL,TRUE,FALSE,FALSE,TRUE,Final seal is reporting/handoff only; no execution or official use is opened.
+repository cleanup/prune planning,COMPLETE,V19_FINAL_HANDOFF_AND_SEAL,TRUE,FALSE,FALSE,FALSE,Final seal is reporting/handoff only; no execution or official use is opened.

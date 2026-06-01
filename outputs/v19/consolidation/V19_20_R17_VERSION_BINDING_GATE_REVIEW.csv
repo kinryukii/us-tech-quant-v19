@@ -1,0 +1,10 @@
+source_path_or_family,version_field,version_plan_available,depends_on_artifact_id,depends_on_canonical_source_path,depends_on_source_hash,depends_on_input_hash,depends_on_run_id,version_inferred_now,version_gate_ready_for_scaffold_retry,version_gate_ready_for_real_data,version_gate_ready_for_official_use,reason
+R17_VERSION_GATE,factor_registry_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Version binding is planned but not executed.
+R17_VERSION_GATE,strategy_registry_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Version binding is planned but not executed.
+R17_VERSION_GATE,formula_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Version binding is planned but not executed.
+R17_VERSION_GATE,weight_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Version binding is planned but not executed.
+R17_VERSION_GATE,source_policy_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Version binding is planned but not executed.
+R17_VERSION_GATE,eligibility_rule_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Version binding is planned but not executed.
+R17_VERSION_GATE,risk_policy_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Version binding is planned but not executed.
+R17_VERSION_GATE,market_regime_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Version binding is planned but not executed.
+R17_VERSION_GATE,data_trustworthiness_policy_version,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,Version binding is planned but not executed.

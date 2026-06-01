@@ -1,0 +1,16 @@
+blocker_id,blocker_description,blocks_real_data_promotion,reason
+R18-RDP-001,final lineage blocker register boundary,TRUE,Final lineage blocker register confirms no real data promotion path.
+R18-RDP-002,scaffold retry blocked,TRUE,Final lineage blocker register confirms no real data promotion path.
+R18-RDP-003,source artifact ID not executed,TRUE,Final lineage blocker register confirms no real data promotion path.
+R18-RDP-004,canonical source path not executed,TRUE,Final lineage blocker register confirms no real data promotion path.
+R18-RDP-005,certified source hash not computed,TRUE,Final lineage blocker register confirms no real data promotion path.
+R18-RDP-006,input hash not computed,TRUE,Final lineage blocker register confirms no real data promotion path.
+R18-RDP-007,certified run_id not created,TRUE,Final lineage blocker register confirms no real data promotion path.
+R18-RDP-008,hash/run_id pairing not executed,TRUE,Final lineage blocker register confirms no real data promotion path.
+R18-RDP-009,version binding not executed,TRUE,Final lineage blocker register confirms no real data promotion path.
+R18-RDP-010,stale-data rule not executed,TRUE,Final lineage blocker register confirms no real data promotion path.
+R18-RDP-011,leakage rule not executed,TRUE,Final lineage blocker register confirms no real data promotion path.
+R18-RDP-012,no real signal history,TRUE,Final lineage blocker register confirms no real data promotion path.
+R18-RDP-013,no real outcome table,TRUE,Final lineage blocker register confirms no real data promotion path.
+R18-RDP-014,no real benchmark/regime history,TRUE,Final lineage blocker register confirms no real data promotion path.
+R18-RDP-015,no formal promotion gate,TRUE,Final lineage blocker register confirms no real data promotion path.

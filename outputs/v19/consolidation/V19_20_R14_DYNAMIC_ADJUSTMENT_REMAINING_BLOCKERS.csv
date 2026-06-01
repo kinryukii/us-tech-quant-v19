@@ -1,0 +1,9 @@
+﻿blocker_id,blocker,active,official_use_allowed,reason
+DYNAMIC_REMAINING_001,no official backtest,TRUE,FALSE,carried forward by R14 planning-only boundary
+DYNAMIC_REMAINING_002,no factor evidence,TRUE,FALSE,carried forward by R14 planning-only boundary
+DYNAMIC_REMAINING_003,no certified outcome linkage,TRUE,FALSE,carried forward by R14 planning-only boundary
+DYNAMIC_REMAINING_004,no sample quality,TRUE,FALSE,carried forward by R14 planning-only boundary
+DYNAMIC_REMAINING_005,no shadow review output,TRUE,FALSE,carried forward by R14 planning-only boundary
+DYNAMIC_REMAINING_006,no promotion gate,TRUE,FALSE,carried forward by R14 planning-only boundary
+DYNAMIC_REMAINING_007,no official weight-change authorization,TRUE,FALSE,carried forward by R14 planning-only boundary
+DYNAMIC_REMAINING_008,scaffold-only outputs cannot become dynamic-weight inputs,TRUE,FALSE,carried forward by R14 planning-only boundary

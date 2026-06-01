@@ -1,0 +1,11 @@
+rule_name,required_fields,depends_on_artifact_id,depends_on_canonical_source_path,depends_on_source_hash,depends_on_input_hash,depends_on_run_id,depends_on_version_binding,rule_plan_available,required_fields_present,rule_executed_now,leakage_gate_ready_for_scaffold_retry,leakage_gate_ready_for_real_data,leakage_gate_ready_for_official_use,reason
+MISSING,source_path;current_snapshot_used,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Leakage logic remains a planned dependency, not an executed check."
+MISSING,current_snapshot_used;as_of_date,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Leakage logic remains a planned dependency, not an executed check."
+MISSING,signal_date;forward_start,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Leakage logic remains a planned dependency, not an executed check."
+MISSING,signal_date;benchmark_start,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Leakage logic remains a planned dependency, not an executed check."
+MISSING,as_of_date;price_date,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Leakage logic remains a planned dependency, not an executed check."
+MISSING,as_of_date;benchmark_date,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Leakage logic remains a planned dependency, not an executed check."
+MISSING,as_of_date;event_date,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Leakage logic remains a planned dependency, not an executed check."
+MISSING,formula_version;weight_version;as_of_date,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Leakage logic remains a planned dependency, not an executed check."
+MISSING,source_hash;as_of_date,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Leakage logic remains a planned dependency, not an executed check."
+MISSING,manual_override_date;as_of_date,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,"Leakage logic remains a planned dependency, not an executed check."
