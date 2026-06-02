@@ -1,5 +1,6 @@
 param(
     [string]$Root = "D:\us-tech-quant",
+    [Alias("UseYFinance")]
     [switch]$UseYFinanceForFullUniverseRecompute,
     [switch]$ApplyFullUniverseRecomputedCandidates
 )

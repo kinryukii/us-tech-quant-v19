@@ -200,7 +200,11 @@ def update_forward_outcomes(tracker: pd.DataFrame) -> pd.DataFrame:
                 x.at[i, completed_col] = False
                 continue
 
-            x.at[i, obs_date_col] = target_date
+            if obs_date_col in x.columns:
+
+                x[obs_date_col] = x[obs_date_col].astype('object')
+
+            x.at[i, obs_date_col] = str(target_date)
             x.at[i, obs_close_col] = target_close
             x.at[i, ret_col] = target_close / base_close - 1
             x.at[i, completed_col] = True

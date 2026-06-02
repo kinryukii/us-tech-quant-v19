@@ -245,6 +245,28 @@ def numeric_rank_valid(rows: list[dict[str, str]]) -> bool:
     return all(to_float(row.get("rank")) is not None for row in rows)
 
 
+def parse_iso_date(value: object) -> str:
+    text = str(value or "").strip()
+    if not re.match(r"^\d{4}-\d{2}-\d{2}$", text):
+        return ""
+    try:
+        return datetime.strptime(text, "%Y-%m-%d").date().isoformat()
+    except ValueError:
+        return ""
+
+
+def max_date_from_rows(rows: list[dict[str, str]], fields: Sequence[str]) -> str:
+    dates: list[str] = []
+    for row in rows:
+        for field in fields:
+            value = parse_iso_date(row.get(field, ""))
+            if not value:
+                continue
+            dates.append(value)
+            break
+    return max(dates) if dates else ""
+
+
 def latest_freeze(rows: list[dict[str, str]]) -> set[str]:
     by_date: dict[str, set[str]] = {}
     for row in rows:
@@ -309,6 +331,38 @@ def download_prices_yf(ticker: str) -> tuple[list[dict[str, object]], str]:
         return rows, "" if rows else "yfinance rows not parseable"
     except Exception as exc:
         return [], f"yfinance fetch failed: {type(exc).__name__}"
+
+
+def download_latest_price_yf(ticker: str) -> tuple[dict[str, str] | None, str]:
+    try:
+        import yfinance as yf  # type: ignore
+        import pandas as pd  # type: ignore
+
+        df = yf.download(ticker.replace(".", "-"), period="15d", interval="1d", auto_adjust=False, progress=False, threads=False)
+        if df is None or df.empty:
+            return None, "yfinance latest returned empty data"
+        if hasattr(df.columns, "nlevels") and df.columns.nlevels > 1:
+            df.columns = [c[0] for c in df.columns]
+        df = df.reset_index()
+        date_col = next((c for c in ("Date", "Datetime", "date", "datetime") if c in df.columns), None)
+        close_col = next((c for c in ("Close", "Adj Close", "close", "adj_close") if c in df.columns), None)
+        if date_col is None or close_col is None:
+            return None, "yfinance latest missing date or close column"
+        df[date_col] = pd.to_datetime(df[date_col], errors="coerce")
+        df[close_col] = pd.to_numeric(df[close_col], errors="coerce")
+        df = df[df[date_col].notna()]
+        df = df[df[close_col].notna()]
+        df = df.sort_values(date_col)
+        if df.empty:
+            return None, "yfinance latest has no valid close"
+        last = df.iloc[-1]
+        return {
+            "latest_price_date": str(pd.to_datetime(last[date_col]).date()),
+            "latest_close": str(float(last[close_col])),
+            "price_data_source": "YFINANCE_LATEST_15D",
+        }, ""
+    except Exception as exc:
+        return None, f"yfinance latest fetch failed: {type(exc).__name__}"
 
 
 def pct(a: float, b: float) -> str:
@@ -532,6 +586,11 @@ def make_report(summary: dict[str, object], failure_counts: Counter, failures: l
         f"- technical success/failure: `{summary['technical_calculation_success_count']}` / `{summary['technical_calculation_failure_count']}`",
         f"- ranking merge success/failure: `{summary['ranking_merge_success_count']}` / `{summary['ranking_merge_failure_count']}`",
         f"- rank eligible/ineligible: `{summary['rank_eligible_count']}` / `{summary['rank_ineligible_count']}`",
+        f"- recomputed ranked latest_price_date distribution: `{summary['recomputed_ranked_latest_price_date_distribution']}`",
+        f"- recomputed single latest_price_date: `{summary['recomputed_single_latest_price_date']}`",
+        f"- full-universe apply freshness floor date: `{summary['full_universe_apply_freshness_floor_date']}`",
+        f"- yfinance recompute date validation ok: `{summary['yfinance_recompute_date_validation_ok']}`",
+        f"- yfinance recompute not stale ok: `{summary['yfinance_recompute_not_stale_ok']}`",
         f"- apply executed: `{summary['apply_full_universe_recomputed_candidates']}`",
         f"- backup path: `{summary['backup_path']}`",
         f"- expected freeze not expanded yet: `{summary['expected_freeze_not_expanded_yet']}`",
@@ -681,19 +740,35 @@ def main() -> int:
 
         if targeted_retry or not existing_factor or not existing_tech:
             cache_path = root / PRICE_CACHE / f"{ticker}.csv"
-            prices, price_error = load_prices(cache_path)
-            price_source = rel(root, cache_path)
-            if not prices and args.use_yfinance_for_full_universe_recompute:
+            if args.use_yfinance_for_full_universe_recompute:
                 prices, yf_error = download_prices_yf(ticker)
                 price_source = "YFINANCE_IN_MEMORY"
                 price_error = yf_error
-                if yf_error:
+                if not prices:
                     yfinance_failed_errors[ticker] = yf_error
+                else:
+                    latest_yf_price, latest_yf_error = download_latest_price_yf(ticker)
+                    if latest_yf_price:
+                        prices = apply_force_latest_to_prices(prices, latest_yf_price)
+                        price_source = "YFINANCE_IN_MEMORY_PLUS_YFINANCE_LATEST_15D"
+                        evidence.append("YFINANCE_LATEST_15D")
+                    elif latest_yf_error and not price_error:
+                        price_error = latest_yf_error
+            else:
+                prices, price_error = load_prices(cache_path)
+                price_source = rel(root, cache_path)
             if prices:
                 force_price_for_ticker = force_latest_prices.get(str(ticker).strip().upper())
-                if force_price_for_ticker:
+                force_date = parse_iso_date((force_price_for_ticker or {}).get("latest_price_date", ""))
+                current_price_date = parse_iso_date(prices[-1].get("date", ""))
+                force_is_not_stale = bool(force_date and (not current_price_date or force_date >= current_price_date))
+                if force_price_for_ticker and (not args.use_yfinance_for_full_universe_recompute or force_is_not_stale):
                     prices = apply_force_latest_to_prices(prices, force_price_for_ticker)
-                    price_source = "LOCAL_PRICE_CACHE_PLUS_FORCE_YFINANCE_LATEST_CLOSE"
+                    price_source = (
+                        "YFINANCE_IN_MEMORY_PLUS_FORCE_YFINANCE_LATEST_CLOSE"
+                        if args.use_yfinance_for_full_universe_recompute
+                        else "LOCAL_PRICE_CACHE_PLUS_FORCE_YFINANCE_LATEST_CLOSE"
+                    )
                 evidence.append(price_source)
                 if len(prices) >= 120:
                     if not existing_factor:
@@ -736,7 +811,10 @@ def main() -> int:
 
         # FORCE_PRICE_INGEST_R2: override stale latest price fields before row construction.
         force_price = force_latest_prices.get(str(ticker).strip().upper())
-        if force_price:
+        force_date = parse_iso_date((force_price or {}).get("latest_price_date", ""))
+        latest_date_str = parse_iso_date(latest_date)
+        force_is_not_stale = bool(force_date and (not latest_date_str or force_date >= latest_date_str))
+        if force_price and (not args.use_yfinance_for_full_universe_recompute or force_is_not_stale):
             latest_date = force_price["latest_price_date"]
             latest_close = force_price["latest_close"]
             price_source = "LOCAL_PRICE_CACHE_PLUS_FORCE_YFINANCE_LATEST_CLOSE"
@@ -958,8 +1036,36 @@ def main() -> int:
     backup_path = "NONE"
     applied = False
     expected_freeze_not_expanded = bool(len(ranked_rows) > len(freeze_set))
+    ranked_latest_date_counts = Counter(parse_iso_date(row.get("latest_price_date", "")) for row in ranked_rows)
+    ranked_latest_date_counts.pop("", None)
+    ranked_valid_latest_date_count = sum(ranked_latest_date_counts.values())
+    ranked_latest_dates_summary = ", ".join(f"{date}={count}" for date, count in sorted(ranked_latest_date_counts.items()))
+    recomputed_single_latest_date = next(iter(ranked_latest_date_counts)) if len(ranked_latest_date_counts) == 1 else ""
+    freshness_floor_date = max(
+        max_date_from_rows(factor_current, ["latest_price_date", "price_date"]),
+        max_date_from_rows(tech_current, ["price_date", "latest_price_date"]),
+        max_date_from_rows(full_current, ["latest_price_date", "price_date"]),
+        max_date_from_rows(ranked_current, ["latest_price_date", "price_date"]),
+    )
+    yfinance_recompute_date_validation_ok = (
+        not args.use_yfinance_for_full_universe_recompute
+        or (bool(ranked_rows) and ranked_valid_latest_date_count == len(ranked_rows) and len(ranked_latest_date_counts) == 1)
+    )
+    yfinance_recompute_not_stale_ok = (
+        not args.use_yfinance_for_full_universe_recompute
+        or (bool(freshness_floor_date) and bool(recomputed_single_latest_date) and recomputed_single_latest_date >= freshness_floor_date)
+    )
     if args.apply_full_universe_recomputed_candidates and not fail_reasons:
-        if len(status_rows) == len(universe) and duplicate_count == 0 and len(ranked_rows) >= len(full_set_before):
+        if not yfinance_recompute_date_validation_ok:
+            fail_reasons.append("apply blocked because yfinance recompute latest_price_date distribution is empty or mixed")
+        elif args.use_yfinance_for_full_universe_recompute and not freshness_floor_date:
+            fail_reasons.append("apply blocked because yfinance recompute freshness floor could not be established")
+        elif not yfinance_recompute_not_stale_ok:
+            fail_reasons.append(
+                f"apply blocked because yfinance recompute latest_price_date {recomputed_single_latest_date or 'NONE'} "
+                f"is older than freshness floor {freshness_floor_date}"
+            )
+        elif len(status_rows) == len(universe) and duplicate_count == 0 and len(ranked_rows) >= len(full_set_before):
             backup_dir = root / "archive/v18/full_universe_recompute_backups" / run_id
             backup_dir.mkdir(parents=True, exist_ok=True)
             backup(root, backup_dir, [CURRENT_RANKED, CURRENT_FULL, CURRENT_TOP, CURRENT_FACTOR, CURRENT_TECH])
@@ -1004,6 +1110,11 @@ def main() -> int:
         "ranking_merge_failure_count": len(status_rows) - len(ranked_rows),
         "rank_eligible_count": len(ranked_rows),
         "rank_ineligible_count": len(status_rows) - len(ranked_rows),
+        "recomputed_ranked_latest_price_date_distribution": ranked_latest_dates_summary,
+        "recomputed_single_latest_price_date": recomputed_single_latest_date,
+        "full_universe_apply_freshness_floor_date": freshness_floor_date,
+        "yfinance_recompute_date_validation_ok": str(yfinance_recompute_date_validation_ok).upper(),
+        "yfinance_recompute_not_stale_ok": str(yfinance_recompute_not_stale_ok).upper(),
         "current_full_candidate_count_before": len(full_set_before),
         "current_full_candidate_count_after": len(ranked_rows) if applied else len(full_set_before),
         "current_ranked_candidates_count_before": len(ranked_set_before),
@@ -1077,6 +1188,11 @@ def main() -> int:
         f"RANKING_MERGE_FAILURE_COUNT: {summary['ranking_merge_failure_count']}",
         f"RANK_ELIGIBLE_COUNT: {summary['rank_eligible_count']}",
         f"RANK_INELIGIBLE_COUNT: {summary['rank_ineligible_count']}",
+        f"RECOMPUTED_RANKED_LATEST_PRICE_DATE_DISTRIBUTION: {summary['recomputed_ranked_latest_price_date_distribution']}",
+        f"RECOMPUTED_SINGLE_LATEST_PRICE_DATE: {summary['recomputed_single_latest_price_date']}",
+        f"FULL_UNIVERSE_APPLY_FRESHNESS_FLOOR_DATE: {summary['full_universe_apply_freshness_floor_date']}",
+        f"YFINANCE_RECOMPUTE_DATE_VALIDATION_OK: {summary['yfinance_recompute_date_validation_ok']}",
+        f"YFINANCE_RECOMPUTE_NOT_STALE_OK: {summary['yfinance_recompute_not_stale_ok']}",
         f"CURRENT_FULL_CANDIDATE_COUNT_BEFORE: {summary['current_full_candidate_count_before']}",
         f"CURRENT_FULL_CANDIDATE_COUNT_AFTER: {summary['current_full_candidate_count_after']}",
         f"CURRENT_RANKED_CANDIDATES_COUNT_BEFORE: {summary['current_ranked_candidates_count_before']}",
