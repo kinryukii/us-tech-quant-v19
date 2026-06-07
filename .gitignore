@@ -1,0 +1,15 @@
+
+# Large generated archives excluded from GitHub
+archive/generated_outputs_compressed/technical_timing_backtest_current_details/V18_6B_R1_CURRENT_TECHNICAL_TIMING_DIAGNOSTIC_DETAIL.csv_20260519_151425.zip
+archive/generated_outputs_compressed/technical_timing_backtest_current_details/V18_6B_R1_CURRENT_TECHNICAL_TIMING_DIAGNOSTIC_DETAIL.csv_20260519_152439.zip
+archive/stable_compressed/V18_6F_R2_stable_official_daily_with_technical_20260516_025712.zip
+
+# QUANT large generated output patterns
+outputs/v20/consolidation/*ROW_LEVEL_RETURNS*.csv
+outputs/v20/consolidation/*POSITION_WEIGHT_DETAIL*.csv
+outputs/v20/consolidation/*PORTFOLIO_SIMULATION_UNIVERSE*.csv
+outputs/v20/consolidation/*FORWARD_OUTCOME_ATTACHMENT*.csv
+outputs/v20/consolidation/*FACTOR_RETURN_ANALYSIS_DATASET*.csv
+outputs/v20/consolidation/*FORMULA_RECHECK*.csv
+archive/generated_outputs_compressed/**/*.zip
+archive/stable_compressed/**/*.zip

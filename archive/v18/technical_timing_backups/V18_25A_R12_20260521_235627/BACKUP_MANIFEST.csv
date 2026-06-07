@@ -1,0 +1,4 @@
+﻿backup_item,path,status,notes
+backup_dir,D:\us-tech-quant\archive\v18\technical_timing_backups\V18_25A_R12_20260521_235627,TRUE,Timestamped R12 technical timing backup directory.
+current_technical_backup,D:\us-tech-quant\archive\v18\technical_timing_backups\V18_25A_R12_20260521_235627\V18_6A_CURRENT_TECHNICAL_TIMING.before_V18_25A_R12.csv,TRUE,Original current technical timing file before merge.
+restore_script,D:\us-tech-quant\archive\v18\technical_timing_backups\V18_25A_R12_20260521_235627\RESTORE_V18_25A_R12_TECHNICAL_TIMING.ps1,TRUE,Restores original V18_6A_CURRENT_TECHNICAL_TIMING.csv.

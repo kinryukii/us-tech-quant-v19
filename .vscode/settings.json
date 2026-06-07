@@ -1,0 +1,42 @@
+﻿{
+    "files.exclude":  {
+                          "venv":  true,
+                          ".venv":  true,
+                          "Include":  true,
+                          "Lib":  true,
+                          "Scripts":  true,
+                          "share":  true,
+                          "pyvenv.cfg":  true,
+                          ".git":  true,
+                          "project/scripts":  true,
+                          "project/backtest":  true,
+                          "project/reports/backtest":  true,
+                          "project/reports/V15_*_REPORT.md":  true,
+                          "**/__pycache__":  true,
+                          "**/.pytest_cache":  true,
+                          "**/*.pyc":  true,
+                          "**/*.bak*":  true,
+                          "**/*.tmp":  true,
+                          "**/*.log":  true
+                      },
+    "search.exclude":  {
+                           "venv":  true,
+                           ".venv":  true,
+                           "Include":  true,
+                           "Lib":  true,
+                           "Scripts":  true,
+                           "share":  true,
+                           ".git":  true,
+                           "project/scripts":  true,
+                           "project/backtest":  true,
+                           "project/reports/backtest":  true,
+                           "**/__pycache__":  true,
+                           "**/.pytest_cache":  true,
+                           "**/*.pyc":  true,
+                           "**/*.bak*":  true,
+                           "**/*.tmp":  true,
+                           "**/*.log":  true
+                       },
+    "explorer.excludeGitIgnore":  false,
+    "workbench.editor.closeOnFileDelete":  true
+}

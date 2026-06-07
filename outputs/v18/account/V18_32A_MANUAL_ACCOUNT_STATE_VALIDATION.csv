@@ -1,0 +1,8 @@
+﻿run_id,check_name,severity,status,affected_ticker,message,suggested_fix
+V18_32A_20260524_182838,REQUIRED_COLUMNS,INFO,PASS,,Manual account file contains all required columns.,No action required.
+V18_32A_20260524_182838,ACCOUNT_TOTAL_VALUE_USD,INFO,PASS,,account_total_value_usd = 2000.00.,No action required.
+V18_32A_20260524_182838,CASH_USD,INFO,PASS,,cash_usd = 2000.00.,No action required.
+V18_32A_20260524_182838,TEMPLATE_EMPTY_ACCOUNT,WARN,WARN,CASH_USD,Manual account file is still the template/empty cash-only assumption.,"Before relying on account-aware constraints, replace the template row values and add real manually verified holdings."
+V18_32A_20260524_182838,DUPLICATE_TICKERS,INFO,PASS,,No duplicate non-cash ticker rows detected.,No action required.
+V18_32A_20260524_182838,ACCOUNT_PERCENT_RECONCILIATION,INFO,PASS,,Cash percent plus holding position_pct totals 100.0000%.,No action required unless values are stale.
+V18_32A_20260524_182838,R31D_REFRESH_REQUIRED,INFO,PASS,,No material R31D account assumption mismatch detected.,No action required.

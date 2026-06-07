@@ -1,0 +1,4 @@
+﻿backup_item,path,status,notes
+rolling_ledger,D:/us-tech-quant/archive/v18/rolling_coverage_backups/V18_25A_R22B_20260522_143719/V18_23B_ROLLING_SCAN_LEDGER.csv,COPIED,Original ledger before R22B update.
+restore_script,D:/us-tech-quant/archive/v18/rolling_coverage_backups/V18_25A_R22B_20260522_143719/RESTORE_V18_25A_R22B_ROLLING_LEDGER.ps1,CREATED,
+readme,D:/us-tech-quant/archive/v18/rolling_coverage_backups/V18_25A_R22B_20260522_143719/README_RESTORE_V18_25A_R22B.txt,CREATED,

@@ -1,0 +1,2 @@
+﻿account_id,as_of_date,ticker,shares,avg_cost_usd,current_price_usd,normalized_market_value_usd,normalized_position_pct,primary_theme,position_type,row_quality,row_warnings,computed_unrealized_pnl_pct,generated_at,run_id
+MANUAL_DEFAULT,2026-05-24,CASH_USD,0,0.00,1.00,2000.00,100.0000,CASH,CASH,WARN_TEMPLATE_EMPTY_ACCOUNT,TEMPLATE_EMPTY_ACCOUNT_ASSUMPTION_NOT_BROKER_DATA,0.0000,2026-05-24T18:28:38,V18_32A_20260524_182838

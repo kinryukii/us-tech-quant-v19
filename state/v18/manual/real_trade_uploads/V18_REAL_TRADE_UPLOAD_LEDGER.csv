@@ -1,0 +1,1 @@
+run_date,source_file,source_row_number,trade_date,ticker,side,shares,price,fees,account,currency,reason,user_note,source_advice_file,uploaded_at,gross_amount,net_cash_effect,broker_api_used,order_execution_used

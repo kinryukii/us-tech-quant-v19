@@ -1,0 +1,4 @@
+﻿backup_item,source_path,backup_path,required,created,size_bytes,notes
+current_ranked_candidates,outputs/v18/candidates/V18_CURRENT_RANKED_CANDIDATES.csv,D:\us-tech-quant\archive\v18\candidate_backups\V18_25A_R25G_20260522_183602\V18_CURRENT_RANKED_CANDIDATES.csv,TRUE,TRUE,17690,
+restore_script,,D:\us-tech-quant\archive\v18\candidate_backups\V18_25A_R25G_20260522_183602\RESTORE_V18_25A_R25G_RANKED_CANDIDATES.ps1,TRUE,TRUE,409,
+restore_readme,,D:\us-tech-quant\archive\v18\candidate_backups\V18_25A_R25G_20260522_183602\README_RESTORE_V18_25A_R25G.txt,TRUE,TRUE,198,

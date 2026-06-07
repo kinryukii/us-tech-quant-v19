@@ -1,0 +1,3 @@
+﻿backup_item,path,status,notes
+rolling_ledger,D:\us-tech-quant\archive\v18\rolling_coverage_backups\V18_25A_R20_20260522_015215\V18_23B_ROLLING_SCAN_LEDGER.csv,BACKED_UP_EXISTING,D:\us-tech-quant\state\v18\rolling_coverage\V18_23B_ROLLING_SCAN_LEDGER.csv
+restore_script,D:\us-tech-quant\archive\v18\rolling_coverage_backups\V18_25A_R20_20260522_015215\RESTORE_V18_25A_R20_ROLLING_LEDGER.ps1,CREATED,Restores previous rolling ledger file.

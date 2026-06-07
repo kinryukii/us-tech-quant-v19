@@ -1,0 +1,2 @@
+﻿artifact,original_path,backup_path,backup_created,restore_action
+rolling_coverage_ledger,D:\us-tech-quant\state\v18\rolling_coverage\V18_23B_ROLLING_SCAN_LEDGER.csv,D:\us-tech-quant\archive\v18\rolling_coverage_backups\V18_23C_R7_20260521_221928\V18_23B_ROLLING_SCAN_LEDGER.csv,TRUE,COPY_BACKUP_OVER_LEDGER

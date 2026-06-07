@@ -1,0 +1,121 @@
+powershell.exe : Traceback (most recent call last):
+所在位置 D:\us-tech-quant\scripts\v18\run_v18_7D_official_daily_fast_main_with_technical.ps1:76 字符: 9
++         & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $Sc ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+FAIL: V18.7D official daily fast wrapper
+所在位置 D:\us-tech-quant\scripts\v18\run_v18_8C_official_daily_fast_with_simulation.ps1:122 字符: 9
++         throw "FAIL: V18.7D official daily fast wrapper"
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (FAIL: V18.7D official daily fast wrapper:String) [], RuntimeException
+    + FullyQualifiedErrorId : FAIL: V18.7D official daily fast wrapper
+ 
+FAIL: V18.8C official daily with simulation
+所在位置 D:\us-tech-quant\scripts\v18\run_v18_9C_official_daily_with_sim_validation.ps1:153 字符: 5
++     throw "FAIL: V18.8C official daily with simulation"
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (FAIL: V18.8C of...with simulation:String) [], RuntimeException
+    + FullyQualifiedErrorId : FAIL: V18.8C official daily with simulation
+ 
+FAIL: V18 current official daily entry
+所在位置 D:\us-tech-quant\scripts\v18\run_v18_current_official_daily.ps1:60 字符: 5
++     throw "FAIL: V18 current official daily entry"
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (FAIL: V18 current official daily entry:String) [], RuntimeException
+    + FullyQualifiedErrorId : FAIL: V18 current official daily entry
+ 
+STEP_FAILED: OFFICIAL_DAILY
+所在位置 D:\us-tech-quant\scripts\v18\run_v18_13D_daily_command_center.ps1:84 字符: 9
++         throw "STEP_FAILED: $Step"
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (STEP_FAILED: OFFICIAL_DAILY:String) [], RuntimeException
+    + FullyQualifiedErrorId : STEP_FAILED: OFFICIAL_DAILY
+ 
+V18_13D_DAILY_COMMAND_CENTER_FAILED
+所在位置 D:\us-tech-quant\scripts\v18\run_v18_current_daily_command_center.ps1:515 字符: 9
++         throw "V18_13D_DAILY_COMMAND_CENTER_FAILED"
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (V18_13D_DAILY_COMMAND_CENTER_FAILED:String) [], RuntimeException
+    + FullyQualifiedErrorId : V18_13D_DAILY_COMMAND_CENTER_FAILED
+ 
+V18_CURRENT_DAILY_COMMAND_CENTER_FAILED
+所在位置 D:\us-tech-quant\scripts\v18\run_v18_14E_current_daily_with_forward_tracker.ps1:54 字符: 5
++     throw "V18_CURRENT_DAILY_COMMAND_CENTER_FAILED"
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (V18_CURRENT_DAILY_COMMAND_CENTER_FAILED:String) [], RuntimeException
+    + FullyQualifiedErrorId : V18_CURRENT_DAILY_COMMAND_CENTER_FAILED
+ 
+V18_14E_CURRENT_DAILY_WITH_FORWARD_TRACKER_FAILED
+所在位置 D:\us-tech-quant\scripts\v18\run_v18_15B_current_daily_with_manual_feedback.ps1:56 字符: 5
++     throw "V18_14E_CURRENT_DAILY_WITH_FORWARD_TRACKER_FAILED"
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (V18_14E_CURRENT..._TRACKER_FAILED:String) [], RuntimeException
+    + FullyQualifiedErrorId : V18_14E_CURRENT_DAILY_WITH_FORWARD_TRACKER_FAILED
+ 
+HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 0"}}}
+$0: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['0']: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+$105: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['105']: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+$20: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['20']: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+$250: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['250']: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+$252: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['252']: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+$303: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['303']: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+$318: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['318']: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+$325: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['325']: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+$CDTX: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['CDTX']: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+$CFLT: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['CFLT']: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+$COG: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['COG']: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+$JFROG: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['JFROG']: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+$MPW: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['MPW']: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+$TICKER: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['TICKER']: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+$TICKERS: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['TICKERS']: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+$TRUE: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
+
+1 Failed download:
+['TRUE']: possibly delisted; no price data found  (period=420d) (Yahoo error = "No data found, symbol may be delisted")
